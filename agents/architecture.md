@@ -4,7 +4,7 @@
 
 ```text
 HTTP Request
-  └─> src/app.ts (secureHeaders, cors, error handler)
+  └─> src/createApp.ts (secureHeaders, cors, error handler)
         ├─> /api/auth/*   ──> Better Auth handler (email+password, Google OAuth, session/bearer)
         └─> /api/v1/*     ──> routes/* (validazione Zod + middleware optionalAuth/requireAuth)
                                 └─> services/* (regole di dominio, ranking, controlli)
@@ -15,7 +15,7 @@ HTTP Request
 
 - **Vercel (`src/index.ts`)**: esporta di default l'app Hono (`export default createApp()`), rilevata automaticamente da Vercel su Fluid Compute (Node.js).
 - **Locale / Docker (`src/dev.ts`)**: avvia il server HTTP con `@hono/node-server` in ascolto su `0.0.0.0:${API_PORT}`.
-- **Test (`src/app.ts`)**: esporta `createApp(deps?)` con dependency injection opzionale (`userService`, `leaderboardService`, `checkDbHealth`, `resolveSession`, `authHandler`) per eseguire test HTTP in-memory tramite `app.request()` senza aprire porte o richiedere un DB attivo.
+- **Test (`src/createApp.ts`)**: esporta `createApp(deps?)` con dependency injection opzionale (`userService`, `leaderboardService`, `checkDbHealth`, `resolveSession`, `authHandler`) per eseguire test HTTP in-memory tramite `app.request()` senza aprire porte o richiedere un DB attivo.
 
 ## Configurazione e Normalizzazione Env (`src/config/env.ts`)
 

@@ -40,9 +40,10 @@ function resolveDatabaseUrl(env: NodeJS.ProcessEnv): string {
 	return `postgresql://${encodeURIComponent(user)}:${encodeURIComponent(password)}@${host}:${port}/${db}`;
 }
 
-function resolveDirectDatabaseUrl(env: NodeJS.ProcessEnv): string {
-	if (env.DATABASE_URL && env.DATABASE_URL.trim() !== '') {
-		return normalizeDatabaseUrl(env.DATABASE_URL);
+export function resolveDirectDatabaseUrl(env: NodeJS.ProcessEnv = process.env): string {
+	const direct = env.DATABASE_URL_UNPOOLED ?? env.DATABASE_URL;
+	if (direct && direct.trim() !== '') {
+		return normalizeDatabaseUrl(direct);
 	}
 	return resolveDatabaseUrl(env);
 }

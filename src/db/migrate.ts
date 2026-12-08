@@ -2,12 +2,11 @@ import { drizzle } from 'drizzle-orm/node-postgres';
 import { migrate } from 'drizzle-orm/node-postgres/migrator';
 import path from 'node:path';
 import { Pool } from 'pg';
-import { getEnv } from '../config/env.js';
+import { resolveDirectDatabaseUrl } from '../config/env.js';
 
 async function runMigrations(): Promise<void> {
-	const env = getEnv();
 	const pool = new Pool({
-		connectionString: env.DIRECT_DATABASE_URL
+		connectionString: resolveDirectDatabaseUrl()
 	});
 
 	try {

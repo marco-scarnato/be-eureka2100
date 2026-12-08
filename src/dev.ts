@@ -1,6 +1,6 @@
 import { serve } from '@hono/node-server';
-import { createApp } from './app.js';
 import { getEnv } from './config/env.js';
+import { createApp } from './createApp.js';
 
 const env = getEnv();
 const app = createApp();

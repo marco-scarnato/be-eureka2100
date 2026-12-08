@@ -151,6 +151,8 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
 .venv
 env/
@@ -232,3 +234,4 @@ dist/
 npm-debug.log*
 coverage/
 
+.vercel

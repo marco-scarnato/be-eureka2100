@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { createApp } from '../src/app.js';
 import type { SortDirection } from '../src/config/games.js';
+import { createApp } from '../src/createApp.js';
 import type { AuthUserContext } from '../src/middleware/auth.js';
 import type {
 	LeaderboardRepository,
