@@ -1,0 +1,45 @@
+{
+	"name": "be-eureka2100",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=22.0.0"
+	},
+	"scripts": {
+		"dev": "tsx watch src/dev.ts",
+		"start": "tsx src/dev.ts",
+		"build": "tsc --noEmit",
+		"typecheck": "tsc --noEmit",
+		"lint": "prettier --check . && eslint .",
+		"format": "prettier --write .",
+		"test": "vitest run",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "tsx src/db/migrate.ts",
+		"db:push": "drizzle-kit push"
+	},
+	"dependencies": {
+		"@hono/node-server": "^1.19.7",
+		"@vercel/functions": "^3.4.0",
+		"better-auth": "^1.4.0",
+		"dotenv": "^17.2.3",
+		"drizzle-orm": "^0.45.1",
+		"hono": "^4.11.7",
+		"pg": "^8.18.0",
+		"zod": "^4.3.6"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^22.15.0",
+		"@types/pg": "^8.11.11",
+		"drizzle-kit": "^0.31.8",
+		"eslint": "^10.4.1",
+		"eslint-config-prettier": "^10.1.8",
+		"globals": "^17.6.0",
+		"prettier": "^3.8.3",
+		"tsx": "^4.21.0",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.54.0",
+		"vitest": "^3.2.4"
+	}
+}

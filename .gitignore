@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node.js / TypeScript / Vercel
+node_modules/
+dist/
+.vercel/
+.env.local
+.env.*.local
+*.tsbuildinfo
+npm-debug.log*
+coverage/
+
