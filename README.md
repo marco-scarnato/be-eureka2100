@@ -27,7 +27,7 @@ npm run dev         # Avvia il server locale in watch mode (tsx)
 npm test            # Esegue la suite di test Vitest
 npm run typecheck   # Verifica TypeScript strict (tsc --noEmit)
 npm run lint        # Verifica formattazione Prettier e regole ESLint
-npm run format      # Formattta il codebase con Prettier
+npm run format      # Formatta il codebase con Prettier
 npm run build       # Verifica compilazione TypeScript
 npm run db:generate # Genera una nuova migrazione SQL Drizzle
 npm run db:migrate  # Applica le migrazioni pendenti in drizzle/
