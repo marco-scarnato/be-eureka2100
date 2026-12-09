@@ -1,7 +1,7 @@
 import { and, asc, desc, eq, ilike, ne, sql } from 'drizzle-orm';
 import { CURRENT_PRIVACY_POLICY_VERSION } from '../config/privacy.js';
 import { getDb, type AppDatabase } from '../db/index.js';
-import { users, verifications } from '../db/schema.js';
+import { users, verifications, type UserRole } from '../db/schema.js';
 
 export interface UserProfile {
 	id: string;
@@ -9,12 +9,15 @@ export interface UserProfile {
 	name: string;
 	nickname: string;
 	nicknameConfirmed: boolean;
+	role: UserRole;
+	emailVerified: boolean;
 	image: string | null;
 	privacyAccepted: boolean;
 	privacyAcceptedAt: string | null;
 	privacyVersion: string | null;
 	marketingOptIn: boolean;
 	marketingOptInUpdatedAt: string | null;
+	createdAt: string;
 }
 
 export interface MarketingContact {
@@ -41,13 +44,22 @@ export interface UserRepository {
 	deleteById(userId: string): Promise<boolean>;
 }
 
-function toUserProfile(row: typeof users.$inferSelect): UserProfile {
+export function normalizeUserRole(raw: string | null | undefined): UserRole {
+	if (raw === 'admin' || raw === 'super_admin') {
+		return raw;
+	}
+	return 'user';
+}
+
+export function toUserProfile(row: typeof users.$inferSelect): UserProfile {
 	return {
 		id: row.id,
 		email: row.email,
 		name: row.name,
 		nickname: row.nickname,
 		nicknameConfirmed: row.nicknameConfirmed,
+		role: normalizeUserRole(row.role),
+		emailVerified: row.emailVerified,
 		image: row.image ?? null,
 		privacyAccepted: row.privacyAccepted,
 		privacyAcceptedAt: row.privacyAcceptedAt ? row.privacyAcceptedAt.toISOString() : null,
@@ -55,7 +67,8 @@ function toUserProfile(row: typeof users.$inferSelect): UserProfile {
 		marketingOptIn: row.marketingOptIn,
 		marketingOptInUpdatedAt: row.marketingOptInUpdatedAt
 			? row.marketingOptInUpdatedAt.toISOString()
-			: null
+			: null,
+		createdAt: row.createdAt.toISOString()
 	};
 }
 

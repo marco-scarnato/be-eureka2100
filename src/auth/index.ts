@@ -129,6 +129,12 @@ function createAuthInstance() {
 					type: 'date',
 					required: false,
 					input: false
+				},
+				role: {
+					type: 'string',
+					required: false,
+					defaultValue: 'user',
+					input: false
 				}
 			}
 		},
@@ -215,13 +221,16 @@ export async function resolveAuthSession(headers: Headers): Promise<AuthUserCont
 	const u = result.user as typeof result.user & {
 		nickname?: string;
 		nicknameConfirmed?: boolean;
+		role?: string;
 	};
+	const role = u.role === 'admin' || u.role === 'super_admin' ? u.role : 'user';
 	return {
 		id: u.id,
 		email: u.email,
 		name: u.name,
 		nickname: u.nickname ?? u.name,
 		nicknameConfirmed: Boolean(u.nicknameConfirmed),
+		role,
 		image: u.image ?? null
 	};
 }

@@ -11,11 +11,14 @@ import {
 	createRequireAuthMiddleware,
 	type SessionResolver
 } from './middleware/auth.js';
+import { userRepository, type UserRepository } from './repositories/userRepository.js';
 import { createAdminRouter } from './routes/admin.js';
 import { createGamesRouter } from './routes/games.js';
 import { createHealthRouter } from './routes/health.js';
 import { createLeaderboardsRouter, createScoresRouter } from './routes/leaderboards.js';
+import { createUnsubscribeRouter } from './routes/unsubscribe.js';
 import { createUsersRouter } from './routes/users.js';
+import { createAdminService, type AdminService } from './services/adminService.js';
 import { leaderboardService, type LeaderboardService } from './services/leaderboardService.js';
 import { userService, type UserService } from './services/userService.js';
 
@@ -23,10 +26,13 @@ export interface AppDependencies {
 	corsOrigins?: string[];
 	isGoogleOAuthConfigured?: boolean;
 	adminApiKey?: string | undefined;
+	unsubscribeSecret?: string;
 	checkDbHealth?: () => Promise<boolean>;
 	resolveSession?: SessionResolver;
 	authHandler?: (req: Request) => Promise<Response>;
+	userRepository?: UserRepository;
 	userService?: UserService;
+	adminService?: AdminService;
 	leaderboardService?: LeaderboardService;
 }
 
@@ -42,8 +48,23 @@ export function createApp(deps: AppDependencies = {}): Hono {
 
 	const optionalAuth = createOptionalAuthMiddleware(resolveSession);
 	const requireAuth = createRequireAuthMiddleware(resolveSession);
-	const requireAdmin = createRequireAdminMiddleware(adminApiKey);
+	const requireAdmin = createRequireAdminMiddleware(adminApiKey, resolveSession, {
+		minRole: 'admin'
+	});
+	const requireSuperAdmin = createRequireAdminMiddleware(adminApiKey, resolveSession, {
+		minRole: 'super_admin'
+	});
+
+	const resolvedUserRepo = deps.userRepository ?? userRepository;
 	const resolvedUserService = deps.userService ?? userService;
+	const resolvedUnsubscribeSecret =
+		deps.unsubscribeSecret ?? env?.BETTER_AUTH_SECRET ?? 'dev-unsubscribe-secret-fallback';
+	const resolvedAdminService =
+		deps.adminService ??
+		createAdminService({
+			userRepo: resolvedUserRepo,
+			getUnsubscribeSecret: () => resolvedUnsubscribeSecret
+		});
 
 	const app = new Hono();
 
@@ -98,7 +119,17 @@ export function createApp(deps: AppDependencies = {}): Hono {
 		'/api/v1/admin',
 		createAdminRouter({
 			userService: resolvedUserService,
-			requireAdmin
+			adminService: resolvedAdminService,
+			requireAdmin,
+			requireSuperAdmin
+		})
+	);
+
+	app.route(
+		'/api/v1/unsubscribe',
+		createUnsubscribeRouter({
+			userRepository: resolvedUserRepo,
+			secret: resolvedUnsubscribeSecret
 		})
 	);
 

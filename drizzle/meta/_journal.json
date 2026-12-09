@@ -15,6 +15,13 @@
       "when": 1796808265426,
       "tag": "0001_amazing_leech",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796815743743,
+      "tag": "0002_dear_baron_zemo",
+      "breakpoints": true
     }
   ]
 }

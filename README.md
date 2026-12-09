@@ -82,7 +82,8 @@ be-eureka2100/
 | `GET /api/v1/users/me`                   | Autenticata   | Profilo giocatore autenticato                                                        |
 | `PATCH /api/v1/users/me`                 | Autenticata   | Aggiornamento nickname, privacy e opt-in marketing                                   |
 | `DELETE /api/v1/users/me`                | Autenticata   | Eliminazione definitiva account e dati in cascata                                    |
-| `GET /api/v1/admin/marketing-contacts`   | Admin API Key | Esportazione JSON/CSV contatti marketing (`ADMIN_API_KEY`)                           |
+| `GET /api/v1/admin/*`                    | Admin / Key   | Analytics, gestione utenti/admin, audit log, newsletter e export CSV                 |
+| `GET / POST /api/v1/unsubscribe`         | Pubblica HMAC | Disiscrizione 1-click dalle comunicazioni marketing                                  |
 | `POST /api/v1/scores`                    | Autenticata   | Invio punteggio con risposta record, rank e `Top xx%`                                |
 | `GET /api/v1/leaderboards/:gameId/:mode` | Opzionale     | Classifica pubblica Top 1–10 + riga personale `me`                                   |
 

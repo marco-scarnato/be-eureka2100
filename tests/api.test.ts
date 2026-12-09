@@ -30,12 +30,15 @@ function createInMemoryRepos() {
 				name: 'Marco',
 				nickname: 'Marco',
 				nicknameConfirmed: true,
+				role: 'user',
+				emailVerified: true,
 				image: null,
 				privacyAccepted: true,
 				privacyAcceptedAt: nowIso,
 				privacyVersion: CURRENT_PRIVACY_POLICY_VERSION,
 				marketingOptIn: true,
-				marketingOptInUpdatedAt: nowIso
+				marketingOptInUpdatedAt: nowIso,
+				createdAt: nowIso
 			}
 		],
 		[
@@ -46,12 +49,15 @@ function createInMemoryRepos() {
 				name: 'Elena',
 				nickname: 'Elena',
 				nicknameConfirmed: true,
+				role: 'user',
+				emailVerified: true,
 				image: null,
 				privacyAccepted: true,
 				privacyAcceptedAt: nowIso,
 				privacyVersion: CURRENT_PRIVACY_POLICY_VERSION,
 				marketingOptIn: false,
-				marketingOptInUpdatedAt: null
+				marketingOptInUpdatedAt: null,
+				createdAt: nowIso
 			}
 		]
 	]);
@@ -69,12 +75,15 @@ function createInMemoryRepos() {
 			name: `Player ${i}`,
 			nickname: `Player_${i}`,
 			nicknameConfirmed: true,
+			role: 'user',
+			emailVerified: !isUnverifiedSubscriber,
 			image: null,
 			privacyAccepted: true,
 			privacyAcceptedAt: nowIso,
 			privacyVersion: CURRENT_PRIVACY_POLICY_VERSION,
 			marketingOptIn: isUnverifiedSubscriber,
-			marketingOptInUpdatedAt: isUnverifiedSubscriber ? nowIso : null
+			marketingOptInUpdatedAt: isUnverifiedSubscriber ? nowIso : null,
+			createdAt: nowIso
 		});
 		verifiedMap.set(`u-${i}`, !isUnverifiedSubscriber);
 	}
@@ -472,7 +481,12 @@ describe('HTTP API routes', () => {
 	it('updates marketing preference via PATCH /me and exports marketing contacts via admin API', async () => {
 		const unconfiguredApp = buildTestApp(true).app;
 		const unconfiguredRes = await unconfiguredApp.request('/api/v1/admin/marketing-contacts');
-		expect(unconfiguredRes.status).toBe(503);
+		expect(unconfiguredRes.status).toBe(401);
+
+		const regularUserAdminAttempt = await unconfiguredApp.request('/api/v1/admin/me', {
+			headers: { 'x-test-user': 'u-1' }
+		});
+		expect(regularUserAdminAttempt.status).toBe(403);
 
 		const adminKey = 'super-secret-admin-key-2026-abcdef';
 		const { app } = buildTestApp(true, adminKey);
@@ -538,5 +552,13 @@ describe('HTTP API routes', () => {
 			headers: { 'x-admin-api-key': adminKey }
 		});
 		expect(badFormat.status).toBe(400);
+
+		const apiKeyMe = await app.request('/api/v1/admin/me', {
+			headers: { 'x-admin-api-key': adminKey }
+		});
+		expect(apiKeyMe.status).toBe(200);
+		expect(await apiKeyMe.json()).toMatchObject({
+			admin: { kind: 'api_key', role: 'super_admin' }
+		});
 	});
 });

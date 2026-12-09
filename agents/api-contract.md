@@ -252,20 +252,37 @@ Formula percentuale:
 
 ---
 
-## 5. Admin & Export Marketing (`/api/v1/admin/*`)
+## 5. Admin, Analytics, Newsletter & Disiscrizione
 
-### `GET /api/v1/admin/marketing-contacts` (Admin API Key)
+### Autenticazione Admin (`/api/v1/admin/*`)
 
-Richiede header `x-admin-api-key: <ADMIN_API_KEY>` (oppure `Authorization: Bearer <ADMIN_API_KEY>`).
+Ogni endpoint admin accetta **in alternativa**:
 
-Query opzionali:
+- Sessione / token Bearer di un utente autenticato con `role = "admin"` oppure `"super_admin"`.
+- Header `x-admin-api-key: <ADMIN_API_KEY>` (oppure `Authorization: Bearer <ADMIN_API_KEY>`), trattato come `super_admin`.
 
-- `format=json|csv` (default `json`)
-- `includeUnverified=true` (di default esporta solo utenti con `marketingOptIn = true` **e** `emailVerified = true`)
+Errori:
 
-Risposte:
+- **401 Unauthorized** se mancano credenziali o la chiave API non è valida.
+- **403 Forbidden** se l'utente autenticato ha ruolo `user` (o `admin` su rotte riservate a `super_admin`).
 
-- **200 OK** (`format=json`): `{ "total": 42, "onlyVerified": true, "generatedAt": "...", "contacts": [...] }`
-- **200 OK** (`format=csv`): file `eureka2100-marketing-contacts.csv` (`text/csv; charset=utf-8`) con protezione formula-injection.
-- **401 Unauthorized** se la chiave manca o non è valida.
-- **503 Service Unavailable** (`ADMIN_API_NOT_CONFIGURED`) se `ADMIN_API_KEY` non è impostata sul server.
+### Endpoints Admin disponibili
+
+- `GET /api/v1/admin/me` — Profilo attore admin corrente (`kind`, `role`, `email`).
+- `GET /api/v1/admin/analytics/overview` — KPI utenti (totali, verificati, opt-in marketing, ultimi 7/30 giorni, trend giornaliero), metriche classifiche per gioco/modalità e riepilogo campagne.
+- `GET /api/v1/admin/users?search=&role=&emailVerified=&marketingOptIn=&page=1&pageSize=25` — Lista paginata utenti con contatore punteggi.
+- `GET /api/v1/admin/users/:id` — Dettaglio utente e relativi punteggi in classifica.
+- `DELETE /api/v1/admin/users/:id` — Eliminazione utente (impedisce auto-eliminazione e cancellazione dell'ultimo `super_admin`).
+- `DELETE /api/v1/admin/scores/:entryId` — Rimozione singolo record di classifica (moderazione).
+- `GET /api/v1/admin/admins` — Lista utenti con ruolo `admin` o `super_admin`.
+- `POST /api/v1/admin/admins` (**solo `super_admin`**) — Crea nuovo admin (`{ mode: "create", email, password, nickname, role }`) o promuove un utente esistente (`{ mode: "promote", email, role }`).
+- `PATCH /api/v1/admin/admins/:id/role` (**solo `super_admin`**) — Aggiorna ruolo (`user` | `admin` | `super_admin`).
+- `GET /api/v1/admin/audit-logs?limit=50` — Storico azioni amministrative (`admin_audit_logs`).
+- `GET /api/v1/admin/campaigns` & `POST /api/v1/admin/campaigns` — Lista e creazione bozze campagne newsletter.
+- `POST /api/v1/admin/campaigns/:id/test` (`{ testEmail }`) — Invio email di prova `[TEST]`.
+- `POST /api/v1/admin/campaigns/:id/send` — Invio reale via Resend Batch API solo verso utenti con `marketing_opt_in = true` e `email_verified = true`, completo di header `List-Unsubscribe`.
+- `GET /api/v1/admin/marketing-contacts?format=json|csv&includeUnverified=true` — Export contatti JSON/CSV (default solo verificati con opt-in).
+
+### Disiscrizione 1-Click (`GET` / `POST /api/v1/unsubscribe`)
+
+- Endpoint pubblico firmato HMAC-SHA256 (`?token=...`) per revocare immediatamente `marketing_opt_in = false` senza richiedere login (supporta sia link email `GET` che `List-Unsubscribe=One-Click` `POST`).

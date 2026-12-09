@@ -16,7 +16,8 @@
 		"test": "vitest run",
 		"db:generate": "drizzle-kit generate",
 		"db:migrate": "tsx src/db/migrate.ts",
-		"db:push": "drizzle-kit push"
+		"db:push": "drizzle-kit push",
+		"admin:bootstrap": "tsx src/scripts/bootstrapAdmin.ts"
 	},
 	"dependencies": {
 		"@hono/node-server": "^1.19.7",

@@ -12,6 +12,9 @@ import {
 	uuid
 } from 'drizzle-orm/pg-core';
 
+export const USER_ROLES = ['user', 'admin', 'super_admin'] as const;
+export type UserRole = (typeof USER_ROLES)[number];
+
 export const users = pgTable(
 	'users',
 	{
@@ -22,6 +25,7 @@ export const users = pgTable(
 		image: text('image'),
 		nickname: text('nickname').notNull(),
 		nicknameConfirmed: boolean('nickname_confirmed').notNull().default(true),
+		role: text('role').notNull().default('user'),
 		privacyAccepted: boolean('privacy_accepted').notNull().default(false),
 		privacyAcceptedAt: timestamp('privacy_accepted_at', { withTimezone: true }),
 		privacyVersion: text('privacy_version'),
@@ -32,7 +36,8 @@ export const users = pgTable(
 	},
 	(table) => [
 		uniqueIndex('idx_users_nickname_lower').on(sql`lower(${table.nickname})`),
-		index('idx_users_marketing_opt_in').on(table.marketingOptIn, table.emailVerified)
+		index('idx_users_marketing_opt_in').on(table.marketingOptIn, table.emailVerified),
+		index('idx_users_role').on(table.role)
 	]
 );
 
@@ -106,4 +111,37 @@ export const leaderboardEntries = pgTable(
 			asc(table.achievedAt)
 		)
 	]
+);
+
+export const newsletterCampaigns = pgTable('newsletter_campaigns', {
+	id: uuid('id').defaultRandom().primaryKey(),
+	subject: text('subject').notNull(),
+	previewText: text('preview_text'),
+	bodyHtml: text('body_html').notNull(),
+	bodyText: text('body_text').notNull(),
+	audienceFilter: text('audience_filter').notNull().default('all_verified_opt_in'),
+	status: text('status').notNull().default('draft'),
+	recipientCount: integer('recipient_count').notNull().default(0),
+	sentCount: integer('sent_count').notNull().default(0),
+	failedCount: integer('failed_count').notNull().default(0),
+	errorSummary: text('error_summary'),
+	createdByUserId: text('created_by_user_id').references(() => users.id, { onDelete: 'set null' }),
+	sentAt: timestamp('sent_at', { withTimezone: true }),
+	createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+	updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+});
+
+export const adminAuditLogs = pgTable(
+	'admin_audit_logs',
+	{
+		id: uuid('id').defaultRandom().primaryKey(),
+		actorUserId: text('actor_user_id').references(() => users.id, { onDelete: 'set null' }),
+		actorLabel: text('actor_label').notNull(),
+		action: text('action').notNull(),
+		targetType: text('target_type').notNull(),
+		targetId: text('target_id'),
+		metadata: jsonb('metadata').$type<Record<string, unknown> | null>(),
+		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow()
+	},
+	(table) => [index('idx_admin_audit_logs_created_at').on(desc(table.createdAt))]
 );
