@@ -57,7 +57,9 @@ const rawEnvSchema = z.object({
 	JWT_SECRET_KEY: z.string().optional(),
 	BETTER_AUTH_URL: z.string().optional(),
 	GOOGLE_CLIENT_ID: z.string().optional(),
-	GOOGLE_CLIENT_SECRET: z.string().optional()
+	GOOGLE_CLIENT_SECRET: z.string().optional(),
+	RESEND_API_KEY: z.string().optional(),
+	EMAIL_FROM: z.string().optional()
 });
 
 export interface AppEnv {
@@ -72,6 +74,9 @@ export interface AppEnv {
 	GOOGLE_CLIENT_ID: string | undefined;
 	GOOGLE_CLIENT_SECRET: string | undefined;
 	isGoogleOAuthConfigured: boolean;
+	RESEND_API_KEY: string | undefined;
+	EMAIL_FROM: string;
+	isEmailSendingConfigured: boolean;
 }
 
 let cachedEnv: AppEnv | null = null;
@@ -91,6 +96,8 @@ export function getEnv(): AppEnv {
 
 	const googleClientId = parsed.GOOGLE_CLIENT_ID?.trim() || undefined;
 	const googleClientSecret = parsed.GOOGLE_CLIENT_SECRET?.trim() || undefined;
+	const resendApiKey = parsed.RESEND_API_KEY?.trim() || undefined;
+	const emailFrom = parsed.EMAIL_FROM?.trim() || 'Eureka 2100! <noreply@console-eureka-2100.com>';
 	const betterAuthUrl =
 		parsed.BETTER_AUTH_URL?.trim() ||
 		(parsed.APP_ENV === 'development' ? `http://localhost:${parsed.API_PORT}` : undefined);
@@ -106,7 +113,10 @@ export function getEnv(): AppEnv {
 		BETTER_AUTH_URL: betterAuthUrl,
 		GOOGLE_CLIENT_ID: googleClientId,
 		GOOGLE_CLIENT_SECRET: googleClientSecret,
-		isGoogleOAuthConfigured: Boolean(googleClientId && googleClientSecret)
+		isGoogleOAuthConfigured: Boolean(googleClientId && googleClientSecret),
+		RESEND_API_KEY: resendApiKey,
+		EMAIL_FROM: emailFrom,
+		isEmailSendingConfigured: Boolean(resendApiKey)
 	};
 
 	return cachedEnv;

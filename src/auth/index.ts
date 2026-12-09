@@ -2,9 +2,11 @@ import { betterAuth } from 'better-auth';
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { APIError } from 'better-auth/api';
 import { bearer } from 'better-auth/plugins/bearer';
+import { emailOTP } from 'better-auth/plugins/email-otp';
 import { getEnv } from '../config/env.js';
 import { getDb } from '../db/index.js';
 import { accounts, sessions, users, verifications } from '../db/schema.js';
+import { sendOtpEmail } from '../lib/email.js';
 import { nicknameSchema, sanitizeNicknameBase } from '../lib/validation.js';
 import type { AuthUserContext } from '../middleware/auth.js';
 import { userRepository } from '../repositories/userRepository.js';
@@ -41,7 +43,11 @@ function createAuthInstance() {
 		}),
 		emailAndPassword: {
 			enabled: true,
-			minPasswordLength: 8
+			minPasswordLength: 8,
+			requireEmailVerification: true
+		},
+		emailVerification: {
+			autoSignInAfterVerification: true
 		},
 		...(env.isGoogleOAuthConfigured && env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET
 			? {
@@ -53,7 +59,20 @@ function createAuthInstance() {
 					}
 				}
 			: {}),
-		plugins: [bearer()],
+		plugins: [
+			bearer(),
+			emailOTP({
+				otpLength: 6,
+				expiresIn: 600,
+				allowedAttempts: 5,
+				sendVerificationOnSignUp: true,
+				overrideDefaultEmailVerification: true,
+				storeOTP: 'hashed',
+				sendVerificationOTP: async ({ email, otp, type }) => {
+					await sendOtpEmail({ to: email, otp, type });
+				}
+			})
+		],
 		session: {
 			cookieCache: {
 				enabled: true,

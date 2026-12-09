@@ -49,6 +49,7 @@ Comandi Drizzle:
    - `BETTER_AUTH_SECRET=<stringa casuale >= 32 byte, es. openssl rand -hex 32>`
    - `BETTER_AUTH_URL=https://<dominio-backend>.vercel.app`
    - `CORS_ORIGINS=["https://<dominio-frontend>","https://www.console-eureka-2100.com"]`
+   - `RESEND_API_KEY=<chiave Resend>` e `EMAIL_FROM=Eureka 2100! <noreply@console-eureka-2100.com>` (per invio codici OTP di verifica email)
    - _(Opzionali per Google OAuth)_ `GOOGLE_CLIENT_ID` e `GOOGLE_CLIENT_SECRET`, registrando su Google Cloud Console l'URI di redirect `https://<dominio-backend>.vercel.app/api/auth/callback/google`.
 4. Configura i secrets GitHub nella repo `be-eureka2100` per `.github/workflows/deploy.yml`:
    - `VERCEL_TOKEN`

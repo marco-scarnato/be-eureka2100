@@ -80,13 +80,27 @@ Body:
 ```
 
 - Valida `nickname` (3–20 caratteri `[a-zA-Z0-9_-]`, univoco case-insensitive).
+- Invia automaticamente un codice OTP a 6 cifre via email (scadenza 10 minuti, max 5 tentativi) e ritorna `token: null` fino alla verifica.
 - `409 Conflict` se email o nickname risultano già registrati.
+
+### `POST /api/auth/email-otp/verify-email`
+
+Body: `{ "email": "player@example.com", "otp": "123456" }`
+
+- Verifica il codice OTP, imposta `emailVerified: true` e autentica automaticamente l'utente (`token` + cookie di sessione).
+
+### `POST /api/auth/email-otp/send-verification-otp`
+
+Body: `{ "email": "player@example.com", "type": "email-verification" }`
+
+- Rigenera e reinvia un nuovo codice OTP a 6 cifre (rate-limitato).
 
 ### `POST /api/auth/sign-in/email`
 
 Body: `{ "email": "...", "password": "..." }`
 
 - Imposta cookie di sessione ed espone l'header `set-auth-token` per uso Bearer.
+- Ritorna `403` (`EMAIL_NOT_VERIFIED`) se l'account non ha ancora confermato il codice OTP.
 
 ### `POST /api/auth/sign-in/social` & `GET /api/auth/callback/google`
 
