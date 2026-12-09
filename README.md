@@ -81,6 +81,7 @@ be-eureka2100/
 | `GET /api/v1/users/nickname-available`   | Pubblica    | Controllo disponibilità nickname (`?nickname=...`)      |
 | `GET /api/v1/users/me`                   | Autenticata | Profilo giocatore autenticato                           |
 | `PATCH /api/v1/users/me`                 | Autenticata | Aggiornamento/conferma nickname                         |
+| `DELETE /api/v1/users/me`                | Autenticata | Eliminazione definitiva account e dati in cascata       |
 | `POST /api/v1/scores`                    | Autenticata | Invio punteggio con risposta record, rank e `Top xx%`   |
 | `GET /api/v1/leaderboards/:gameId/:mode` | Opzionale   | Classifica pubblica Top 1–10 + riga personale `me`      |
 

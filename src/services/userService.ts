@@ -19,6 +19,7 @@ export interface UserService {
 		rawNickname: string,
 		excludeUserId?: string
 	): Promise<NicknameAvailability>;
+	deleteAccount(userId: string): Promise<void>;
 }
 
 export function createUserService(repo: UserRepository = defaultUserRepository): UserService {
@@ -42,6 +43,13 @@ export function createUserService(repo: UserRepository = defaultUserRepository):
 				throw new AppError(404, 'USER_NOT_FOUND', 'Profilo utente non trovato');
 			}
 			return updated;
+		},
+
+		async deleteAccount(userId: string): Promise<void> {
+			const deleted = await repo.deleteById(userId);
+			if (!deleted) {
+				throw new AppError(404, 'USER_NOT_FOUND', 'Profilo utente non trovato');
+			}
 		},
 
 		async checkNicknameAvailability(

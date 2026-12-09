@@ -71,6 +71,16 @@ function createInMemoryRepos() {
 			const updated = { ...existing, nickname, nicknameConfirmed: true };
 			usersMap.set(userId, updated);
 			return updated;
+		},
+		async deleteById(userId) {
+			const existed = usersMap.delete(userId);
+			if (!existed) return false;
+			for (let i = entries.length - 1; i >= 0; i -= 1) {
+				if (entries[i]?.userId === userId) {
+					entries.splice(i, 1);
+				}
+			}
+			return true;
 		}
 	};
 
@@ -343,5 +353,48 @@ describe('HTTP API routes', () => {
 				inTopTen: true
 			}
 		});
+	});
+
+	it('requires exact confirmation to delete account and removes user scores', async () => {
+		const { app } = buildTestApp();
+
+		const unauth = await app.request('/api/v1/users/me', {
+			method: 'DELETE',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({ confirmation: 'Confermo Eliminazione' })
+		});
+		expect(unauth.status).toBe(401);
+
+		await app.request('/api/v1/scores', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
+			body: JSON.stringify({ gameId: 'tetromix', mode: 'marathon', score: 15000 })
+		});
+
+		const wrongConfirmation = await app.request('/api/v1/users/me', {
+			method: 'DELETE',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
+			body: JSON.stringify({ confirmation: 'confermo eliminazione' })
+		});
+		expect(wrongConfirmation.status).toBe(400);
+
+		const deletedRes = await app.request('/api/v1/users/me', {
+			method: 'DELETE',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
+			body: JSON.stringify({ confirmation: 'Confermo Eliminazione' })
+		});
+		expect(deletedRes.status).toBe(200);
+		expect(await deletedRes.json()).toEqual({ deleted: true });
+
+		const afterMe = await app.request('/api/v1/users/me', {
+			headers: { 'x-test-user': 'u-1' }
+		});
+		expect(afterMe.status).toBe(401);
+
+		const lbRes = await app.request('/api/v1/leaderboards/tetromix/marathon');
+		expect(lbRes.status).toBe(200);
+		const lbBody = (await lbRes.json()) as { top: unknown[]; totalPlayers: number };
+		expect(lbBody.totalPlayers).toBe(0);
+		expect(lbBody.top).toEqual([]);
 	});
 });

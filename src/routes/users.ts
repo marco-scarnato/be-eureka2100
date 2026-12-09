@@ -8,6 +8,15 @@ const updateProfileSchema = z.object({
 	nickname: nicknameSchema
 });
 
+const deleteAccountSchema = z.object({
+	confirmation: z
+		.string()
+		.trim()
+		.refine((value) => value === 'Confermo Eliminazione', {
+			message: 'Devi scrivere esattamente "Confermo Eliminazione"'
+		})
+});
+
 export interface UsersRouteDeps {
 	userService: UserService;
 	optionalAuth: MiddlewareHandler<AuthMiddlewareEnv>;
@@ -35,6 +44,13 @@ export function createUsersRouter(deps: UsersRouteDeps): Hono<AuthMiddlewareEnv>
 		const payload = await parseJsonBody(c, updateProfileSchema);
 		const user = await deps.userService.updateNickname(authUser.id, payload.nickname);
 		return c.json({ user });
+	});
+
+	router.delete('/me', deps.requireAuth, async (c) => {
+		const authUser = getRequiredAuthUser(c);
+		await parseJsonBody(c, deleteAccountSchema);
+		await deps.userService.deleteAccount(authUser.id);
+		return c.json({ deleted: true });
 	});
 
 	return router;

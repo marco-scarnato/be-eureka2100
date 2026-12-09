@@ -1,6 +1,6 @@
-import { and, eq, ne, sql } from 'drizzle-orm';
+import { and, eq, ilike, ne, sql } from 'drizzle-orm';
 import { getDb, type AppDatabase } from '../db/index.js';
-import { users } from '../db/schema.js';
+import { users, verifications } from '../db/schema.js';
 
 export interface UserProfile {
 	id: string;
@@ -15,6 +15,7 @@ export interface UserRepository {
 	findById(userId: string): Promise<UserProfile | null>;
 	isNicknameTaken(nickname: string, excludeUserId?: string): Promise<boolean>;
 	updateNickname(userId: string, nickname: string): Promise<UserProfile | null>;
+	deleteById(userId: string): Promise<boolean>;
 }
 
 function toUserProfile(row: typeof users.$inferSelect): UserProfile {
@@ -58,6 +59,28 @@ export function createUserRepository(dbProvider: () => AppDatabase = getDb): Use
 				.where(eq(users.id, userId))
 				.returning();
 			return updated ? toUserProfile(updated) : null;
+		},
+
+		async deleteById(userId: string): Promise<boolean> {
+			const db = dbProvider();
+			const [existing] = await db
+				.select({ id: users.id, email: users.email })
+				.from(users)
+				.where(eq(users.id, userId))
+				.limit(1);
+			if (!existing) {
+				return false;
+			}
+
+			// Clean verification/OTP rows referencing this user's email (no FK cascade on verifications).
+			const escapedEmail = existing.email.replace(/[\\%_]/g, '\\$&');
+			await db.delete(verifications).where(ilike(verifications.identifier, `%${escapedEmail}%`));
+
+			const deleted = await db
+				.delete(users)
+				.where(eq(users.id, userId))
+				.returning({ id: users.id });
+			return deleted.length > 0;
 		}
 	};
 }

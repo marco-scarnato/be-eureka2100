@@ -149,6 +149,16 @@ Body: `{ "nickname": "NuovoNick" }`
 - **200 OK**: `{ "user": { ... } }`
 - **409 Conflict** se già usato da un altro account.
 
+### `DELETE /api/v1/users/me` (Autenticata)
+
+Elimina definitivamente l'account corrente e tutti i dati associati (profilo, sessioni, account OAuth, verifiche OTP e record classifica in cascata).
+
+Body: `{ "confirmation": "Confermo Eliminazione" }`
+
+- **200 OK**: `{ "deleted": true }`
+- **400 Bad Request** (`VALIDATION_ERROR`) se la frase di conferma non corrisponde esattamente a `"Confermo Eliminazione"`.
+- **401 Unauthorized** se non autenticato.
+
 ---
 
 ## 4. Punteggi e Classifiche
