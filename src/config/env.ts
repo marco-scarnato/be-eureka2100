@@ -59,7 +59,8 @@ const rawEnvSchema = z.object({
 	GOOGLE_CLIENT_ID: z.string().optional(),
 	GOOGLE_CLIENT_SECRET: z.string().optional(),
 	RESEND_API_KEY: z.string().optional(),
-	EMAIL_FROM: z.string().optional()
+	EMAIL_FROM: z.string().optional(),
+	ADMIN_API_KEY: z.string().optional()
 });
 
 export interface AppEnv {
@@ -77,6 +78,7 @@ export interface AppEnv {
 	RESEND_API_KEY: string | undefined;
 	EMAIL_FROM: string;
 	isEmailSendingConfigured: boolean;
+	ADMIN_API_KEY: string | undefined;
 }
 
 let cachedEnv: AppEnv | null = null;
@@ -98,6 +100,10 @@ export function getEnv(): AppEnv {
 	const googleClientSecret = parsed.GOOGLE_CLIENT_SECRET?.trim() || undefined;
 	const resendApiKey = parsed.RESEND_API_KEY?.trim() || undefined;
 	const emailFrom = parsed.EMAIL_FROM?.trim() || 'Eureka 2100! <noreply@console-eureka-2100.com>';
+	const adminApiKey = parsed.ADMIN_API_KEY?.trim() || undefined;
+	if (adminApiKey && adminApiKey.length < 24) {
+		throw new Error('ADMIN_API_KEY must be at least 24 characters long when configured.');
+	}
 	const betterAuthUrl =
 		parsed.BETTER_AUTH_URL?.trim() ||
 		(parsed.APP_ENV === 'development' ? `http://localhost:${parsed.API_PORT}` : undefined);
@@ -116,7 +122,8 @@ export function getEnv(): AppEnv {
 		isGoogleOAuthConfigured: Boolean(googleClientId && googleClientSecret),
 		RESEND_API_KEY: resendApiKey,
 		EMAIL_FROM: emailFrom,
-		isEmailSendingConfigured: Boolean(resendApiKey)
+		isEmailSendingConfigured: Boolean(resendApiKey),
+		ADMIN_API_KEY: adminApiKey
 	};
 
 	return cachedEnv;

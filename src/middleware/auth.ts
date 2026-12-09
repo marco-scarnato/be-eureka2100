@@ -1,4 +1,5 @@
 import type { Context, MiddlewareHandler } from 'hono';
+import { timingSafeEqual } from 'node:crypto';
 import { AppError } from '../lib/errors.js';
 
 export interface AuthUserContext {
@@ -47,4 +48,35 @@ export function getRequiredAuthUser(c: Context<AuthMiddlewareEnv>): AuthUserCont
 		throw new AppError(401, 'UNAUTHORIZED', 'Autenticazione richiesta');
 	}
 	return user;
+}
+
+export function createRequireAdminMiddleware(adminApiKey: string | undefined): MiddlewareHandler {
+	return async (c, next) => {
+		if (!adminApiKey) {
+			throw new AppError(
+				503,
+				'ADMIN_API_NOT_CONFIGURED',
+				'Endpoint amministrativo non configurato'
+			);
+		}
+
+		const headerKey = c.req.header('x-admin-api-key')?.trim();
+		const authHeader = c.req.header('authorization')?.trim();
+		const bearerKey = authHeader?.toLowerCase().startsWith('bearer ')
+			? authHeader.slice(7).trim()
+			: undefined;
+		const candidate = headerKey || bearerKey;
+
+		if (!candidate) {
+			throw new AppError(401, 'UNAUTHORIZED', 'Chiave amministrativa non valida');
+		}
+
+		const a = Buffer.from(candidate, 'utf8');
+		const b = Buffer.from(adminApiKey, 'utf8');
+		if (a.length !== b.length || !timingSafeEqual(a, b)) {
+			throw new AppError(401, 'UNAUTHORIZED', 'Chiave amministrativa non valida');
+		}
+
+		await next();
+	};
 }

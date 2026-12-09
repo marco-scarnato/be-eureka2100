@@ -1,10 +1,18 @@
+import { CURRENT_PRIVACY_POLICY_VERSION } from '../config/privacy.js';
 import { AppError } from '../lib/errors.js';
 import { nicknameSchema } from '../lib/validation.js';
 import {
 	userRepository as defaultUserRepository,
+	type MarketingContact,
 	type UserProfile,
 	type UserRepository
 } from '../repositories/userRepository.js';
+
+export interface UpdateProfileInput {
+	nickname?: string;
+	marketingOptIn?: boolean;
+	privacyAccepted?: true;
+}
 
 export interface NicknameAvailability {
 	nickname: string;
@@ -15,6 +23,8 @@ export interface NicknameAvailability {
 export interface UserService {
 	getProfile(userId: string): Promise<UserProfile>;
 	updateNickname(userId: string, rawNickname: string): Promise<UserProfile>;
+	updateProfile(userId: string, input: UpdateProfileInput): Promise<UserProfile>;
+	listMarketingContacts(options?: { onlyVerified?: boolean }): Promise<MarketingContact[]>;
 	checkNicknameAvailability(
 		rawNickname: string,
 		excludeUserId?: string
@@ -43,6 +53,36 @@ export function createUserService(repo: UserRepository = defaultUserRepository):
 				throw new AppError(404, 'USER_NOT_FOUND', 'Profilo utente non trovato');
 			}
 			return updated;
+		},
+
+		async updateProfile(userId: string, input: UpdateProfileInput): Promise<UserProfile> {
+			let latest: UserProfile | null = null;
+
+			if (input.nickname !== undefined) {
+				latest = await this.updateNickname(userId, input.nickname);
+			}
+
+			if (input.marketingOptIn !== undefined || input.privacyAccepted === true) {
+				const prefInput = {
+					...(input.marketingOptIn !== undefined ? { marketingOptIn: input.marketingOptIn } : {}),
+					...(input.privacyAccepted === true
+						? { privacyAccepted: true as const, privacyVersion: CURRENT_PRIVACY_POLICY_VERSION }
+						: {})
+				};
+				latest = await repo.updatePreferences(userId, prefInput);
+				if (!latest) {
+					throw new AppError(404, 'USER_NOT_FOUND', 'Profilo utente non trovato');
+				}
+			}
+
+			if (!latest) {
+				return this.getProfile(userId);
+			}
+			return latest;
+		},
+
+		async listMarketingContacts(options?: { onlyVerified?: boolean }): Promise<MarketingContact[]> {
+			return repo.listMarketingContacts(options);
 		},
 
 		async deleteAccount(userId: string): Promise<void> {

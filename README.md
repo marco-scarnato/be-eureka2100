@@ -69,21 +69,22 @@ be-eureka2100/
 
 ## Endpoint principali
 
-| Metodo & Path                            | Auth        | Descrizione                                             |
-| ---------------------------------------- | ----------- | ------------------------------------------------------- |
-| `GET /api/v1/health`                     | Pubblica    | Stato applicativo, ping DB e provider auth attivi       |
-| `GET /api/v1/games`                      | Pubblica    | Catalogo giochi, modalità, metrica e ordinamento        |
-| `POST /api/auth/sign-up/email`           | Pubblica    | Registrazione (`email`, `password`, `name`, `nickname`) |
-| `POST /api/auth/sign-in/email`           | Pubblica    | Login email + password                                  |
-| `POST /api/auth/sign-in/social`          | Pubblica    | Avvio login Google OAuth 2.0                            |
-| `GET /api/auth/get-session`              | Opzionale   | Stato sessione corrente                                 |
-| `POST /api/auth/sign-out`                | Autenticata | Logout e revoca sessione                                |
-| `GET /api/v1/users/nickname-available`   | Pubblica    | Controllo disponibilità nickname (`?nickname=...`)      |
-| `GET /api/v1/users/me`                   | Autenticata | Profilo giocatore autenticato                           |
-| `PATCH /api/v1/users/me`                 | Autenticata | Aggiornamento/conferma nickname                         |
-| `DELETE /api/v1/users/me`                | Autenticata | Eliminazione definitiva account e dati in cascata       |
-| `POST /api/v1/scores`                    | Autenticata | Invio punteggio con risposta record, rank e `Top xx%`   |
-| `GET /api/v1/leaderboards/:gameId/:mode` | Opzionale   | Classifica pubblica Top 1–10 + riga personale `me`      |
+| Metodo & Path                            | Auth          | Descrizione                                                                          |
+| ---------------------------------------- | ------------- | ------------------------------------------------------------------------------------ |
+| `GET /api/v1/health`                     | Pubblica      | Stato applicativo, ping DB e provider auth attivi                                    |
+| `GET /api/v1/games`                      | Pubblica      | Catalogo giochi, modalità, metrica e ordinamento                                     |
+| `POST /api/auth/sign-up/email`           | Pubblica      | Registrazione (`email`, `password`, `nickname`, `privacyAccepted`, `marketingOptIn`) |
+| `POST /api/auth/sign-in/email`           | Pubblica      | Login email + password                                                               |
+| `POST /api/auth/sign-in/social`          | Pubblica      | Avvio login Google OAuth 2.0                                                         |
+| `GET /api/auth/get-session`              | Opzionale     | Stato sessione corrente                                                              |
+| `POST /api/auth/sign-out`                | Autenticata   | Logout e revoca sessione                                                             |
+| `GET /api/v1/users/nickname-available`   | Pubblica      | Controllo disponibilità nickname (`?nickname=...`)                                   |
+| `GET /api/v1/users/me`                   | Autenticata   | Profilo giocatore autenticato                                                        |
+| `PATCH /api/v1/users/me`                 | Autenticata   | Aggiornamento nickname, privacy e opt-in marketing                                   |
+| `DELETE /api/v1/users/me`                | Autenticata   | Eliminazione definitiva account e dati in cascata                                    |
+| `GET /api/v1/admin/marketing-contacts`   | Admin API Key | Esportazione JSON/CSV contatti marketing (`ADMIN_API_KEY`)                           |
+| `POST /api/v1/scores`                    | Autenticata   | Invio punteggio con risposta record, rank e `Top xx%`                                |
+| `GET /api/v1/leaderboards/:gameId/:mode` | Opzionale     | Classifica pubblica Top 1–10 + riga personale `me`                                   |
 
 Per il dettaglio completo dei payload e dei codici di errore consulta [agents/api-contract.md](./agents/api-contract.md).
 

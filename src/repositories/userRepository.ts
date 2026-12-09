@@ -1,4 +1,5 @@
-import { and, eq, ilike, ne, sql } from 'drizzle-orm';
+import { and, asc, desc, eq, ilike, ne, sql } from 'drizzle-orm';
+import { CURRENT_PRIVACY_POLICY_VERSION } from '../config/privacy.js';
 import { getDb, type AppDatabase } from '../db/index.js';
 import { users, verifications } from '../db/schema.js';
 
@@ -9,12 +10,34 @@ export interface UserProfile {
 	nickname: string;
 	nicknameConfirmed: boolean;
 	image: string | null;
+	privacyAccepted: boolean;
+	privacyAcceptedAt: string | null;
+	privacyVersion: string | null;
+	marketingOptIn: boolean;
+	marketingOptInUpdatedAt: string | null;
+}
+
+export interface MarketingContact {
+	email: string;
+	nickname: string;
+	emailVerified: boolean;
+	marketingOptInUpdatedAt: string | null;
+	privacyAcceptedAt: string | null;
+	privacyVersion: string | null;
+}
+
+export interface UpdateUserPreferencesInput {
+	marketingOptIn?: boolean;
+	privacyAccepted?: true;
+	privacyVersion?: string;
 }
 
 export interface UserRepository {
 	findById(userId: string): Promise<UserProfile | null>;
 	isNicknameTaken(nickname: string, excludeUserId?: string): Promise<boolean>;
 	updateNickname(userId: string, nickname: string): Promise<UserProfile | null>;
+	updatePreferences(userId: string, input: UpdateUserPreferencesInput): Promise<UserProfile | null>;
+	listMarketingContacts(options?: { onlyVerified?: boolean }): Promise<MarketingContact[]>;
 	deleteById(userId: string): Promise<boolean>;
 }
 
@@ -25,7 +48,14 @@ function toUserProfile(row: typeof users.$inferSelect): UserProfile {
 		name: row.name,
 		nickname: row.nickname,
 		nicknameConfirmed: row.nicknameConfirmed,
-		image: row.image ?? null
+		image: row.image ?? null,
+		privacyAccepted: row.privacyAccepted,
+		privacyAcceptedAt: row.privacyAcceptedAt ? row.privacyAcceptedAt.toISOString() : null,
+		privacyVersion: row.privacyVersion ?? null,
+		marketingOptIn: row.marketingOptIn,
+		marketingOptInUpdatedAt: row.marketingOptInUpdatedAt
+			? row.marketingOptInUpdatedAt.toISOString()
+			: null
 	};
 }
 
@@ -59,6 +89,66 @@ export function createUserRepository(dbProvider: () => AppDatabase = getDb): Use
 				.where(eq(users.id, userId))
 				.returning();
 			return updated ? toUserProfile(updated) : null;
+		},
+
+		async updatePreferences(
+			userId: string,
+			input: UpdateUserPreferencesInput
+		): Promise<UserProfile | null> {
+			const db = dbProvider();
+			const now = new Date();
+			const setPatch: Partial<typeof users.$inferInsert> = {
+				updatedAt: now
+			};
+
+			if (input.marketingOptIn !== undefined) {
+				setPatch.marketingOptIn = input.marketingOptIn;
+				setPatch.marketingOptInUpdatedAt = now;
+			}
+			if (input.privacyAccepted === true) {
+				setPatch.privacyAccepted = true;
+				setPatch.privacyAcceptedAt = now;
+				setPatch.privacyVersion = input.privacyVersion ?? CURRENT_PRIVACY_POLICY_VERSION;
+			}
+
+			const [updated] = await db
+				.update(users)
+				.set(setPatch)
+				.where(eq(users.id, userId))
+				.returning();
+			return updated ? toUserProfile(updated) : null;
+		},
+
+		async listMarketingContacts(options?: { onlyVerified?: boolean }): Promise<MarketingContact[]> {
+			const db = dbProvider();
+			const onlyVerified = options?.onlyVerified ?? true;
+			const whereClause = onlyVerified
+				? and(eq(users.marketingOptIn, true), eq(users.emailVerified, true))
+				: eq(users.marketingOptIn, true);
+
+			const rows = await db
+				.select({
+					email: users.email,
+					nickname: users.nickname,
+					emailVerified: users.emailVerified,
+					marketingOptInUpdatedAt: users.marketingOptInUpdatedAt,
+					privacyAcceptedAt: users.privacyAcceptedAt,
+					privacyVersion: users.privacyVersion
+				})
+				.from(users)
+				.where(whereClause)
+				.orderBy(desc(users.marketingOptInUpdatedAt), asc(users.email));
+
+			return rows.map((row) => ({
+				email: row.email,
+				nickname: row.nickname,
+				emailVerified: row.emailVerified,
+				marketingOptInUpdatedAt: row.marketingOptInUpdatedAt
+					? row.marketingOptInUpdatedAt.toISOString()
+					: null,
+				privacyAcceptedAt: row.privacyAcceptedAt ? row.privacyAcceptedAt.toISOString() : null,
+				privacyVersion: row.privacyVersion ?? null
+			}));
 		},
 
 		async deleteById(userId: string): Promise<boolean> {

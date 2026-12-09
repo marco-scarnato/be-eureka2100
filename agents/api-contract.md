@@ -75,10 +75,14 @@ Body:
 	"email": "player@example.com",
 	"password": "password123",
 	"name": "PlayerOne",
-	"nickname": "PlayerOne"
+	"nickname": "PlayerOne",
+	"privacyAccepted": true,
+	"marketingOptIn": false
 }
 ```
 
+- Richiede `privacyAccepted: true` (altrimenti `400 BAD_REQUEST`) e salva timestamp + versione informativa (`privacyAcceptedAt`, `privacyVersion`).
+- `marketingOptIn` è facoltativo (default `false`); se `true` salva `marketingOptInUpdatedAt`.
 - Valida `nickname` (3–20 caratteri `[a-zA-Z0-9_-]`, univoco case-insensitive).
 - Invia automaticamente un codice OTP a 6 cifre via email (scadenza 10 minuti, max 5 tentativi) e ritorna `token: null` fino alla verifica.
 - `409 Conflict` se email o nickname risultano già registrati.
@@ -136,18 +140,32 @@ Restituisce la sessione corrente o `null`.
 		"name": "PlayerOne",
 		"nickname": "PlayerOne",
 		"nicknameConfirmed": true,
-		"image": null
+		"image": null,
+		"privacyAccepted": true,
+		"privacyAcceptedAt": "2026-12-09T09:55:00.000Z",
+		"privacyVersion": "2026-12-09",
+		"marketingOptIn": false,
+		"marketingOptInUpdatedAt": null
 	}
 }
 ```
 
 ### `PATCH /api/v1/users/me` (Autenticata)
 
-Body: `{ "nickname": "NuovoNick" }`
+Body (almeno un campo richiesto):
 
-- Verifica formato e unicità case-insensitive, imposta `nicknameConfirmed: true`.
+```json
+{
+	"nickname": "NuovoNick",
+	"marketingOptIn": true,
+	"privacyAccepted": true
+}
+```
+
+- Verifica formato e unicità case-insensitive se presente `nickname` (imposta `nicknameConfirmed: true`).
+- Aggiorna consenso email marketing (`marketingOptIn` + timestamp `marketingOptInUpdatedAt`) e/o accettazione privacy.
 - **200 OK**: `{ "user": { ... } }`
-- **409 Conflict** se già usato da un altro account.
+- **409 Conflict** se il nickname è già usato da un altro account.
 
 ### `DELETE /api/v1/users/me` (Autenticata)
 
@@ -231,3 +249,23 @@ Restituisce la classifica pubblica **Top 1–10** e la riga personale **`me`** (
 
 Formula percentuale:
 `topPercent = Math.max(1, Math.min(100, Math.ceil((rank / totalPlayers) * 100)))`.
+
+---
+
+## 5. Admin & Export Marketing (`/api/v1/admin/*`)
+
+### `GET /api/v1/admin/marketing-contacts` (Admin API Key)
+
+Richiede header `x-admin-api-key: <ADMIN_API_KEY>` (oppure `Authorization: Bearer <ADMIN_API_KEY>`).
+
+Query opzionali:
+
+- `format=json|csv` (default `json`)
+- `includeUnverified=true` (di default esporta solo utenti con `marketingOptIn = true` **e** `emailVerified = true`)
+
+Risposte:
+
+- **200 OK** (`format=json`): `{ "total": 42, "onlyVerified": true, "generatedAt": "...", "contacts": [...] }`
+- **200 OK** (`format=csv`): file `eureka2100-marketing-contacts.csv` (`text/csv; charset=utf-8`) con protezione formula-injection.
+- **401 Unauthorized** se la chiave manca o non è valida.
+- **503 Service Unavailable** (`ADMIN_API_NOT_CONFIGURED`) se `ADMIN_API_KEY` non è impostata sul server.

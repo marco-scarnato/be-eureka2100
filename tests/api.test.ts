@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { CURRENT_PRIVACY_POLICY_VERSION } from '../src/config/privacy.js';
 import type { SortDirection } from '../src/config/games.js';
 import { createApp } from '../src/createApp.js';
 import type { AuthUserContext } from '../src/middleware/auth.js';
@@ -10,11 +11,16 @@ import type {
 	UpsertScoreOutcome,
 	UserRankEntry
 } from '../src/repositories/leaderboardRepository.js';
-import type { UserProfile, UserRepository } from '../src/repositories/userRepository.js';
+import type {
+	MarketingContact,
+	UserProfile,
+	UserRepository
+} from '../src/repositories/userRepository.js';
 import { createLeaderboardService } from '../src/services/leaderboardService.js';
 import { createUserService } from '../src/services/userService.js';
 
 function createInMemoryRepos() {
+	const nowIso = '2026-12-09T09:00:00.000Z';
 	const usersMap = new Map<string, UserProfile>([
 		[
 			'u-1',
@@ -24,7 +30,12 @@ function createInMemoryRepos() {
 				name: 'Marco',
 				nickname: 'Marco',
 				nicknameConfirmed: true,
-				image: null
+				image: null,
+				privacyAccepted: true,
+				privacyAcceptedAt: nowIso,
+				privacyVersion: CURRENT_PRIVACY_POLICY_VERSION,
+				marketingOptIn: true,
+				marketingOptInUpdatedAt: nowIso
 			}
 		],
 		[
@@ -35,20 +46,37 @@ function createInMemoryRepos() {
 				name: 'Elena',
 				nickname: 'Elena',
 				nicknameConfirmed: true,
-				image: null
+				image: null,
+				privacyAccepted: true,
+				privacyAcceptedAt: nowIso,
+				privacyVersion: CURRENT_PRIVACY_POLICY_VERSION,
+				marketingOptIn: false,
+				marketingOptInUpdatedAt: null
 			}
 		]
 	]);
 
+	const verifiedMap = new Map<string, boolean>([
+		['u-1', true],
+		['u-2', true]
+	]);
+
 	for (let i = 3; i <= 15; i += 1) {
+		const isUnverifiedSubscriber = i === 3;
 		usersMap.set(`u-${i}`, {
 			id: `u-${i}`,
-			email: `p${i}@example.com`,
+			email: isUnverifiedSubscriber ? '=unverified@example.com' : `p${i}@example.com`,
 			name: `Player ${i}`,
 			nickname: `Player_${i}`,
 			nicknameConfirmed: true,
-			image: null
+			image: null,
+			privacyAccepted: true,
+			privacyAcceptedAt: nowIso,
+			privacyVersion: CURRENT_PRIVACY_POLICY_VERSION,
+			marketingOptIn: isUnverifiedSubscriber,
+			marketingOptInUpdatedAt: isUnverifiedSubscriber ? nowIso : null
 		});
+		verifiedMap.set(`u-${i}`, !isUnverifiedSubscriber);
 	}
 
 	const entries: StoredLeaderboardEntry[] = [];
@@ -72,8 +100,50 @@ function createInMemoryRepos() {
 			usersMap.set(userId, updated);
 			return updated;
 		},
+		async updatePreferences(userId, input) {
+			const existing = usersMap.get(userId);
+			if (!existing) return null;
+			const timestamp = new Date().toISOString();
+			const updated: UserProfile = {
+				...existing,
+				...(input.marketingOptIn !== undefined
+					? {
+							marketingOptIn: input.marketingOptIn,
+							marketingOptInUpdatedAt: timestamp
+						}
+					: {}),
+				...(input.privacyAccepted === true
+					? {
+							privacyAccepted: true,
+							privacyAcceptedAt: timestamp,
+							privacyVersion: input.privacyVersion ?? CURRENT_PRIVACY_POLICY_VERSION
+						}
+					: {})
+			};
+			usersMap.set(userId, updated);
+			return updated;
+		},
+		async listMarketingContacts(options) {
+			const onlyVerified = options?.onlyVerified ?? true;
+			const list: MarketingContact[] = [];
+			for (const user of usersMap.values()) {
+				const emailVerified = verifiedMap.get(user.id) ?? false;
+				if (!user.marketingOptIn) continue;
+				if (onlyVerified && !emailVerified) continue;
+				list.push({
+					email: user.email,
+					nickname: user.nickname,
+					emailVerified,
+					marketingOptInUpdatedAt: user.marketingOptInUpdatedAt,
+					privacyAcceptedAt: user.privacyAcceptedAt,
+					privacyVersion: user.privacyVersion
+				});
+			}
+			return list;
+		},
 		async deleteById(userId) {
 			const existed = usersMap.delete(userId);
+			verifiedMap.delete(userId);
 			if (!existed) return false;
 			for (let i = entries.length - 1; i >= 0; i -= 1) {
 				if (entries[i]?.userId === userId) {
@@ -163,7 +233,7 @@ function createInMemoryRepos() {
 	return { usersMap, entries, userRepo, lbRepo };
 }
 
-function buildTestApp(dbHealthy = true) {
+function buildTestApp(dbHealthy = true, adminApiKey?: string) {
 	const { usersMap, entries, userRepo, lbRepo } = createInMemoryRepos();
 	const userService = createUserService(userRepo);
 	const leaderboardService = createLeaderboardService(lbRepo);
@@ -171,6 +241,7 @@ function buildTestApp(dbHealthy = true) {
 	const app = createApp({
 		corsOrigins: ['http://localhost:5173'],
 		isGoogleOAuthConfigured: false,
+		adminApiKey,
 		checkDbHealth: async () => dbHealthy,
 		resolveSession: async (c): Promise<AuthUserContext | null> => {
 			const header = c.req.header('x-test-user');
@@ -396,5 +467,76 @@ describe('HTTP API routes', () => {
 		const lbBody = (await lbRes.json()) as { top: unknown[]; totalPlayers: number };
 		expect(lbBody.totalPlayers).toBe(0);
 		expect(lbBody.top).toEqual([]);
+	});
+
+	it('updates marketing preference via PATCH /me and exports marketing contacts via admin API', async () => {
+		const unconfiguredApp = buildTestApp(true).app;
+		const unconfiguredRes = await unconfiguredApp.request('/api/v1/admin/marketing-contacts');
+		expect(unconfiguredRes.status).toBe(503);
+
+		const adminKey = 'super-secret-admin-key-2026-abcdef';
+		const { app } = buildTestApp(true, adminKey);
+
+		const missingKey = await app.request('/api/v1/admin/marketing-contacts');
+		expect(missingKey.status).toBe(401);
+
+		const wrongKey = await app.request('/api/v1/admin/marketing-contacts', {
+			headers: { 'x-admin-api-key': 'wrong-key' }
+		});
+		expect(wrongKey.status).toBe(401);
+
+		const emptyPatch = await app.request('/api/v1/users/me', {
+			method: 'PATCH',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-2' },
+			body: JSON.stringify({})
+		});
+		expect(emptyPatch.status).toBe(400);
+
+		const optInRes = await app.request('/api/v1/users/me', {
+			method: 'PATCH',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-2' },
+			body: JSON.stringify({ marketingOptIn: true })
+		});
+		expect(optInRes.status).toBe(200);
+		expect(await optInRes.json()).toMatchObject({
+			user: { id: 'u-2', marketingOptIn: true }
+		});
+
+		const optOutRes = await app.request('/api/v1/users/me', {
+			method: 'PATCH',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
+			body: JSON.stringify({ marketingOptIn: false })
+		});
+		expect(optOutRes.status).toBe(200);
+
+		const verifiedJson = await app.request('/api/v1/admin/marketing-contacts', {
+			headers: { 'x-admin-api-key': adminKey }
+		});
+		expect(verifiedJson.status).toBe(200);
+		const jsonBody = (await verifiedJson.json()) as {
+			total: number;
+			onlyVerified: boolean;
+			contacts: Array<{ email: string; emailVerified: boolean }>;
+		};
+		expect(jsonBody.onlyVerified).toBe(true);
+		expect(jsonBody.total).toBe(1);
+		expect(jsonBody.contacts[0]?.email).toBe('elena@example.com');
+
+		const allCsv = await app.request(
+			'/api/v1/admin/marketing-contacts?format=csv&includeUnverified=true',
+			{
+				headers: { Authorization: `Bearer ${adminKey}` }
+			}
+		);
+		expect(allCsv.status).toBe(200);
+		expect(allCsv.headers.get('content-type')).toContain('text/csv');
+		const csvText = await allCsv.text();
+		expect(csvText).toContain('elena@example.com,Elena,true');
+		expect(csvText).toContain("'=unverified@example.com,Player_3,false");
+
+		const badFormat = await app.request('/api/v1/admin/marketing-contacts?format=xml', {
+			headers: { 'x-admin-api-key': adminKey }
+		});
+		expect(badFormat.status).toBe(400);
 	});
 });

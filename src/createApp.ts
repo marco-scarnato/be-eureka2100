@@ -7,9 +7,11 @@ import { checkDbHealth } from './db/index.js';
 import { handleAppError } from './lib/errors.js';
 import {
 	createOptionalAuthMiddleware,
+	createRequireAdminMiddleware,
 	createRequireAuthMiddleware,
 	type SessionResolver
 } from './middleware/auth.js';
+import { createAdminRouter } from './routes/admin.js';
 import { createGamesRouter } from './routes/games.js';
 import { createHealthRouter } from './routes/health.js';
 import { createLeaderboardsRouter, createScoresRouter } from './routes/leaderboards.js';
@@ -20,6 +22,7 @@ import { userService, type UserService } from './services/userService.js';
 export interface AppDependencies {
 	corsOrigins?: string[];
 	isGoogleOAuthConfigured?: boolean;
+	adminApiKey?: string | undefined;
 	checkDbHealth?: () => Promise<boolean>;
 	resolveSession?: SessionResolver;
 	authHandler?: (req: Request) => Promise<Response>;
@@ -31,6 +34,7 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	const env = deps.corsOrigins && deps.isGoogleOAuthConfigured !== undefined ? null : getEnv();
 	const corsOrigins = deps.corsOrigins ?? env!.CORS_ORIGINS;
 	const isGoogleOAuthConfigured = deps.isGoogleOAuthConfigured ?? env!.isGoogleOAuthConfigured;
+	const adminApiKey = 'adminApiKey' in deps ? deps.adminApiKey : env?.ADMIN_API_KEY;
 	const dbHealthCheck = deps.checkDbHealth ?? checkDbHealth;
 	const resolveSession: SessionResolver =
 		deps.resolveSession ?? ((c) => resolveAuthSession(c.req.raw.headers));
@@ -38,6 +42,8 @@ export function createApp(deps: AppDependencies = {}): Hono {
 
 	const optionalAuth = createOptionalAuthMiddleware(resolveSession);
 	const requireAuth = createRequireAuthMiddleware(resolveSession);
+	const requireAdmin = createRequireAdminMiddleware(adminApiKey);
+	const resolvedUserService = deps.userService ?? userService;
 
 	const app = new Hono();
 
@@ -48,7 +54,7 @@ export function createApp(deps: AppDependencies = {}): Hono {
 			origin: corsOrigins,
 			credentials: true,
 			allowMethods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS'],
-			allowHeaders: ['Content-Type', 'Authorization'],
+			allowHeaders: ['Content-Type', 'Authorization', 'x-admin-api-key'],
 			exposeHeaders: ['set-auth-token']
 		})
 	);
@@ -82,9 +88,17 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	app.route(
 		'/api/v1/users',
 		createUsersRouter({
-			userService: deps.userService ?? userService,
+			userService: resolvedUserService,
 			optionalAuth,
 			requireAuth
+		})
+	);
+
+	app.route(
+		'/api/v1/admin',
+		createAdminRouter({
+			userService: resolvedUserService,
+			requireAdmin
 		})
 	);
 

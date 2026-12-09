@@ -4,6 +4,7 @@ import { APIError } from 'better-auth/api';
 import { bearer } from 'better-auth/plugins/bearer';
 import { emailOTP } from 'better-auth/plugins/email-otp';
 import { getEnv } from '../config/env.js';
+import { CURRENT_PRIVACY_POLICY_VERSION } from '../config/privacy.js';
 import { getDb } from '../db/index.js';
 import { accounts, sessions, users, verifications } from '../db/schema.js';
 import { sendOtpEmail } from '../lib/email.js';
@@ -101,17 +102,61 @@ function createAuthInstance() {
 					required: false,
 					defaultValue: false,
 					input: false
+				},
+				privacyAccepted: {
+					type: 'boolean',
+					required: false,
+					defaultValue: false,
+					input: true
+				},
+				privacyAcceptedAt: {
+					type: 'date',
+					required: false,
+					input: false
+				},
+				privacyVersion: {
+					type: 'string',
+					required: false,
+					input: false
+				},
+				marketingOptIn: {
+					type: 'boolean',
+					required: false,
+					defaultValue: false,
+					input: true
+				},
+				marketingOptInUpdatedAt: {
+					type: 'date',
+					required: false,
+					input: false
 				}
 			}
 		},
 		databaseHooks: {
 			user: {
 				create: {
-					before: async (user) => {
-						const rawNickname =
-							typeof (user as Record<string, unknown>).nickname === 'string'
-								? ((user as Record<string, unknown>).nickname as string).trim()
-								: '';
+					before: async (user, context) => {
+						const raw = user as Record<string, unknown>;
+						const privacyAccepted = raw.privacyAccepted === true;
+						const marketingOptIn = raw.marketingOptIn === true;
+						const isEmailSignUp = context?.path === '/sign-up/email';
+
+						if (isEmailSignUp && !privacyAccepted) {
+							throw new APIError('BAD_REQUEST', {
+								message: "Devi accettare l'Informativa sulla Privacy per registrarti"
+							});
+						}
+
+						const now = new Date();
+						const consentData = {
+							privacyAccepted,
+							privacyAcceptedAt: privacyAccepted ? now : null,
+							privacyVersion: privacyAccepted ? CURRENT_PRIVACY_POLICY_VERSION : null,
+							marketingOptIn,
+							marketingOptInUpdatedAt: marketingOptIn ? now : null
+						};
+
+						const rawNickname = typeof raw.nickname === 'string' ? raw.nickname.trim() : '';
 
 						if (rawNickname.length > 0) {
 							const parsed = nicknameSchema.safeParse(rawNickname);
@@ -128,6 +173,7 @@ function createAuthInstance() {
 							return {
 								data: {
 									...user,
+									...consentData,
 									nickname: parsed.data,
 									nicknameConfirmed: true
 								}
@@ -138,6 +184,7 @@ function createAuthInstance() {
 						return {
 							data: {
 								...user,
+								...consentData,
 								nickname: generated,
 								nicknameConfirmed: false
 							}

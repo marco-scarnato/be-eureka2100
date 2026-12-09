@@ -22,10 +22,18 @@ export const users = pgTable(
 		image: text('image'),
 		nickname: text('nickname').notNull(),
 		nicknameConfirmed: boolean('nickname_confirmed').notNull().default(true),
+		privacyAccepted: boolean('privacy_accepted').notNull().default(false),
+		privacyAcceptedAt: timestamp('privacy_accepted_at', { withTimezone: true }),
+		privacyVersion: text('privacy_version'),
+		marketingOptIn: boolean('marketing_opt_in').notNull().default(false),
+		marketingOptInUpdatedAt: timestamp('marketing_opt_in_updated_at', { withTimezone: true }),
 		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
 		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
 	},
-	(table) => [uniqueIndex('idx_users_nickname_lower').on(sql`lower(${table.nickname})`)]
+	(table) => [
+		uniqueIndex('idx_users_nickname_lower').on(sql`lower(${table.nickname})`),
+		index('idx_users_marketing_opt_in').on(table.marketingOptIn, table.emailVerified)
+	]
 );
 
 export const sessions = pgTable('sessions', {

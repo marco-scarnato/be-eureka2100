@@ -4,9 +4,19 @@ import { nicknameSchema, parseJsonBody } from '../lib/validation.js';
 import { getRequiredAuthUser, type AuthMiddlewareEnv } from '../middleware/auth.js';
 import type { UserService } from '../services/userService.js';
 
-const updateProfileSchema = z.object({
-	nickname: nicknameSchema
-});
+const updateProfileSchema = z
+	.object({
+		nickname: nicknameSchema.optional(),
+		marketingOptIn: z.boolean().optional(),
+		privacyAccepted: z.literal(true).optional()
+	})
+	.refine(
+		(data) =>
+			data.nickname !== undefined ||
+			data.marketingOptIn !== undefined ||
+			data.privacyAccepted !== undefined,
+		{ message: 'Specifica almeno un campo da aggiornare' }
+	);
 
 const deleteAccountSchema = z.object({
 	confirmation: z
@@ -42,7 +52,11 @@ export function createUsersRouter(deps: UsersRouteDeps): Hono<AuthMiddlewareEnv>
 	router.patch('/me', deps.requireAuth, async (c) => {
 		const authUser = getRequiredAuthUser(c);
 		const payload = await parseJsonBody(c, updateProfileSchema);
-		const user = await deps.userService.updateNickname(authUser.id, payload.nickname);
+		const user = await deps.userService.updateProfile(authUser.id, {
+			...(payload.nickname !== undefined ? { nickname: payload.nickname } : {}),
+			...(payload.marketingOptIn !== undefined ? { marketingOptIn: payload.marketingOptIn } : {}),
+			...(payload.privacyAccepted !== undefined ? { privacyAccepted: payload.privacyAccepted } : {})
+		});
 		return c.json({ user });
 	});
 
