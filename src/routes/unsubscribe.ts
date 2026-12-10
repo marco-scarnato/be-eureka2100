@@ -7,13 +7,24 @@ export interface UnsubscribeRouteDeps {
 	secret: string;
 }
 
+function escapeHtml(raw: string): string {
+	return raw
+		.replace(/&/g, '&amp;')
+		.replace(/</g, '&lt;')
+		.replace(/>/g, '&gt;')
+		.replace(/"/g, '&quot;')
+		.replace(/'/g, '&#39;');
+}
+
 function renderHtmlPage(title: string, message: string): string {
+	const safeTitle = escapeHtml(title);
+	const safeMessage = escapeHtml(message);
 	return `<!doctype html>
 <html lang="it">
 <head>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>${title} — Eureka 2100!</title>
+	<title>${safeTitle} — Eureka 2100!</title>
 	<style>
 		body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #070a12; color: #eef4ff; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
 		main { max-width: 460px; background: #101626; border: 1px solid #23304f; border-top: 3px solid #38bdf8; border-radius: 14px; padding: 28px; }
@@ -23,8 +34,8 @@ function renderHtmlPage(title: string, message: string): string {
 </head>
 <body>
 	<main>
-		<h1>${title}</h1>
-		<p>${message}</p>
+		<h1>${safeTitle}</h1>
+		<p>${safeMessage}</p>
 	</main>
 </body>
 </html>`;

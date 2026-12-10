@@ -28,9 +28,18 @@ describe('game registry', () => {
 		expect(getGameConfig('tetromix')?.title).toBe('Tetromix');
 		expect(getGameConfig('unknown-game')).toBeUndefined();
 
-		const sprint = getGameModeConfig('tetromix', 'sprint40');
-		expect(sprint?.modeConfig.sortDirection).toBe('asc');
-		expect(sprint?.modeConfig.metricUnit).toBe('seconds');
+		const quordle = getGameModeConfig('wordle', 'quordle');
+		expect(quordle?.modeConfig.sortDirection).toBe('desc');
+		expect(quordle?.modeConfig.metricUnit).toBe('points');
+
+		expect(getGameModeConfig('vita-da-imperatore', 'story')?.modeConfig.label).toBe(
+			'Storia (35 Round)'
+		);
+		expect(getGameModeConfig('vita-da-imperatore', 'normal')).toBeUndefined();
+		expect(getGameModeConfig('pac-maze', 'arcade')).toBeDefined();
+		expect(getGameModeConfig('pac-maze', 'turbo')).toBeUndefined();
+		expect(getGameModeConfig('tetromix', 'marathon')).toBeDefined();
+		expect(getGameModeConfig('tetromix', 'sprint40')).toBeUndefined();
 
 		expect(getGameModeConfig('tetromix', 'non-existent')).toBeUndefined();
 		expect(getGameModeConfig('unknown', 'easy')).toBeUndefined();
@@ -44,9 +53,16 @@ describe('game registry', () => {
 		expect(isValidScoreForMode(marathon, 12.5)).toBe(false);
 		expect(isValidScoreForMode(marathon, Number.NaN)).toBe(false);
 
-		const sprint = getGameModeConfig('tetromix', 'sprint40')!.modeConfig;
-		expect(isValidScoreForMode(sprint, 48)).toBe(true);
-		expect(isValidScoreForMode(sprint, 48.5)).toBe(true);
-		expect(isValidScoreForMode(sprint, 0)).toBe(false);
+		const syntheticSecondsMode = {
+			mode: 'timed',
+			label: 'Timed',
+			metricUnit: 'seconds' as const,
+			sortDirection: 'asc' as const,
+			minScore: 1,
+			maxScore: 86_400
+		};
+		expect(isValidScoreForMode(syntheticSecondsMode, 48)).toBe(true);
+		expect(isValidScoreForMode(syntheticSecondsMode, 48.5)).toBe(true);
+		expect(isValidScoreForMode(syntheticSecondsMode, 0)).toBe(false);
 	});
 });

@@ -90,6 +90,14 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 				sortDirection: 'desc',
 				minScore: 0,
 				maxScore: 100_000
+			},
+			{
+				mode: 'quordle',
+				label: 'Griglia (Quordle)',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
 			}
 		]
 	},
@@ -174,24 +182,8 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 		title: 'Vita da Imperatore',
 		modes: [
 			{
-				mode: 'normal',
-				label: 'Regno Classico',
-				metricUnit: 'points',
-				sortDirection: 'desc',
-				minScore: 0,
-				maxScore: 1_000_000
-			},
-			{
-				mode: 'hard',
-				label: 'Pugno di Ferro',
-				metricUnit: 'points',
-				sortDirection: 'desc',
-				minScore: 0,
-				maxScore: 1_000_000
-			},
-			{
-				mode: 'daily',
-				label: 'Sfida del Giorno',
+				mode: 'story',
+				label: 'Storia (35 Round)',
 				metricUnit: 'points',
 				sortDirection: 'desc',
 				minScore: 0,
@@ -232,22 +224,6 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 				sortDirection: 'desc',
 				minScore: 0,
 				maxScore: 10_000_000
-			},
-			{
-				mode: 'sprint40',
-				label: 'Sprint 40 Righe',
-				metricUnit: 'seconds',
-				sortDirection: 'asc',
-				minScore: 1,
-				maxScore: 86_400
-			},
-			{
-				mode: 'turbo',
-				label: 'Turbo',
-				metricUnit: 'points',
-				sortDirection: 'desc',
-				minScore: 0,
-				maxScore: 10_000_000
 			}
 		]
 	},
@@ -258,22 +234,6 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 			{
 				mode: 'arcade',
 				label: 'Arcade',
-				metricUnit: 'points',
-				sortDirection: 'desc',
-				minScore: 0,
-				maxScore: 10_000_000
-			},
-			{
-				mode: 'relaxed',
-				label: 'Rilassata',
-				metricUnit: 'points',
-				sortDirection: 'desc',
-				minScore: 0,
-				maxScore: 10_000_000
-			},
-			{
-				mode: 'turbo',
-				label: 'Turbo',
 				metricUnit: 'points',
 				sortDirection: 'desc',
 				minScore: 0,

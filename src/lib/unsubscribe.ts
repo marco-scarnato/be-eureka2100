@@ -9,10 +9,13 @@ function signPayload(encodedPayload: string, secret: string): string {
 	return createHmac('sha256', secret).update(encodedPayload).digest('base64url');
 }
 
+const UNSUBSCRIBE_TOKEN_MAX_AGE_MS = 90 * 24 * 60 * 60 * 1000;
+
 export function createUnsubscribeToken(userId: string, email: string, secret: string): string {
-	const encodedPayload = Buffer.from(JSON.stringify({ u: userId, e: email }), 'utf8').toString(
-		'base64url'
-	);
+	const encodedPayload = Buffer.from(
+		JSON.stringify({ u: userId, e: email, iat: Date.now() }),
+		'utf8'
+	).toString('base64url');
 	const signature = signPayload(encodedPayload, secret);
 	return `${encodedPayload}.${signature}`;
 }
@@ -39,7 +42,13 @@ export function verifyUnsubscribeToken(token: string, secret: string): Unsubscri
 		const parsed = JSON.parse(Buffer.from(encodedPayload, 'base64url').toString('utf8')) as {
 			u?: unknown;
 			e?: unknown;
+			iat?: unknown;
 		};
+		if (typeof parsed.iat === 'number') {
+			if (!Number.isFinite(parsed.iat) || Date.now() - parsed.iat > UNSUBSCRIBE_TOKEN_MAX_AGE_MS) {
+				return null;
+			}
+		}
 		if (typeof parsed.u === 'string' && parsed.u.length > 0 && typeof parsed.e === 'string') {
 			return { userId: parsed.u, email: parsed.e };
 		}

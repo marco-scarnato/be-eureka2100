@@ -60,10 +60,24 @@ export function createUsersRouter(deps: UsersRouteDeps): Hono<AuthMiddlewareEnv>
 		return c.json({ user });
 	});
 
+	const SESSION_COOKIE_NAMES = [
+		'better-auth.session_token',
+		'__Secure-better-auth.session_token',
+		'better-auth.session_data',
+		'__Secure-better-auth.session_data'
+	] as const;
+
 	router.delete('/me', deps.requireAuth, async (c) => {
 		const authUser = getRequiredAuthUser(c);
 		await parseJsonBody(c, deleteAccountSchema);
 		await deps.userService.deleteAccount(authUser.id);
+		for (const name of SESSION_COOKIE_NAMES) {
+			const isSecure = name.startsWith('__Secure-');
+			const attrs = isSecure
+				? 'Path=/; Max-Age=0; HttpOnly; SameSite=None; Secure'
+				: 'Path=/; Max-Age=0; HttpOnly; SameSite=Lax';
+			c.header('Set-Cookie', `${name}=; ${attrs}`, { append: true });
+		}
 		return c.json({ deleted: true });
 	});
 

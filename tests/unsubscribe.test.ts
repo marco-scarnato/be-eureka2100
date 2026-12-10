@@ -52,5 +52,16 @@ describe('Signed 1-click unsubscribe', () => {
 
 		const badRes = await app.request('/api/v1/unsubscribe?token=tampered.signature');
 		expect(badRes.status).toBe(400);
+
+		const xssToken = createUnsubscribeToken(
+			'user-99',
+			'<script>alert(1)</script>@x.it',
+			TEST_SECRET
+		);
+		const xssRes = await app.request(`/api/v1/unsubscribe?token=${encodeURIComponent(xssToken)}`);
+		expect(xssRes.status).toBe(200);
+		const html = await xssRes.text();
+		expect(html).not.toContain('<script>');
+		expect(html).toContain('&lt;script&gt;');
 	});
 });

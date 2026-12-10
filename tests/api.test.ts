@@ -401,30 +401,30 @@ describe('HTTP API routes', () => {
 		});
 	});
 
-	it('ranks sprint40 ascending by elapsed seconds', async () => {
+	it('ranks wordle quordle and vita-da-imperatore story descending by points', async () => {
 		const { app } = buildTestApp();
 
 		await app.request('/api/v1/scores', {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
-			body: JSON.stringify({ gameId: 'tetromix', mode: 'sprint40', score: 92 })
+			body: JSON.stringify({ gameId: 'wordle', mode: 'quordle', score: 1500 })
 		});
 		await app.request('/api/v1/scores', {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-2' },
-			body: JSON.stringify({ gameId: 'tetromix', mode: 'sprint40', score: 65 })
+			body: JSON.stringify({ gameId: 'wordle', mode: 'quordle', score: 1950 })
 		});
 
-		const res = await app.request('/api/v1/leaderboards/tetromix/sprint40', {
+		const res = await app.request('/api/v1/leaderboards/wordle/quordle', {
 			headers: { 'x-test-user': 'u-1' }
 		});
 		expect(res.status).toBe(200);
 		expect(await res.json()).toMatchObject({
-			sortDirection: 'asc',
-			metricUnit: 'seconds',
+			sortDirection: 'desc',
+			metricUnit: 'points',
 			top: [
-				{ rank: 1, nickname: 'Elena', score: 65 },
-				{ rank: 2, nickname: 'Marco', score: 92 }
+				{ rank: 1, nickname: 'Elena', score: 1950 },
+				{ rank: 2, nickname: 'Marco', score: 1500 }
 			],
 			me: {
 				rank: 2,
@@ -433,6 +433,44 @@ describe('HTTP API routes', () => {
 				inTopTen: true
 			}
 		});
+
+		const storyRes = await app.request('/api/v1/scores', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
+			body: JSON.stringify({ gameId: 'vita-da-imperatore', mode: 'story', score: 2650 })
+		});
+		expect(storyRes.status).toBe(200);
+	});
+
+	it('updates privacyAccepted via PATCH /me and clears session cookies on DELETE /me', async () => {
+		const { app, usersMap } = buildTestApp();
+		const u1 = usersMap.get('u-1')!;
+		u1.privacyAccepted = false;
+		u1.privacyAcceptedAt = null;
+		u1.privacyVersion = null;
+
+		const acceptRes = await app.request('/api/v1/users/me', {
+			method: 'PATCH',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
+			body: JSON.stringify({ privacyAccepted: true })
+		});
+		expect(acceptRes.status).toBe(200);
+		expect(await acceptRes.json()).toMatchObject({
+			user: { id: 'u-1', privacyAccepted: true, privacyVersion: '2026-12-10' }
+		});
+
+		const deletedRes = await app.request('/api/v1/users/me', {
+			method: 'DELETE',
+			headers: { 'Content-Type': 'application/json', 'x-test-user': 'u-1' },
+			body: JSON.stringify({ confirmation: 'Confermo Eliminazione' })
+		});
+		expect(deletedRes.status).toBe(200);
+		const cookies = deletedRes.headers.getSetCookie?.() ?? [
+			deletedRes.headers.get('set-cookie') ?? ''
+		];
+		const joined = cookies.join(';');
+		expect(joined).toContain('better-auth.session_token=;');
+		expect(joined).toContain('Max-Age=0');
 	});
 
 	it('requires exact confirmation to delete account and removes user scores', async () => {
