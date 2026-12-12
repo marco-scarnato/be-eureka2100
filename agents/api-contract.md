@@ -41,26 +41,46 @@ Restituisce tutti i giochi e modalità registrati in `src/config/games.ts` + i p
 		{
 			"gameId": "tetromix",
 			"title": "Tetromix",
+			"category": "arcade",
+			"isNew": false,
 			"modes": [
 				{
 					"mode": "marathon",
 					"label": "Maratona",
 					"metricUnit": "points",
 					"sortDirection": "desc"
-				},
-				{
-					"mode": "sprint40",
-					"label": "Sprint 40 Righe",
-					"metricUnit": "seconds",
-					"sortDirection": "asc"
-				},
-				{ "mode": "turbo", "label": "Turbo", "metricUnit": "points", "sortDirection": "desc" }
+				}
 			]
 		}
 	],
 	"authProviders": { "emailPassword": true, "google": false }
 }
 ```
+
+### `GET /api/v1/games/popular` (Pubblica)
+
+Restituisce la classifica di popolarità dei giochi ordinata per `playsCount` decrescente (combinazione di `game_play_stats` e `leaderboard_entries`):
+
+```json
+{
+	"games": [
+		{
+			"gameId": "wordle",
+			"title": "Wordle",
+			"category": "parole",
+			"isNew": false,
+			"playsCount": 148,
+			"playersCount": 32
+		}
+	]
+}
+```
+
+### `POST /api/v1/games/:gameId/play` (Pubblica)
+
+Incrementa atomicamente il contatore `plays_count` di un gioco valido in `game_play_stats` (ritorna `404 GAME_NOT_FOUND` se `gameId` non esiste):
+
+- **200 OK**: `{ "gameId": "wordle", "playsCount": 149 }`
 
 ---
 

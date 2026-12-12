@@ -13,6 +13,8 @@ export interface GameModeConfig {
 export interface GameConfig {
 	gameId: string;
 	title: string;
+	category: string;
+	isNew?: boolean;
 	modes: readonly GameModeConfig[];
 }
 
@@ -20,6 +22,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'cocktail-guesser',
 		title: 'Cocktail Guesser',
+		category: 'trivia',
 		modes: [
 			{
 				mode: 'easy',
@@ -50,7 +53,16 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'wordle',
 		title: 'Wordle',
+		category: 'parole',
 		modes: [
+			{
+				mode: 'daily',
+				label: 'Sfida del Giorno',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			},
 			{
 				mode: '4',
 				label: '4 lettere',
@@ -104,6 +116,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'sudoku',
 		title: 'Sudoku',
+		category: 'logica',
 		modes: [
 			{
 				mode: 'easy',
@@ -142,6 +155,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'chess-mover',
 		title: 'Chess Mover',
+		category: 'logica',
 		modes: [
 			{
 				mode: 'all',
@@ -180,6 +194,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'vita-da-imperatore',
 		title: 'Vita da Imperatore',
+		category: 'strategia',
 		modes: [
 			{
 				mode: 'story',
@@ -194,6 +209,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'naughty-list-desk',
 		title: 'Naughty List Desk',
+		category: 'strategia',
 		modes: [
 			{
 				mode: 'standard',
@@ -216,6 +232,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'tetromix',
 		title: 'Tetromix',
+		category: 'arcade',
 		modes: [
 			{
 				mode: 'marathon',
@@ -230,6 +247,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'pac-maze',
 		title: 'Pac-Maze',
+		category: 'arcade',
 		modes: [
 			{
 				mode: 'arcade',
@@ -244,6 +262,7 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 	{
 		gameId: 'dice-of-destiny',
 		title: 'Dice of Destiny',
+		category: 'strategia',
 		modes: [
 			{
 				mode: 'standard',
@@ -252,6 +271,78 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 				sortDirection: 'desc',
 				minScore: 0,
 				maxScore: 100_000_000
+			}
+		]
+	},
+	{
+		gameId: 'quartets',
+		title: 'Quartets',
+		category: 'parole',
+		isNew: true,
+		modes: [
+			{
+				mode: 'daily',
+				label: 'Sfida del Giorno',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			},
+			{
+				mode: 'unlimited',
+				label: 'Illimitata',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			}
+		]
+	},
+	{
+		gameId: 'scale',
+		title: 'Scale',
+		category: 'parole',
+		isNew: true,
+		modes: [
+			{
+				mode: 'daily',
+				label: 'Sfida del Giorno',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			},
+			{
+				mode: 'unlimited',
+				label: 'Illimitata',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			}
+		]
+	},
+	{
+		gameId: 'survey',
+		title: 'Survey',
+		category: 'parole',
+		isNew: true,
+		modes: [
+			{
+				mode: 'daily',
+				label: 'Sfida del Giorno',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			},
+			{
+				mode: 'unlimited',
+				label: 'Illimitata',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
 			}
 		]
 	}
@@ -291,6 +382,8 @@ export function isValidScoreForMode(modeConfig: GameModeConfig, score: number): 
 export function listGamesCatalog(): Array<{
 	gameId: string;
 	title: string;
+	category: string;
+	isNew: boolean;
 	modes: Array<{
 		mode: string;
 		label: string;
@@ -301,6 +394,8 @@ export function listGamesCatalog(): Array<{
 	return GAME_REGISTRY.map((game) => ({
 		gameId: game.gameId,
 		title: game.title,
+		category: game.category,
+		isNew: Boolean(game.isNew),
 		modes: game.modes.map((m) => ({
 			mode: m.mode,
 			label: m.label,

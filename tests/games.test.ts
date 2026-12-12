@@ -8,8 +8,8 @@ import {
 } from '../src/config/games.js';
 
 describe('game registry', () => {
-	it('contains all 9 games from Eureka 2100!', () => {
-		expect(GAME_REGISTRY).toHaveLength(9);
+	it('contains all 12 games from Eureka 2100!', () => {
+		expect(GAME_REGISTRY).toHaveLength(12);
 		const ids = listGamesCatalog().map((g) => g.gameId);
 		expect(ids).toEqual([
 			'cocktail-guesser',
@@ -20,7 +20,10 @@ describe('game registry', () => {
 			'naughty-list-desk',
 			'tetromix',
 			'pac-maze',
-			'dice-of-destiny'
+			'dice-of-destiny',
+			'quartets',
+			'scale',
+			'survey'
 		]);
 	});
 
@@ -28,9 +31,20 @@ describe('game registry', () => {
 		expect(getGameConfig('tetromix')?.title).toBe('Tetromix');
 		expect(getGameConfig('unknown-game')).toBeUndefined();
 
+		const wordleDaily = getGameModeConfig('wordle', 'daily');
+		expect(wordleDaily?.modeConfig.sortDirection).toBe('desc');
+		expect(wordleDaily?.modeConfig.metricUnit).toBe('points');
+
 		const quordle = getGameModeConfig('wordle', 'quordle');
 		expect(quordle?.modeConfig.sortDirection).toBe('desc');
 		expect(quordle?.modeConfig.metricUnit).toBe('points');
+
+		expect(getGameModeConfig('quartets', 'daily')?.modeConfig.label).toBe('Sfida del Giorno');
+		expect(getGameModeConfig('quartets', 'unlimited')?.modeConfig.label).toBe('Illimitata');
+		expect(getGameModeConfig('scale', 'daily')).toBeDefined();
+		expect(getGameModeConfig('scale', 'unlimited')).toBeDefined();
+		expect(getGameModeConfig('survey', 'daily')).toBeDefined();
+		expect(getGameModeConfig('survey', 'unlimited')).toBeDefined();
 
 		expect(getGameModeConfig('vita-da-imperatore', 'story')?.modeConfig.label).toBe(
 			'Storia (35 Round)'

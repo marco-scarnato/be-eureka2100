@@ -145,3 +145,9 @@ export const adminAuditLogs = pgTable(
 	},
 	(table) => [index('idx_admin_audit_logs_created_at').on(desc(table.createdAt))]
 );
+
+export const gamePlayStats = pgTable('game_play_stats', {
+	gameId: text('game_id').primaryKey(),
+	playsCount: integer('plays_count').notNull().default(0),
+	updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+});

@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { CURRENT_PRIVACY_POLICY_VERSION } from '../src/config/privacy.js';
 import type { SortDirection } from '../src/config/games.js';
+import { GAME_REGISTRY } from '../src/config/games.js';
 import { createApp } from '../src/createApp.js';
 import type { AuthUserContext } from '../src/middleware/auth.js';
+import type { GameStatsRepository } from '../src/repositories/gameStatsRepository.js';
 import type {
 	LeaderboardRepository,
 	RankedLeaderboardRow,
@@ -239,11 +241,32 @@ function createInMemoryRepos() {
 		}
 	};
 
-	return { usersMap, entries, userRepo, lbRepo };
+	const playCounts = new Map<string, number>();
+	const gameStatsRepo: GameStatsRepository = {
+		async incrementPlayCount(gameId) {
+			const next = (playCounts.get(gameId) ?? 0) + 1;
+			playCounts.set(gameId, next);
+			return { gameId, playsCount: next };
+		},
+		async listPopularity() {
+			return GAME_REGISTRY.map((game) => {
+				const gameEntries = entries.filter((e) => e.gameId === game.gameId);
+				const attempts = gameEntries.reduce((sum, e) => sum + e.attemptsCount, 0);
+				const playersCount = new Set(gameEntries.map((e) => e.userId)).size;
+				return {
+					gameId: game.gameId,
+					playsCount: Math.max(playCounts.get(game.gameId) ?? 0, attempts),
+					playersCount
+				};
+			}).sort((a, b) => b.playsCount - a.playsCount || b.playersCount - a.playersCount);
+		}
+	};
+
+	return { usersMap, entries, userRepo, lbRepo, gameStatsRepo };
 }
 
 function buildTestApp(dbHealthy = true, adminApiKey?: string) {
-	const { usersMap, entries, userRepo, lbRepo } = createInMemoryRepos();
+	const { usersMap, entries, userRepo, lbRepo, gameStatsRepo } = createInMemoryRepos();
 	const userService = createUserService(userRepo);
 	const leaderboardService = createLeaderboardService(lbRepo);
 
@@ -259,6 +282,8 @@ function buildTestApp(dbHealthy = true, adminApiKey?: string) {
 			return user ?? null;
 		},
 		authHandler: async () => new Response(JSON.stringify({ ok: true }), { status: 200 }),
+		userRepository: userRepo,
+		gameStatsRepository: gameStatsRepo,
 		userService,
 		leaderboardService
 	});
@@ -282,12 +307,40 @@ describe('HTTP API routes', () => {
 		expect(errRes.status).toBe(503);
 	});
 
-	it('returns the 9 games catalog', async () => {
+	it('returns the 12 games catalog and tracks game popularity', async () => {
 		const { app } = buildTestApp();
 		const res = await app.request('/api/v1/games');
 		expect(res.status).toBe(200);
-		const body = (await res.json()) as { games: Array<{ gameId: string }> };
-		expect(body.games).toHaveLength(9);
+		const body = (await res.json()) as {
+			games: Array<{ gameId: string; category: string; isNew: boolean }>;
+		};
+		expect(body.games).toHaveLength(12);
+		expect(body.games.find((g) => g.gameId === 'quartets')).toMatchObject({
+			category: 'parole',
+			isNew: true
+		});
+
+		const unknownPlay = await app.request('/api/v1/games/non-existent/play', { method: 'POST' });
+		expect(unknownPlay.status).toBe(404);
+
+		const p1 = await app.request('/api/v1/games/quartets/play', { method: 'POST' });
+		expect(p1.status).toBe(200);
+		expect(await p1.json()).toEqual({ gameId: 'quartets', playsCount: 1 });
+
+		const p2 = await app.request('/api/v1/games/quartets/play', { method: 'POST' });
+		expect(p2.status).toBe(200);
+		expect(await p2.json()).toEqual({ gameId: 'quartets', playsCount: 2 });
+
+		const p3 = await app.request('/api/v1/games/wordle/play', { method: 'POST' });
+		expect(p3.status).toBe(200);
+
+		const popRes = await app.request('/api/v1/games/popular');
+		expect(popRes.status).toBe(200);
+		const popBody = (await popRes.json()) as {
+			games: Array<{ gameId: string; playsCount: number }>;
+		};
+		expect(popBody.games[0]).toMatchObject({ gameId: 'quartets', playsCount: 2 });
+		expect(popBody.games[1]).toMatchObject({ gameId: 'wordle', playsCount: 1 });
 	});
 
 	it('enforces auth on profile and updates nickname with uniqueness check', async () => {

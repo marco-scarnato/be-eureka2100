@@ -11,6 +11,10 @@ import {
 	createRequireAuthMiddleware,
 	type SessionResolver
 } from './middleware/auth.js';
+import {
+	gameStatsRepository,
+	type GameStatsRepository
+} from './repositories/gameStatsRepository.js';
 import { userRepository, type UserRepository } from './repositories/userRepository.js';
 import { createAdminRouter } from './routes/admin.js';
 import { createGamesRouter } from './routes/games.js';
@@ -31,6 +35,7 @@ export interface AppDependencies {
 	resolveSession?: SessionResolver;
 	authHandler?: (req: Request) => Promise<Response>;
 	userRepository?: UserRepository;
+	gameStatsRepository?: GameStatsRepository;
 	userService?: UserService;
 	adminService?: AdminService;
 	leaderboardService?: LeaderboardService;
@@ -56,6 +61,7 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	});
 
 	const resolvedUserRepo = deps.userRepository ?? userRepository;
+	const resolvedGameStatsRepo = deps.gameStatsRepository ?? gameStatsRepository;
 	const resolvedUserService = deps.userService ?? userService;
 	const resolvedUnsubscribeSecret =
 		deps.unsubscribeSecret ?? env?.BETTER_AUTH_SECRET ?? 'dev-unsubscribe-secret-fallback';
@@ -102,7 +108,8 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	app.route(
 		'/api/v1/games',
 		createGamesRouter({
-			isGoogleOAuthConfigured
+			isGoogleOAuthConfigured,
+			gameStatsRepository: resolvedGameStatsRepo
 		})
 	);
 
