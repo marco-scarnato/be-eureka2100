@@ -151,3 +151,38 @@ export const gamePlayStats = pgTable('game_play_stats', {
 	playsCount: integer('plays_count').notNull().default(0),
 	updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
 });
+
+export const dailyChallenges = pgTable(
+	'daily_challenges',
+	{
+		id: uuid('id').defaultRandom().primaryKey(),
+		dateKey: text('date_key').notNull(),
+		gameId: text('game_id').notNull(),
+		challengeNumber: integer('challenge_number').notNull(),
+		seed: text('seed').notNull(),
+		overrideKey: text('override_key'),
+		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+	},
+	(table) => [uniqueIndex('uq_daily_challenges_date_game').on(table.dateKey, table.gameId)]
+);
+
+export const surveyAnswerBuckets = pgTable(
+	'survey_answer_buckets',
+	{
+		id: uuid('id').defaultRandom().primaryKey(),
+		questionId: text('question_id').notNull(),
+		canonicalKey: text('canonical_key').notNull(),
+		displayLabel: text('display_label').notNull(),
+		aliases: jsonb('aliases').$type<string[]>().notNull().default([]),
+		votesCount: integer('votes_count').notNull().default(1),
+		gameplayVotes: integer('gameplay_votes').notNull().default(0),
+		postgameVotes: integer('postgame_votes').notNull().default(0),
+		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+	},
+	(table) => [
+		uniqueIndex('uq_survey_question_canonical').on(table.questionId, table.canonicalKey),
+		index('idx_survey_question_votes').on(table.questionId, desc(table.votesCount))
+	]
+);

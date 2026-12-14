@@ -39,6 +39,14 @@ describe('game registry', () => {
 		expect(quordle?.modeConfig.sortDirection).toBe('desc');
 		expect(quordle?.modeConfig.metricUnit).toBe('points');
 
+		const octordle = getGameModeConfig('wordle', 'octordle');
+		expect(octordle?.modeConfig.sortDirection).toBe('desc');
+		expect(octordle?.modeConfig.metricUnit).toBe('points');
+
+		const sedecordle = getGameModeConfig('wordle', 'sedecordle');
+		expect(sedecordle?.modeConfig.sortDirection).toBe('desc');
+		expect(sedecordle?.modeConfig.metricUnit).toBe('points');
+
 		expect(getGameModeConfig('quartets', 'daily')?.modeConfig.label).toBe('Sfida del Giorno');
 		expect(getGameModeConfig('quartets', 'unlimited')?.modeConfig.label).toBe('Illimitata');
 		expect(getGameModeConfig('scale', 'daily')).toBeDefined();

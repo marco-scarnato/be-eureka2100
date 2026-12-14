@@ -3,8 +3,24 @@ import { CURRENT_PRIVACY_POLICY_VERSION } from '../src/config/privacy.js';
 import type { SortDirection } from '../src/config/games.js';
 import { GAME_REGISTRY } from '../src/config/games.js';
 import { createApp } from '../src/createApp.js';
+import {
+	DAILY_GAME_IDS,
+	defaultDailySeed,
+	getDailyChallengeNumber,
+	type DailyGameId
+} from '../src/lib/dailyClock.js';
+import {
+	findMatchingSurveyBucket,
+	normalizeSurveyAnswer,
+	type SurveyBucketCandidate
+} from '../src/lib/surveyNormalizer.js';
 import type { AuthUserContext } from '../src/middleware/auth.js';
+import type {
+	DailyChallengeRecord,
+	DailyChallengeRepository
+} from '../src/repositories/dailyChallengeRepository.js';
 import type { GameStatsRepository } from '../src/repositories/gameStatsRepository.js';
+import { buildQuestionStats, type SurveyRepository } from '../src/repositories/surveyRepository.js';
 import type {
 	LeaderboardRepository,
 	RankedLeaderboardRow,
@@ -262,11 +278,123 @@ function createInMemoryRepos() {
 		}
 	};
 
-	return { usersMap, entries, userRepo, lbRepo, gameStatsRepo };
+	const dailyStore = new Map<string, DailyChallengeRecord>();
+	const dailyRepo: DailyChallengeRepository = {
+		async getOrCreateForDate(dateKey: string) {
+			const challengeNumber = getDailyChallengeNumber(dateKey);
+			return DAILY_GAME_IDS.map((gameId) => {
+				const key = `${dateKey}:${gameId}`;
+				let existing = dailyStore.get(key);
+				if (!existing) {
+					existing = {
+						dateKey,
+						gameId,
+						challengeNumber,
+						seed: defaultDailySeed(gameId, dateKey),
+						overrideKey: null
+					};
+					dailyStore.set(key, existing);
+				}
+				return existing;
+			});
+		},
+		async getOrCreateForGame(dateKey: string, gameId: DailyGameId) {
+			const list = await this.getOrCreateForDate(dateKey);
+			return list.find((r) => r.gameId === gameId)!;
+		}
+	};
+
+	interface StoredSurveyBucket extends SurveyBucketCandidate {
+		questionId: string;
+		gameplayVotes: number;
+		postgameVotes: number;
+	}
+	const surveyBuckets: StoredSurveyBucket[] = [];
+	const surveyRepo: SurveyRepository = {
+		async recordResponse(input) {
+			const norm = normalizeSurveyAnswer(input.rawAnswer);
+			if (!norm.valid) {
+				return { accepted: false, reason: norm.reason };
+			}
+			const existing = surveyBuckets.filter((b) => b.questionId === input.questionId);
+			const matched = findMatchingSurveyBucket(norm.canonicalKey, existing, input.matchedLabel);
+			const gpInc = input.source === 'gameplay' ? 1 : 0;
+			const pgInc = input.source === 'postgame' ? 1 : 0;
+			if (matched) {
+				matched.votesCount += 1;
+				matched.gameplayVotes += gpInc;
+				matched.postgameVotes += pgInc;
+				if (
+					norm.canonicalKey !== matched.canonicalKey &&
+					!matched.aliases.includes(norm.canonicalKey)
+				) {
+					matched.aliases.push(norm.canonicalKey);
+				}
+				return {
+					accepted: true,
+					merged: true,
+					bucket: {
+						canonicalKey: matched.canonicalKey,
+						displayLabel: matched.displayLabel,
+						votesCount: matched.votesCount
+					}
+				};
+			}
+			let canonicalKey = norm.canonicalKey;
+			let displayLabel = norm.displayLabel;
+			const aliases: string[] = [];
+			if (input.matchedLabel) {
+				const hint = normalizeSurveyAnswer(input.matchedLabel);
+				if (hint.valid) {
+					if (hint.canonicalKey !== canonicalKey) aliases.push(canonicalKey);
+					canonicalKey = hint.canonicalKey;
+					displayLabel = hint.displayLabel;
+				}
+			}
+			const created: StoredSurveyBucket = {
+				id: `sb-${surveyBuckets.length + 1}`,
+				questionId: input.questionId,
+				canonicalKey,
+				displayLabel,
+				aliases,
+				votesCount: 1,
+				gameplayVotes: gpInc,
+				postgameVotes: pgInc
+			};
+			surveyBuckets.push(created);
+			return {
+				accepted: true,
+				merged: false,
+				bucket: {
+					canonicalKey: created.canonicalKey,
+					displayLabel: created.displayLabel,
+					votesCount: created.votesCount
+				}
+			};
+		},
+		async getQuestionStats(questionId) {
+			return buildQuestionStats(
+				questionId,
+				surveyBuckets.filter((b) => b.questionId === questionId)
+			);
+		},
+		async exportAllStats() {
+			const ids = [...new Set(surveyBuckets.map((b) => b.questionId))];
+			return ids.map((id) =>
+				buildQuestionStats(
+					id,
+					surveyBuckets.filter((b) => b.questionId === id)
+				)
+			);
+		}
+	};
+
+	return { usersMap, entries, userRepo, lbRepo, gameStatsRepo, dailyRepo, surveyRepo };
 }
 
 function buildTestApp(dbHealthy = true, adminApiKey?: string) {
-	const { usersMap, entries, userRepo, lbRepo, gameStatsRepo } = createInMemoryRepos();
+	const { usersMap, entries, userRepo, lbRepo, gameStatsRepo, dailyRepo, surveyRepo } =
+		createInMemoryRepos();
 	const userService = createUserService(userRepo);
 	const leaderboardService = createLeaderboardService(lbRepo);
 
@@ -284,6 +412,8 @@ function buildTestApp(dbHealthy = true, adminApiKey?: string) {
 		authHandler: async () => new Response(JSON.stringify({ ok: true }), { status: 200 }),
 		userRepository: userRepo,
 		gameStatsRepository: gameStatsRepo,
+		dailyChallengeRepository: dailyRepo,
+		surveyRepository: surveyRepo,
 		userService,
 		leaderboardService
 	});
@@ -650,6 +780,84 @@ describe('HTTP API routes', () => {
 		expect(apiKeyMe.status).toBe(200);
 		expect(await apiKeyMe.json()).toMatchObject({
 			admin: { kind: 'api_key', role: 'super_admin' }
+		});
+	});
+
+	it('serves Europe/Rome daily challenges and collects deduplicated survey data', async () => {
+		const adminKey = 'super-secret-admin-key-2026-abcdef';
+		const { app } = buildTestApp(true, adminKey);
+
+		const dailyRes = await app.request('/api/v1/daily');
+		expect(dailyRes.status).toBe(200);
+		expect(dailyRes.headers.get('cache-control')).toBe('no-store');
+		const dailyBody = (await dailyRes.json()) as {
+			dateKey: string;
+			timezone: string;
+			challenges: Record<string, { gameId: string; seed: string }>;
+		};
+		expect(dailyBody.timezone).toBe('Europe/Rome');
+		expect(dailyBody.challenges.wordle?.gameId).toBe('wordle');
+		expect(dailyBody.challenges.quartets?.gameId).toBe('quartets');
+		expect(dailyBody.challenges.scale?.gameId).toBe('scale');
+		expect(dailyBody.challenges.survey?.gameId).toBe('survey');
+
+		const wordleDaily = await app.request('/api/v1/daily/wordle');
+		expect(wordleDaily.status).toBe(200);
+		expect(await wordleDaily.json()).toMatchObject({ gameId: 'wordle', timezone: 'Europe/Rome' });
+
+		const badDaily = await app.request('/api/v1/daily/tetromix');
+		expect(badDaily.status).toBe(404);
+
+		// Submit gameplay and postgame survey answers that should merge together
+		const r1 = await app.request('/api/v1/survey/responses', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({
+				questionId: 'sv-01',
+				answer: "l'ombrellone",
+				source: 'gameplay'
+			})
+		});
+		expect(r1.status).toBe(200);
+		expect(await r1.json()).toMatchObject({
+			accepted: true,
+			merged: false,
+			bucket: { canonicalKey: 'ombrellone', votesCount: 1 }
+		});
+
+		const r2 = await app.request('/api/v1/survey/responses', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({
+				questionId: 'sv-01',
+				answer: 'ombrelloni',
+				source: 'postgame'
+			})
+		});
+		expect(r2.status).toBe(200);
+		expect(await r2.json()).toMatchObject({
+			accepted: true,
+			merged: true,
+			bucket: { canonicalKey: 'ombrellone', votesCount: 2 }
+		});
+
+		const statsRes = await app.request('/api/v1/survey/stats/sv-01');
+		expect(statsRes.status).toBe(200);
+		expect(await statsRes.json()).toMatchObject({
+			questionId: 'sv-01',
+			totalVotes: 2,
+			uniqueAnswers: 1
+		});
+
+		const unauthExport = await app.request('/api/v1/survey/export');
+		expect(unauthExport.status).toBe(401);
+
+		const exportRes = await app.request('/api/v1/survey/export', {
+			headers: { 'x-admin-api-key': adminKey }
+		});
+		expect(exportRes.status).toBe(200);
+		expect(await exportRes.json()).toMatchObject({
+			totalQuestions: 1
 		});
 	});
 });

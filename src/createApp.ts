@@ -12,14 +12,21 @@ import {
 	type SessionResolver
 } from './middleware/auth.js';
 import {
+	dailyChallengeRepository,
+	type DailyChallengeRepository
+} from './repositories/dailyChallengeRepository.js';
+import {
 	gameStatsRepository,
 	type GameStatsRepository
 } from './repositories/gameStatsRepository.js';
+import { surveyRepository, type SurveyRepository } from './repositories/surveyRepository.js';
 import { userRepository, type UserRepository } from './repositories/userRepository.js';
 import { createAdminRouter } from './routes/admin.js';
+import { createDailyRouter } from './routes/daily.js';
 import { createGamesRouter } from './routes/games.js';
 import { createHealthRouter } from './routes/health.js';
 import { createLeaderboardsRouter, createScoresRouter } from './routes/leaderboards.js';
+import { createSurveyRouter } from './routes/survey.js';
 import { createUnsubscribeRouter } from './routes/unsubscribe.js';
 import { createUsersRouter } from './routes/users.js';
 import { createAdminService, type AdminService } from './services/adminService.js';
@@ -36,6 +43,8 @@ export interface AppDependencies {
 	authHandler?: (req: Request) => Promise<Response>;
 	userRepository?: UserRepository;
 	gameStatsRepository?: GameStatsRepository;
+	dailyChallengeRepository?: DailyChallengeRepository;
+	surveyRepository?: SurveyRepository;
 	userService?: UserService;
 	adminService?: AdminService;
 	leaderboardService?: LeaderboardService;
@@ -62,6 +71,8 @@ export function createApp(deps: AppDependencies = {}): Hono {
 
 	const resolvedUserRepo = deps.userRepository ?? userRepository;
 	const resolvedGameStatsRepo = deps.gameStatsRepository ?? gameStatsRepository;
+	const resolvedDailyChallengeRepo = deps.dailyChallengeRepository ?? dailyChallengeRepository;
+	const resolvedSurveyRepo = deps.surveyRepository ?? surveyRepository;
 	const resolvedUserService = deps.userService ?? userService;
 	const resolvedUnsubscribeSecret =
 		deps.unsubscribeSecret ?? env?.BETTER_AUTH_SECRET ?? 'dev-unsubscribe-secret-fallback';
@@ -110,6 +121,21 @@ export function createApp(deps: AppDependencies = {}): Hono {
 		createGamesRouter({
 			isGoogleOAuthConfigured,
 			gameStatsRepository: resolvedGameStatsRepo
+		})
+	);
+
+	app.route(
+		'/api/v1/daily',
+		createDailyRouter({
+			dailyChallengeRepository: resolvedDailyChallengeRepo
+		})
+	);
+
+	app.route(
+		'/api/v1/survey',
+		createSurveyRouter({
+			surveyRepository: resolvedSurveyRepo,
+			requireAdmin
 		})
 	);
 

@@ -306,3 +306,20 @@ Errori:
 ### Disiscrizione 1-Click (`GET` / `POST /api/v1/unsubscribe`)
 
 - Endpoint pubblico firmato HMAC-SHA256 (`?token=...`) per revocare immediatamente `marketing_opt_in = false` senza richiedere login (supporta sia link email `GET` che `List-Unsubscribe=One-Click` `POST`).
+
+---
+
+## 6. Sfide del Giorno (`/api/v1/daily/*`) & Raccolta Dati Survey (`/api/v1/survey/*`)
+
+### `GET /api/v1/daily` & `GET /api/v1/daily/:gameId` (Pubblica, `Cache-Control: no-store`)
+
+- Restituisce la configurazione giornaliera sincronizzata dal database (`daily_challenges`, fuso orario `Europe/Rome`) per `wordle`, `quartets`, `scale`, `survey` con `dateKey`, `challengeNumber`, `seed`, `overrideKey`, `serverNowIso` e `nextResetAtIso`.
+
+### `POST /api/v1/survey/responses` (Pubblica)
+
+- Body: `{ "questionId": "sv-01", "answer": "l'ombrellone", "matchedLabel": "Ombrellone", "source": "gameplay" | "postgame" }`.
+- Normalizza l'input ed esegue deduplicazione per chiave canonica, alias, radice singolare/plurale italiana e typo tolleranti in `survey_answer_buckets`.
+
+### `GET /api/v1/survey/stats/:questionId` (Pubblica) & `GET /api/v1/survey/export` (Solo Admin)
+
+- Restituiscono i bucket aggregati e le percentuali calcolate dai voti reali raccolti.

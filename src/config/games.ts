@@ -105,7 +105,23 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 			},
 			{
 				mode: 'quordle',
-				label: 'Griglia (Quordle)',
+				label: 'Griglia 4× (Quordle)',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			},
+			{
+				mode: 'octordle',
+				label: 'Griglia 8× (Octordle)',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			},
+			{
+				mode: 'sedecordle',
+				label: 'Griglia 16× (Sedecordle)',
 				metricUnit: 'points',
 				sortDirection: 'desc',
 				minScore: 0,
