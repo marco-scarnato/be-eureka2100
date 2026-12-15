@@ -1,4 +1,4 @@
-import { and, desc, eq, gte, ilike, inArray, or, sql, type SQL } from 'drizzle-orm';
+import { and, desc, eq, gte, ilike, inArray, lte, or, sql, type SQL } from 'drizzle-orm';
 import { randomUUID } from 'node:crypto';
 import { GAME_REGISTRY } from '../config/games.js';
 import { CURRENT_PRIVACY_POLICY_VERSION } from '../config/privacy.js';
@@ -6,8 +6,10 @@ import { getDb, type AppDatabase } from '../db/index.js';
 import {
 	accounts,
 	adminAuditLogs,
+	gamePlayStats,
 	leaderboardEntries,
 	newsletterCampaigns,
+	surveyAnswerBuckets,
 	users,
 	type UserRole
 } from '../db/schema.js';
@@ -30,6 +32,15 @@ export interface GameAnalyticsRow {
 	topScore: number | null;
 }
 
+export interface GameSummaryRow {
+	gameId: string;
+	title: string;
+	category: string;
+	playsCount: number;
+	playersCount: number;
+	totalAttempts: number;
+}
+
 export interface AnalyticsOverview {
 	users: {
 		total: number;
@@ -44,11 +55,19 @@ export interface AnalyticsOverview {
 	games: {
 		totalScoresCount: number;
 		totalAttemptsCount: number;
+		totalPlaysCount?: number;
+		byGame?: GameSummaryRow[];
 		byMode: GameAnalyticsRow[];
+	};
+	survey?: {
+		totalVotes: number;
+		questionsCount: number;
+		uniqueBuckets: number;
 	};
 	campaigns: {
 		total: number;
 		sent: number;
+		scheduled?: number;
 	};
 }
 
@@ -81,12 +100,15 @@ export interface AdminUserDetail {
 
 export interface NewsletterCampaignRecord {
 	id: string;
+	templateId: string | null;
 	subject: string;
 	previewText: string | null;
 	bodyHtml: string;
 	bodyText: string;
 	audienceFilter: string;
 	status: string;
+	scheduledAt: string | null;
+	resendBatchIds: string[] | null;
 	recipientCount: number;
 	sentCount: number;
 	failedCount: number;
@@ -122,16 +144,21 @@ export interface CreateAdminUserInput {
 }
 
 export interface CreateCampaignInput {
+	templateId?: string | null;
 	subject: string;
 	previewText?: string | null;
 	bodyHtml: string;
 	bodyText: string;
 	audienceFilter: string;
+	status?: string;
+	scheduledAt?: Date | null;
 	createdByUserId: string | null;
 }
 
 export interface UpdateCampaignStatusInput {
 	status: string;
+	scheduledAt?: Date | null;
+	resendBatchIds?: string[] | null;
 	recipientCount?: number;
 	sentCount?: number;
 	failedCount?: number;
@@ -160,6 +187,7 @@ export interface AdminRepository {
 	createAdminUser(input: CreateAdminUserInput): Promise<UserProfile>;
 	createCampaign(input: CreateCampaignInput): Promise<NewsletterCampaignRecord>;
 	listCampaigns(): Promise<NewsletterCampaignRecord[]>;
+	listDueScheduledCampaigns?(now: Date): Promise<NewsletterCampaignRecord[]>;
 	getCampaignById(campaignId: string): Promise<NewsletterCampaignRecord | null>;
 	updateCampaignStatus(
 		campaignId: string,
@@ -173,12 +201,15 @@ export interface AdminRepository {
 function toCampaignRecord(row: typeof newsletterCampaigns.$inferSelect): NewsletterCampaignRecord {
 	return {
 		id: row.id,
+		templateId: row.templateId ?? null,
 		subject: row.subject,
 		previewText: row.previewText ?? null,
 		bodyHtml: row.bodyHtml,
 		bodyText: row.bodyText,
 		audienceFilter: row.audienceFilter,
 		status: row.status,
+		scheduledAt: row.scheduledAt ? row.scheduledAt.toISOString() : null,
+		resendBatchIds: Array.isArray(row.resendBatchIds) ? row.resendBatchIds : null,
 		recipientCount: row.recipientCount,
 		sentCount: row.sentCount,
 		failedCount: row.failedCount,
@@ -272,12 +303,48 @@ export function createAdminRepository(dbProvider: () => AppDatabase = getDb): Ad
 				}
 			}
 
-			const [campaignStats] = await db
-				.select({
-					total: sql<number>`count(*)::int`,
-					sent: sql<number>`count(*) filter (where ${newsletterCampaigns.status} = 'sent')::int`
-				})
-				.from(newsletterCampaigns);
+			const [playStatsRows, surveyStatsRow, campaignStats] = await Promise.all([
+				db
+					.select({
+						gameId: gamePlayStats.gameId,
+						playsCount: gamePlayStats.playsCount
+					})
+					.from(gamePlayStats),
+				db
+					.select({
+						totalVotes: sql<number>`coalesce(sum(${surveyAnswerBuckets.votesCount}), 0)::int`,
+						questionsCount: sql<number>`count(distinct ${surveyAnswerBuckets.questionId})::int`,
+						uniqueBuckets: sql<number>`count(*)::int`
+					})
+					.from(surveyAnswerBuckets),
+				db
+					.select({
+						total: sql<number>`count(*)::int`,
+						sent: sql<number>`count(*) filter (where ${newsletterCampaigns.status} = 'sent')::int`,
+						scheduled: sql<number>`count(*) filter (where ${newsletterCampaigns.status} in ('scheduled', 'scheduled_provider'))::int`
+					})
+					.from(newsletterCampaigns)
+			]);
+
+			const playMap = new Map(playStatsRows.map((r) => [r.gameId, r.playsCount]));
+			const byGame: GameSummaryRow[] = GAME_REGISTRY.map((game) => {
+				const modeRows = byMode.filter((m) => m.gameId === game.gameId);
+				const playersCount = modeRows.reduce((sum, m) => sum + m.playersCount, 0);
+				const totalAttempts = modeRows.reduce((sum, m) => sum + m.totalAttempts, 0);
+				const playsCount = Math.max(playMap.get(game.gameId) ?? 0, totalAttempts);
+				return {
+					gameId: game.gameId,
+					title: game.title,
+					category: game.category,
+					playsCount,
+					playersCount,
+					totalAttempts
+				};
+			}).sort((a, b) => b.playsCount - a.playsCount || b.playersCount - a.playersCount);
+
+			const totalPlaysCount = byGame.reduce((sum, g) => sum + g.playsCount, 0);
+			const surveySummary = surveyStatsRow[0];
+			const campSummary = campaignStats[0];
 
 			return {
 				users: {
@@ -293,11 +360,19 @@ export function createAdminRepository(dbProvider: () => AppDatabase = getDb): Ad
 				games: {
 					totalScoresCount,
 					totalAttemptsCount,
+					totalPlaysCount,
+					byGame,
 					byMode
 				},
+				survey: {
+					totalVotes: surveySummary?.totalVotes ?? 0,
+					questionsCount: surveySummary?.questionsCount ?? 0,
+					uniqueBuckets: surveySummary?.uniqueBuckets ?? 0
+				},
 				campaigns: {
-					total: campaignStats?.total ?? 0,
-					sent: campaignStats?.sent ?? 0
+					total: campSummary?.total ?? 0,
+					sent: campSummary?.sent ?? 0,
+					scheduled: campSummary?.scheduled ?? 0
 				}
 			};
 		},
@@ -485,13 +560,15 @@ export function createAdminRepository(dbProvider: () => AppDatabase = getDb): Ad
 			const [row] = await db
 				.insert(newsletterCampaigns)
 				.values({
+					templateId: input.templateId ?? null,
 					subject: input.subject,
 					previewText: input.previewText ?? null,
 					bodyHtml: input.bodyHtml,
 					bodyText: input.bodyText,
 					audienceFilter: input.audienceFilter,
 					createdByUserId: input.createdByUserId,
-					status: 'draft'
+					status: input.status ?? 'draft',
+					scheduledAt: input.scheduledAt ?? null
 				})
 				.returning();
 			return toCampaignRecord(row!);
@@ -504,6 +581,21 @@ export function createAdminRepository(dbProvider: () => AppDatabase = getDb): Ad
 				.from(newsletterCampaigns)
 				.orderBy(desc(newsletterCampaigns.createdAt))
 				.limit(50);
+			return rows.map(toCampaignRecord);
+		},
+
+		async listDueScheduledCampaigns(now: Date): Promise<NewsletterCampaignRecord[]> {
+			const db = dbProvider();
+			const rows = await db
+				.select()
+				.from(newsletterCampaigns)
+				.where(
+					and(
+						eq(newsletterCampaigns.status, 'scheduled'),
+						lte(newsletterCampaigns.scheduledAt, now)
+					)
+				)
+				.orderBy(newsletterCampaigns.scheduledAt);
 			return rows.map(toCampaignRecord);
 		},
 
@@ -531,6 +623,8 @@ export function createAdminRepository(dbProvider: () => AppDatabase = getDb): Ad
 			if (input.failedCount !== undefined) patch.failedCount = input.failedCount;
 			if (input.errorSummary !== undefined) patch.errorSummary = input.errorSummary;
 			if (input.sentAt !== undefined) patch.sentAt = input.sentAt;
+			if (input.scheduledAt !== undefined) patch.scheduledAt = input.scheduledAt;
+			if (input.resendBatchIds !== undefined) patch.resendBatchIds = input.resendBatchIds;
 
 			const [row] = await db
 				.update(newsletterCampaigns)
@@ -556,6 +650,25 @@ export function createAdminRepository(dbProvider: () => AppDatabase = getDb): Ad
 					.innerJoin(leaderboardEntries, eq(leaderboardEntries.userId, users.id))
 					.where(and(baseCond, eq(leaderboardEntries.gameId, gameId)));
 				return rows;
+			}
+
+			if (audienceFilter.startsWith('emails:')) {
+				const emails = audienceFilter
+					.slice(7)
+					.split(',')
+					.map((item) => item.trim().toLowerCase())
+					.filter((item) => item.length > 0);
+				if (emails.length === 0) {
+					return [];
+				}
+				return db
+					.select({
+						userId: users.id,
+						email: users.email,
+						nickname: users.nickname
+					})
+					.from(users)
+					.where(and(baseCond, inArray(users.email, emails)));
 			}
 
 			return db

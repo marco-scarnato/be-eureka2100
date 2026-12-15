@@ -34,13 +34,45 @@ const updateRoleSchema = z.object({
 	role: z.enum(USER_ROLES)
 });
 
-const createCampaignSchema = z.object({
-	subject: z.string().trim().min(2, 'Oggetto obbligatorio').max(180),
-	previewText: z.string().trim().max(240).optional(),
-	bodyHtml: z.string().trim().min(5, 'Corpo HTML obbligatorio').max(50_000),
-	bodyText: z.string().trim().min(5, 'Corpo testo obbligatorio').max(50_000),
-	audienceFilter: z.string().trim().min(1).default('all_verified_opt_in')
+const createEmailTemplateSchema = z.object({
+	name: z.string().trim().min(2, 'Nome template obbligatorio').max(120),
+	filename: z.string().trim().min(1).max(160).default('template.html'),
+	description: z.string().trim().max(400).optional(),
+	defaultSubject: z.string().trim().min(2, 'Oggetto predefinito obbligatorio').max(180),
+	defaultPreviewText: z.string().trim().max(240).optional(),
+	htmlContent: z.string().trim().min(10, 'Contenuto HTML obbligatorio').max(250_000)
 });
+
+const updateEmailTemplateSchema = z.object({
+	name: z.string().trim().min(2).max(120).optional(),
+	filename: z.string().trim().min(1).max(160).optional(),
+	description: z.string().trim().max(400).nullable().optional(),
+	defaultSubject: z.string().trim().min(2).max(180).optional(),
+	defaultPreviewText: z.string().trim().max(240).nullable().optional(),
+	htmlContent: z.string().trim().min(10).max(250_000).optional()
+});
+
+const previewEmailTemplateSchema = z
+	.object({
+		nickname: z.string().trim().max(40).optional(),
+		name: z.string().trim().max(60).optional(),
+		email: z.string().trim().email().optional()
+	})
+	.optional();
+
+const createCampaignSchema = z
+	.object({
+		templateId: z.string().trim().uuid('Template ID non valido').optional().nullable(),
+		subject: z.string().trim().min(2, 'Oggetto obbligatorio').max(180).optional(),
+		previewText: z.string().trim().max(240).optional().nullable(),
+		bodyHtml: z.string().trim().min(5, 'Corpo HTML obbligatorio').max(250_000).optional(),
+		bodyText: z.string().trim().min(2, 'Corpo testo obbligatorio').max(250_000).optional(),
+		audienceFilter: z.string().trim().min(1).default('all_verified_opt_in'),
+		scheduledAt: z.string().datetime({ offset: true }).optional().nullable()
+	})
+	.refine((data) => Boolean(data.templateId || (data.subject && data.bodyHtml && data.bodyText)), {
+		message: 'Specifica un template HTML oppure compila oggetto, corpo HTML e testo'
+	});
 
 const sendTestCampaignSchema = z.object({
 	testEmail: z.string().trim().email('Email di test non valida')
@@ -154,6 +186,79 @@ export function createAdminRouter(deps: AdminRouteDeps): Hono<AuthMiddlewareEnv>
 		return c.json({ logs });
 	});
 
+	// --- HTML Email Templates ---
+	router.get('/email-templates', deps.requireAdmin, async (c) => {
+		const templates = await deps.adminService.listEmailTemplates();
+		c.header('Cache-Control', 'no-store');
+		return c.json({ templates });
+	});
+
+	router.post('/email-templates', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const payload = await parseJsonBody(c, createEmailTemplateSchema);
+		const template = await deps.adminService.createEmailTemplate(actor, {
+			name: payload.name,
+			filename: payload.filename,
+			defaultSubject: payload.defaultSubject,
+			htmlContent: payload.htmlContent,
+			...(payload.description !== undefined ? { description: payload.description } : {}),
+			...(payload.defaultPreviewText !== undefined
+				? { defaultPreviewText: payload.defaultPreviewText }
+				: {})
+		});
+		return c.json({ template }, 201);
+	});
+
+	router.patch('/email-templates/:id', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const payload = await parseJsonBody(c, updateEmailTemplateSchema);
+		const template = await deps.adminService.updateEmailTemplate(actor, c.req.param('id'), {
+			...(payload.name !== undefined ? { name: payload.name } : {}),
+			...(payload.filename !== undefined ? { filename: payload.filename } : {}),
+			...(payload.description !== undefined ? { description: payload.description } : {}),
+			...(payload.defaultSubject !== undefined ? { defaultSubject: payload.defaultSubject } : {}),
+			...(payload.defaultPreviewText !== undefined
+				? { defaultPreviewText: payload.defaultPreviewText }
+				: {}),
+			...(payload.htmlContent !== undefined ? { htmlContent: payload.htmlContent } : {})
+		});
+		return c.json({ template });
+	});
+
+	router.delete('/email-templates/:id', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		await deps.adminService.deleteEmailTemplate(actor, c.req.param('id'));
+		return c.json({ deleted: true });
+	});
+
+	router.post('/email-templates/:id/preview', deps.requireAdmin, async (c) => {
+		let sample: { nickname?: string; name?: string; email?: string } = {};
+		const rawText = await c.req.text();
+		if (rawText.trim().length > 0) {
+			let parsedJson: unknown;
+			try {
+				parsedJson = JSON.parse(rawText);
+			} catch {
+				throw new AppError(400, 'INVALID_JSON', 'Body JSON non valido');
+			}
+			const parsed = previewEmailTemplateSchema.safeParse(parsedJson);
+			if (!parsed.success) {
+				throw new AppError(400, 'VALIDATION_ERROR', 'Parametri anteprima non validi');
+			}
+			if (parsed.data) {
+				sample = {
+					...(parsed.data.nickname !== undefined ? { nickname: parsed.data.nickname } : {}),
+					...(parsed.data.name !== undefined ? { name: parsed.data.name } : {}),
+					...(parsed.data.email !== undefined ? { email: parsed.data.email } : {})
+				};
+			}
+		}
+		const preview = await deps.adminService.previewEmailTemplate(c.req.param('id'), sample);
+		c.header('Cache-Control', 'no-store');
+		return c.json(preview);
+	});
+
+	// --- Newsletter Campaigns ---
 	router.get('/campaigns', deps.requireAdmin, async (c) => {
 		const campaigns = await deps.adminService.listCampaigns();
 		c.header('Cache-Control', 'no-store');
@@ -164,11 +269,13 @@ export function createAdminRouter(deps: AdminRouteDeps): Hono<AuthMiddlewareEnv>
 		const actor = getRequiredAdminActor(c);
 		const payload = await parseJsonBody(c, createCampaignSchema);
 		const campaign = await deps.adminService.createCampaign(actor, {
-			subject: payload.subject,
-			bodyHtml: payload.bodyHtml,
-			bodyText: payload.bodyText,
 			audienceFilter: payload.audienceFilter,
-			...(payload.previewText !== undefined ? { previewText: payload.previewText } : {})
+			...(payload.templateId !== undefined ? { templateId: payload.templateId } : {}),
+			...(payload.subject !== undefined ? { subject: payload.subject } : {}),
+			...(payload.previewText !== undefined ? { previewText: payload.previewText } : {}),
+			...(payload.bodyHtml !== undefined ? { bodyHtml: payload.bodyHtml } : {}),
+			...(payload.bodyText !== undefined ? { bodyText: payload.bodyText } : {}),
+			...(payload.scheduledAt !== undefined ? { scheduledAt: payload.scheduledAt } : {})
 		});
 		return c.json({ campaign }, 201);
 	});
@@ -193,6 +300,31 @@ export function createAdminRouter(deps: AdminRouteDeps): Hono<AuthMiddlewareEnv>
 			resolvePublicBaseUrl(c.req.url)
 		);
 		return c.json(outcome);
+	});
+
+	router.post('/campaigns/:id/cancel', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const campaign = await deps.adminService.cancelScheduledCampaign(actor, c.req.param('id'));
+		return c.json({ campaign });
+	});
+
+	// --- Extensible Game Data Insights ---
+	router.get('/game-insights/survey', deps.requireAdmin, async (c) => {
+		const questions = await deps.adminService.getSurveyInsights();
+		const totalVotes = questions.reduce((sum, q) => sum + q.totalVotes, 0);
+		c.header('Cache-Control', 'no-store');
+		return c.json({
+			generatedAt: new Date().toISOString(),
+			totalQuestions: questions.length,
+			totalVotes,
+			questions
+		});
+	});
+
+	router.delete('/game-insights/survey/:bucketId', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		await deps.adminService.deleteSurveyBucket(actor, c.req.param('bucketId'));
+		return c.json({ deleted: true });
 	});
 
 	router.get('/marketing-contacts', deps.requireAdmin, async (c) => {

@@ -5,7 +5,27 @@ import type { UserProfile, UserRepository } from '../src/repositories/userReposi
 
 const TEST_SECRET = 'unsubscribe-test-secret-0123456789abcdef';
 
-describe('Signed 1-click unsubscribe', () => {
+function makeUser(overrides: Partial<UserProfile> = {}): UserProfile {
+	return {
+		id: 'user-42',
+		email: 'player@example.com',
+		name: 'Player',
+		nickname: 'Player42',
+		nicknameConfirmed: true,
+		role: 'user',
+		emailVerified: true,
+		image: null,
+		privacyAccepted: true,
+		privacyAcceptedAt: '2026-12-09T09:00:00.000Z',
+		privacyVersion: '2026-12-10',
+		marketingOptIn: true,
+		marketingOptInUpdatedAt: '2026-12-09T09:00:00.000Z',
+		createdAt: '2026-12-09T09:00:00.000Z',
+		...overrides
+	};
+}
+
+describe('Signed 1-click & manual email unsubscribe', () => {
 	it('creates and verifies HMAC tokens and rejects tampered tokens', () => {
 		const token = createUnsubscribeToken('u-1', 'marco@example.com', TEST_SECRET);
 		expect(verifyUnsubscribeToken(token, TEST_SECRET)).toEqual({
@@ -21,6 +41,7 @@ describe('Signed 1-click unsubscribe', () => {
 		const updatePreferences = vi.fn(async () => null);
 		const userRepo: UserRepository = {
 			findById: async (): Promise<UserProfile | null> => null,
+			findByEmail: async (): Promise<UserProfile | null> => null,
 			isNicknameTaken: async () => false,
 			updateNickname: async () => null,
 			updatePreferences,
@@ -63,5 +84,63 @@ describe('Signed 1-click unsubscribe', () => {
 		const html = await xssRes.text();
 		expect(html).not.toContain('<script>');
 		expect(html).toContain('&lt;script&gt;');
+	});
+
+	it('handles public manual email unsubscribe without leaking account existence', async () => {
+		const existingUser = makeUser();
+		const updatePreferences = vi.fn(async () => ({ ...existingUser, marketingOptIn: false }));
+		const userRepo: UserRepository = {
+			findById: async (id) => (id === existingUser.id ? existingUser : null),
+			findByEmail: async (email) =>
+				email.toLowerCase() === existingUser.email.toLowerCase() ? existingUser : null,
+			isNicknameTaken: async () => false,
+			updateNickname: async () => null,
+			updatePreferences,
+			listMarketingContacts: async () => [],
+			deleteById: async () => false
+		};
+
+		const app = createApp({
+			corsOrigins: ['http://localhost:5173'],
+			isGoogleOAuthConfigured: false,
+			unsubscribeSecret: TEST_SECRET,
+			checkDbHealth: async () => true,
+			resolveSession: async () => null,
+			userRepository: userRepo
+		});
+
+		const knownRes = await app.request('/api/v1/unsubscribe/by-email', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json', 'x-forwarded-for': '203.0.113.10' },
+			body: JSON.stringify({ email: 'PLAYER@example.com' })
+		});
+		expect(knownRes.status).toBe(200);
+		expect(await knownRes.json()).toMatchObject({ unsubscribed: true });
+		expect(updatePreferences).toHaveBeenCalledWith('user-42', { marketingOptIn: false });
+
+		const unknownRes = await app.request('/api/v1/unsubscribe/by-email', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json', 'x-forwarded-for': '203.0.113.10' },
+			body: JSON.stringify({ email: 'ghost@example.com' })
+		});
+		expect(unknownRes.status).toBe(200);
+		expect(await unknownRes.json()).toMatchObject({ unsubscribed: true });
+		expect(updatePreferences).toHaveBeenCalledTimes(1);
+
+		// Honeypot silently returns 200 without modifying DB
+		const botRes = await app.request('/api/v1/unsubscribe/by-email', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json', 'x-forwarded-for': '203.0.113.10' },
+			body: JSON.stringify({ email: 'player@example.com', website: 'http://spam.example' })
+		});
+		expect(botRes.status).toBe(200);
+		expect(updatePreferences).toHaveBeenCalledTimes(1);
+
+		const invalidRes = await app.request('/api/v1/unsubscribe/by-email', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json', 'x-forwarded-for': '203.0.113.10' },
+			body: JSON.stringify({ email: 'not-an-email' })
+		});
+		expect(invalidRes.status).toBe(400);
 	});
 });

@@ -7,7 +7,7 @@ import { getEnv } from '../config/env.js';
 import { CURRENT_PRIVACY_POLICY_VERSION } from '../config/privacy.js';
 import { getDb } from '../db/index.js';
 import { accounts, sessions, users, verifications } from '../db/schema.js';
-import { sendOtpEmail } from '../lib/email.js';
+import { sendOtpEmail, sendPasswordResetEmail } from '../lib/email.js';
 import { nicknameSchema, sanitizeNicknameBase } from '../lib/validation.js';
 import type { AuthUserContext } from '../middleware/auth.js';
 import { userRepository } from '../repositories/userRepository.js';
@@ -45,7 +45,17 @@ function createAuthInstance() {
 		emailAndPassword: {
 			enabled: true,
 			minPasswordLength: 8,
-			requireEmailVerification: true
+			requireEmailVerification: true,
+			resetPasswordTokenExpiresIn: 3600,
+			sendResetPassword: async ({ user, token }) => {
+				const rawUser = user as { email: string; name?: string; nickname?: string };
+				const resetUrl = `${env.FRONTEND_URL}/reset-password?token=${encodeURIComponent(token)}`;
+				await sendPasswordResetEmail({
+					to: rawUser.email,
+					resetUrl,
+					nickname: rawUser.nickname || rawUser.name || null
+				});
+			}
 		},
 		emailVerification: {
 			autoSignInAfterVerification: true

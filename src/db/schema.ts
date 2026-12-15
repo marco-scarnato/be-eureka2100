@@ -113,23 +113,53 @@ export const leaderboardEntries = pgTable(
 	]
 );
 
-export const newsletterCampaigns = pgTable('newsletter_campaigns', {
-	id: uuid('id').defaultRandom().primaryKey(),
-	subject: text('subject').notNull(),
-	previewText: text('preview_text'),
-	bodyHtml: text('body_html').notNull(),
-	bodyText: text('body_text').notNull(),
-	audienceFilter: text('audience_filter').notNull().default('all_verified_opt_in'),
-	status: text('status').notNull().default('draft'),
-	recipientCount: integer('recipient_count').notNull().default(0),
-	sentCount: integer('sent_count').notNull().default(0),
-	failedCount: integer('failed_count').notNull().default(0),
-	errorSummary: text('error_summary'),
-	createdByUserId: text('created_by_user_id').references(() => users.id, { onDelete: 'set null' }),
-	sentAt: timestamp('sent_at', { withTimezone: true }),
-	createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
-	updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
-});
+export const emailTemplates = pgTable(
+	'email_templates',
+	{
+		id: uuid('id').defaultRandom().primaryKey(),
+		name: text('name').notNull(),
+		slug: text('slug').notNull(),
+		filename: text('filename').notNull(),
+		description: text('description'),
+		defaultSubject: text('default_subject').notNull(),
+		defaultPreviewText: text('default_preview_text'),
+		htmlContent: text('html_content').notNull(),
+		variables: jsonb('variables').$type<string[]>().notNull().default([]),
+		createdByUserId: text('created_by_user_id').references(() => users.id, {
+			onDelete: 'set null'
+		}),
+		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+	},
+	(table) => [uniqueIndex('uq_email_templates_slug').on(table.slug)]
+);
+
+export const newsletterCampaigns = pgTable(
+	'newsletter_campaigns',
+	{
+		id: uuid('id').defaultRandom().primaryKey(),
+		templateId: uuid('template_id').references(() => emailTemplates.id, { onDelete: 'set null' }),
+		subject: text('subject').notNull(),
+		previewText: text('preview_text'),
+		bodyHtml: text('body_html').notNull(),
+		bodyText: text('body_text').notNull(),
+		audienceFilter: text('audience_filter').notNull().default('all_verified_opt_in'),
+		status: text('status').notNull().default('draft'),
+		scheduledAt: timestamp('scheduled_at', { withTimezone: true }),
+		resendBatchIds: jsonb('resend_batch_ids').$type<string[] | null>(),
+		recipientCount: integer('recipient_count').notNull().default(0),
+		sentCount: integer('sent_count').notNull().default(0),
+		failedCount: integer('failed_count').notNull().default(0),
+		errorSummary: text('error_summary'),
+		createdByUserId: text('created_by_user_id').references(() => users.id, {
+			onDelete: 'set null'
+		}),
+		sentAt: timestamp('sent_at', { withTimezone: true }),
+		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+	},
+	(table) => [index('idx_newsletter_campaigns_scheduled').on(table.status, table.scheduledAt)]
+);
 
 export const adminAuditLogs = pgTable(
 	'admin_audit_logs',

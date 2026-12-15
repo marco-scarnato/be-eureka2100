@@ -60,7 +60,9 @@ const rawEnvSchema = z.object({
 	GOOGLE_CLIENT_SECRET: z.string().optional(),
 	RESEND_API_KEY: z.string().optional(),
 	EMAIL_FROM: z.string().optional(),
-	ADMIN_API_KEY: z.string().optional()
+	ADMIN_API_KEY: z.string().optional(),
+	FRONTEND_URL: z.string().optional(),
+	CRON_SECRET: z.string().optional()
 });
 
 export interface AppEnv {
@@ -72,6 +74,7 @@ export interface AppEnv {
 	DIRECT_DATABASE_URL: string;
 	BETTER_AUTH_SECRET: string;
 	BETTER_AUTH_URL: string | undefined;
+	FRONTEND_URL: string;
 	GOOGLE_CLIENT_ID: string | undefined;
 	GOOGLE_CLIENT_SECRET: string | undefined;
 	isGoogleOAuthConfigured: boolean;
@@ -79,6 +82,7 @@ export interface AppEnv {
 	EMAIL_FROM: string;
 	isEmailSendingConfigured: boolean;
 	ADMIN_API_KEY: string | undefined;
+	CRON_SECRET: string | undefined;
 }
 
 let cachedEnv: AppEnv | null = null;
@@ -107,6 +111,13 @@ export function getEnv(): AppEnv {
 	const betterAuthUrl =
 		parsed.BETTER_AUTH_URL?.trim() ||
 		(parsed.APP_ENV === 'development' ? `http://localhost:${parsed.API_PORT}` : undefined);
+	const frontendUrl = (
+		parsed.FRONTEND_URL?.trim() ||
+		(parsed.APP_ENV === 'production'
+			? 'https://www.console-eureka-2100.com'
+			: 'http://localhost:5173')
+	).replace(/\/+$/, '');
+	const cronSecret = parsed.CRON_SECRET?.trim() || undefined;
 
 	cachedEnv = {
 		APP_NAME: parsed.APP_NAME,
@@ -117,13 +128,15 @@ export function getEnv(): AppEnv {
 		DIRECT_DATABASE_URL: resolveDirectDatabaseUrl(process.env),
 		BETTER_AUTH_SECRET: secret,
 		BETTER_AUTH_URL: betterAuthUrl,
+		FRONTEND_URL: frontendUrl,
 		GOOGLE_CLIENT_ID: googleClientId,
 		GOOGLE_CLIENT_SECRET: googleClientSecret,
 		isGoogleOAuthConfigured: Boolean(googleClientId && googleClientSecret),
 		RESEND_API_KEY: resendApiKey,
 		EMAIL_FROM: emailFrom,
 		isEmailSendingConfigured: Boolean(resendApiKey),
-		ADMIN_API_KEY: adminApiKey
+		ADMIN_API_KEY: adminApiKey,
+		CRON_SECRET: cronSecret
 	};
 
 	return cachedEnv;

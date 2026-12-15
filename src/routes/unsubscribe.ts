@@ -1,4 +1,5 @@
 import { Hono } from 'hono';
+import { z } from 'zod';
 import { verifyUnsubscribeToken } from '../lib/unsubscribe.js';
 import type { UserRepository } from '../repositories/userRepository.js';
 
@@ -6,6 +7,14 @@ export interface UnsubscribeRouteDeps {
 	userRepository: UserRepository;
 	secret: string;
 }
+
+const byEmailSchema = z.object({
+	email: z.string().trim().email('Inserisci un indirizzo email valido'),
+	website: z.string().optional()
+});
+
+const RATE_WINDOW_MS = 10 * 60_000;
+const RATE_MAX_REQUESTS = 15;
 
 function escapeHtml(raw: string): string {
 	return raw
@@ -43,6 +52,21 @@ function renderHtmlPage(title: string, message: string): string {
 
 export function createUnsubscribeRouter(deps: UnsubscribeRouteDeps): Hono {
 	const router = new Hono();
+	const rateBucket = new Map<string, { count: number; resetAt: number }>();
+
+	function checkRateLimit(clientKey: string): boolean {
+		const now = Date.now();
+		const entry = rateBucket.get(clientKey);
+		if (!entry || entry.resetAt <= now) {
+			rateBucket.set(clientKey, { count: 1, resetAt: now + RATE_WINDOW_MS });
+			return true;
+		}
+		if (entry.count >= RATE_MAX_REQUESTS) {
+			return false;
+		}
+		entry.count += 1;
+		return true;
+	}
 
 	router.get('/', async (c) => {
 		const token = c.req.query('token') ?? '';
@@ -92,6 +116,61 @@ export function createUnsubscribeRouter(deps: UnsubscribeRouteDeps): Hono {
 
 		await deps.userRepository.updatePreferences(payload.userId, { marketingOptIn: false });
 		return c.json({ unsubscribed: true, email: payload.email }, 200);
+	});
+
+	router.post('/by-email', async (c) => {
+		const forwarded = c.req.header('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
+		if (!checkRateLimit(forwarded)) {
+			return c.json(
+				{
+					error: {
+						code: 'RATE_LIMITED',
+						message: 'Troppe richieste in poco tempo. Riprova tra qualche minuto.'
+					}
+				},
+				429
+			);
+		}
+
+		const rawBody = await c.req.json().catch(() => null);
+		const parsed = byEmailSchema.safeParse(rawBody);
+		if (!parsed.success) {
+			return c.json(
+				{
+					error: {
+						code: 'VALIDATION_ERROR',
+						message: parsed.error.issues[0]?.message ?? 'Indirizzo email non valido'
+					}
+				},
+				400
+			);
+		}
+
+		if (parsed.data.website && parsed.data.website.trim().length > 0) {
+			return c.json(
+				{
+					unsubscribed: true,
+					message:
+						"Se l'indirizzo email era presente nella nostra lista marketing, è stato disiscritto correttamente."
+				},
+				200
+			);
+		}
+
+		const existing = await deps.userRepository.findByEmail(parsed.data.email);
+		if (existing && existing.marketingOptIn) {
+			await deps.userRepository.updatePreferences(existing.id, { marketingOptIn: false });
+		}
+
+		// Anti-enumeration response: always acknowledge cleanly without disclosing account existence
+		return c.json(
+			{
+				unsubscribed: true,
+				message:
+					"Se l'indirizzo email era presente nella nostra lista marketing, è stato disiscritto correttamente."
+			},
+			200
+		);
 	});
 
 	return router;

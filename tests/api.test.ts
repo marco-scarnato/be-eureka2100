@@ -112,6 +112,13 @@ function createInMemoryRepos() {
 		async findById(userId) {
 			return usersMap.get(userId) ?? null;
 		},
+		async findByEmail(email) {
+			const lower = email.trim().toLowerCase();
+			for (const u of usersMap.values()) {
+				if (u.email.toLowerCase() === lower) return u;
+			}
+			return null;
+		},
 		async isNicknameTaken(nickname, excludeUserId) {
 			for (const u of usersMap.values()) {
 				if (u.id !== excludeUserId && u.nickname.toLowerCase() === nickname.toLowerCase()) {
@@ -386,6 +393,12 @@ function createInMemoryRepos() {
 					surveyBuckets.filter((b) => b.questionId === id)
 				)
 			);
+		},
+		async deleteBucket(bucketId) {
+			const idx = surveyBuckets.findIndex((b) => b.id === bucketId);
+			if (idx === -1) return false;
+			surveyBuckets.splice(idx, 1);
+			return true;
 		}
 	};
 

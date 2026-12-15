@@ -132,6 +132,18 @@ Body: `{ "provider": "google", "callbackURL": "http://localhost:5173/" }`
 
 - Al primo login genera automaticamente un nickname univoco provvisorio con `nicknameConfirmed: false`.
 
+### `POST /api/auth/request-password-reset`
+
+Body: `{ "email": "player@example.com", "redirectTo": "https://www.console-eureka-2100.com/reset-password" }`
+
+- Invia via Resend un link sicuro a `${FRONTEND_URL}/reset-password?token=...` (valido 1 ora). Risponde sempre positivamente per prevenire email enumeration.
+
+### `POST /api/auth/reset-password`
+
+Body: `{ "newPassword": "nuovaPassword123!", "token": "..." }`
+
+- Valida il token monouso, aggiorna la password e revoca il token.
+
 ### `POST /api/auth/sign-out`
 
 Revoca la sessione corrente.
@@ -298,14 +310,24 @@ Errori:
 - `POST /api/v1/admin/admins` (**solo `super_admin`**) — Crea nuovo admin (`{ mode: "create", email, password, nickname, role }`) o promuove un utente esistente (`{ mode: "promote", email, role }`).
 - `PATCH /api/v1/admin/admins/:id/role` (**solo `super_admin`**) — Aggiorna ruolo (`user` | `admin` | `super_admin`).
 - `GET /api/v1/admin/audit-logs?limit=50` — Storico azioni amministrative (`admin_audit_logs`).
-- `GET /api/v1/admin/campaigns` & `POST /api/v1/admin/campaigns` — Lista e creazione bozze campagne newsletter.
+- `GET /api/v1/admin/email-templates` & `POST /api/v1/admin/email-templates` — Libreria template HTML caricati dal CRM con sanitizzazione server-side e auto-rilevamento `{{variabili}}`.
+- `PATCH /api/v1/admin/email-templates/:id` & `DELETE /api/v1/admin/email-templates/:id` — Aggiornamento o eliminazione di un template HTML.
+- `POST /api/v1/admin/email-templates/:id/preview` — Anteprima server-side con dati di esempio e verifica automatica del footer di disiscrizione.
+- `GET /api/v1/admin/campaigns` & `POST /api/v1/admin/campaigns` — Lista e creazione campagne (da `templateId` o HTML diretto, con supporto audience `all_verified_opt_in`, `game:<id>`, `emails:<lista>` e pianificazione opzionale `scheduledAt`).
 - `POST /api/v1/admin/campaigns/:id/test` (`{ testEmail }`) — Invio email di prova `[TEST]`.
-- `POST /api/v1/admin/campaigns/:id/send` — Invio reale via Resend Batch API solo verso utenti con `marketing_opt_in = true` e `email_verified = true`, completo di header `List-Unsubscribe`.
+- `POST /api/v1/admin/campaigns/:id/send` — Invio immediato o pianificazione ibrida (Resend nativo `scheduled_at` entro 72h -> `scheduled_provider`; coda DB -> `scheduled` oltre 72h). Garantisce sempre bottone "Disiscriviti" e header `List-Unsubscribe`.
+- `POST /api/v1/admin/campaigns/:id/cancel` — Annulla una campagna pianificata su DB (`status = "scheduled"`).
+- `GET /api/v1/admin/game-insights/survey` & `DELETE /api/v1/admin/game-insights/survey/:bucketId` — Dati reali raccolti dal gioco Survey e moderazione bucket.
 - `GET /api/v1/admin/marketing-contacts?format=json|csv&includeUnverified=true` — Export contatti JSON/CSV (default solo verificati con opt-in).
 
-### Disiscrizione 1-Click (`GET` / `POST /api/v1/unsubscribe`)
+### Disiscrizione GDPR (`GET`/`POST /api/v1/unsubscribe` & `POST /api/v1/unsubscribe/by-email`)
 
-- Endpoint pubblico firmato HMAC-SHA256 (`?token=...`) per revocare immediatamente `marketing_opt_in = false` senza richiedere login (supporta sia link email `GET` che `List-Unsubscribe=One-Click` `POST`).
+- `GET` / `POST /api/v1/unsubscribe?token=...` — Endpoint pubblico firmato HMAC-SHA256 per revocare immediatamente `marketing_opt_in = false` senza richiedere login (supporta sia link email che `List-Unsubscribe=One-Click` RFC 8058).
+- `POST /api/v1/unsubscribe/by-email` (`{ "email": "...", "website": "" }`) — Endpoint pubblico rate-limitato (con honeypot anti-bot e risposta anti-enumeration) per permettere la disiscrizione inserendo manualmente la propria email senza autenticazione.
+
+### Cron Interno (`GET` / `POST /api/v1/internal/cron/dispatch-campaigns`)
+
+- Protetto da `Authorization: Bearer <CRON_SECRET>` (invocato automaticamente da Vercel Cron). Invia le campagne con `status = "scheduled"` e `scheduled_at <= now()`.
 
 ---
 

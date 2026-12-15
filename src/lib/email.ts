@@ -1,4 +1,5 @@
 import { getEnv } from '../config/env.js';
+import { isFullHtmlDocument, renderEmailTemplate } from './templateRenderer.js';
 
 export type OtpEmailType = 'sign-in' | 'email-verification' | 'forget-password' | 'change-email';
 
@@ -86,6 +87,65 @@ export async function sendOtpEmail(
 	}
 }
 
+export interface SendPasswordResetEmailInput {
+	to: string;
+	resetUrl: string;
+	nickname?: string | null;
+}
+
+export async function sendPasswordResetEmail(
+	input: SendPasswordResetEmailInput,
+	options: SendOtpEmailOptions = {}
+): Promise<void> {
+	const env = options.apiKey !== undefined && options.from !== undefined ? null : getEnv();
+	const apiKey = options.apiKey !== undefined ? options.apiKey : env?.RESEND_API_KEY;
+	const from = options.from ?? env?.EMAIL_FROM ?? 'Eureka 2100! <noreply@console-eureka-2100.com>';
+	const fetchImpl = options.fetchFn ?? fetch;
+
+	if (!apiKey) {
+		console.info(`[be-eureka2100][DEV PASSWORD RESET] to=${input.to} url=${input.resetUrl}`);
+		return;
+	}
+
+	const safeName = input.nickname ? escapeHtml(input.nickname) : 'giocatore';
+	const safeUrl = escapeHtml(input.resetUrl);
+	const subject = 'Reimposta la tua password su Eureka 2100!';
+	const text = `Ciao ${input.nickname || 'giocatore'},\n\nAbbiamo ricevuto una richiesta per reimpostare la password del tuo account su Eureka 2100!.\n\nApri questo link per scegliere una nuova password (valido per 1 ora):\n${input.resetUrl}\n\nSe non hai richiesto tu il ripristino, puoi ignorare questa email.`;
+	const html = [
+		'<div style="font-family:Inter,system-ui,sans-serif;background:#070a12;color:#eef4ff;padding:28px 20px;">',
+		'<div style="max-width:520px;margin:0 auto;background:#101626;border:1px solid #23304f;border-top:3px solid #38bdf8;border-radius:14px;padding:28px;">',
+		'<div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#7dd3fc;margin-bottom:10px;">Eureka 2100! · Sicurezza Account</div>',
+		'<h1 style="margin:0 0 12px;font-size:21px;color:#f8fafc;">Reimposta la tua password</h1>',
+		`<p style="margin:0 0 16px;font-size:15px;line-height:1.55;color:#cbd5e1;">Ciao <strong style="color:#f8fafc;">@${safeName}</strong>, abbiamo ricevuto una richiesta di ripristino della password per il tuo account.</p>`,
+		`<p style="margin:22px 0;text-align:center;"><a href="${safeUrl}" style="display:inline-block;padding:13px 24px;border-radius:10px;background:#38bdf8;color:#070a12;font-weight:700;font-size:15px;text-decoration:none;">Scegli una nuova password</a></p>`,
+		'<p style="margin:18px 0 0;font-size:13px;line-height:1.5;color:#94a3b8;">Il link scade tra 60 minuti. Se il pulsante non funziona, copia e incolla questo indirizzo nel browser:</p>',
+		`<p style="margin:8px 0 0;font-size:12px;word-break:break-all;color:#7dd3fc;">${safeUrl}</p>`,
+		'<p style="margin:18px 0 0;font-size:12px;color:#64748b;">Se non hai richiesto tu questa operazione, ignora pure questa email: la tua password attuale resterà invariata.</p>',
+		'</div>',
+		'</div>'
+	].join('');
+
+	const response = await fetchImpl('https://api.resend.com/emails', {
+		method: 'POST',
+		headers: {
+			Authorization: `Bearer ${apiKey}`,
+			'Content-Type': 'application/json'
+		},
+		body: JSON.stringify({
+			from,
+			to: [input.to],
+			subject,
+			html,
+			text
+		})
+	});
+
+	if (!response.ok) {
+		const errBody = await response.text().catch(() => '');
+		throw new Error(`Resend API error (${response.status}): ${errBody}`);
+	}
+}
+
 export interface NewsletterEmailMessage {
 	to: string;
 	subject: string;
@@ -93,13 +153,19 @@ export interface NewsletterEmailMessage {
 	bodyHtml: string;
 	bodyText: string;
 	nickname: string;
+	name?: string;
 	unsubscribeUrl: string;
+	listUnsubscribeUrl?: string;
+	unsubscribeFormUrl?: string;
+	siteUrl?: string;
+	scheduledAt?: string | null;
 }
 
 export interface NewsletterBatchResult {
 	sentCount: number;
 	failedCount: number;
 	errors: string[];
+	batchIds?: string[];
 }
 
 function escapeHtml(text: string): string {
@@ -167,27 +233,55 @@ export async function sendNewsletterBatch(
 	let sentCount = 0;
 	let failedCount = 0;
 	const errors: string[] = [];
+	const batchIds: string[] = [];
 
 	const CHUNK_SIZE = 100;
 	for (let i = 0; i < messages.length; i += CHUNK_SIZE) {
 		const chunk = messages.slice(i, i + CHUNK_SIZE);
-		const payload = chunk.map((msg) => ({
-			from,
-			to: [msg.to],
-			subject: msg.subject,
-			html: renderNewsletterHtml({
-				subject: msg.subject,
-				previewText: msg.previewText ?? null,
-				bodyHtml: msg.bodyHtml,
-				nickname: msg.nickname,
-				unsubscribeUrl: msg.unsubscribeUrl
-			}),
-			text: `${msg.bodyText}\n\n---\nPer non ricevere più email: ${msg.unsubscribeUrl}`,
-			headers: {
-				'List-Unsubscribe': `<${msg.unsubscribeUrl}>`,
-				'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+		const payload = chunk.map((msg) => {
+			const siteUrl = msg.siteUrl ?? 'https://www.console-eureka-2100.com';
+			const unsubscribeFormUrl = msg.unsubscribeFormUrl ?? `${siteUrl}/disiscrizione`;
+			const useRawTemplate =
+				isFullHtmlDocument(msg.bodyHtml) || /\{\{\s*[a-zA-Z0-9_]+\s*\}\}/.test(msg.bodyHtml);
+
+			let finalHtml: string;
+			let finalText: string;
+
+			if (useRawTemplate) {
+				const rendered = renderEmailTemplate(msg.bodyHtml, {
+					nickname: msg.nickname,
+					name: msg.name ?? msg.nickname,
+					email: msg.to,
+					unsubscribeUrl: msg.unsubscribeUrl,
+					unsubscribeFormUrl,
+					siteUrl
+				});
+				finalHtml = rendered.html;
+				finalText = rendered.text;
+			} else {
+				finalHtml = renderNewsletterHtml({
+					subject: msg.subject,
+					previewText: msg.previewText ?? null,
+					bodyHtml: msg.bodyHtml,
+					nickname: msg.nickname,
+					unsubscribeUrl: msg.unsubscribeUrl
+				});
+				finalText = `${msg.bodyText}\n\n---\nPer non ricevere più email: ${msg.unsubscribeUrl}\nOppure gestisci con la tua email: ${unsubscribeFormUrl}`;
 			}
-		}));
+
+			return {
+				from,
+				to: [msg.to],
+				subject: msg.subject,
+				html: finalHtml,
+				text: finalText,
+				...(msg.scheduledAt ? { scheduled_at: msg.scheduledAt } : {}),
+				headers: {
+					'List-Unsubscribe': `<${msg.listUnsubscribeUrl ?? msg.unsubscribeUrl}>`,
+					'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+				}
+			};
+		});
 
 		try {
 			const response = await fetchImpl('https://api.resend.com/batch', {
@@ -204,6 +298,16 @@ export async function sendNewsletterBatch(
 				failedCount += chunk.length;
 				errors.push(`Resend batch HTTP ${response.status}: ${errBody}`);
 			} else {
+				const parsed = (await response.json().catch(() => null)) as {
+					data?: Array<{ id?: string }>;
+				} | null;
+				if (Array.isArray(parsed?.data)) {
+					for (const item of parsed.data) {
+						if (typeof item.id === 'string') {
+							batchIds.push(item.id);
+						}
+					}
+				}
 				sentCount += chunk.length;
 			}
 		} catch (err) {
@@ -212,5 +316,5 @@ export async function sendNewsletterBatch(
 		}
 	}
 
-	return { sentCount, failedCount, errors };
+	return { sentCount, failedCount, errors, batchIds };
 }

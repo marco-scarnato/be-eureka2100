@@ -28,6 +28,7 @@ export interface RecordSurveyOutcome {
 }
 
 export interface SurveyStatEntry {
+	id?: string;
 	canonicalKey: string;
 	displayLabel: string;
 	votesCount: number;
@@ -40,6 +41,8 @@ export interface SurveyStatEntry {
 export interface SurveyQuestionStats {
 	questionId: string;
 	totalVotes: number;
+	gameplayVotes: number;
+	postgameVotes: number;
 	uniqueAnswers: number;
 	answers: SurveyStatEntry[];
 }
@@ -48,6 +51,7 @@ export interface SurveyRepository {
 	recordResponse(input: RecordSurveyInput): Promise<RecordSurveyOutcome>;
 	getQuestionStats(questionId: string): Promise<SurveyQuestionStats>;
 	exportAllStats(): Promise<SurveyQuestionStats[]>;
+	deleteBucket(bucketId: string): Promise<boolean>;
 }
 
 const MAX_ALIASES_PER_BUCKET = 30;
@@ -55,6 +59,7 @@ const MAX_ALIASES_PER_BUCKET = 30;
 export function buildQuestionStats(
 	questionId: string,
 	rows: Array<{
+		id?: string;
 		canonicalKey: string;
 		displayLabel: string;
 		aliases: string[];
@@ -65,11 +70,16 @@ export function buildQuestionStats(
 ): SurveyQuestionStats {
 	const sorted = [...rows].sort((a, b) => b.votesCount - a.votesCount);
 	const totalVotes = sorted.reduce((sum, r) => sum + r.votesCount, 0);
+	const gameplayVotes = sorted.reduce((sum, r) => sum + r.gameplayVotes, 0);
+	const postgameVotes = sorted.reduce((sum, r) => sum + r.postgameVotes, 0);
 	return {
 		questionId,
 		totalVotes,
+		gameplayVotes,
+		postgameVotes,
 		uniqueAnswers: sorted.length,
 		answers: sorted.map((row) => ({
+			...(row.id ? { id: row.id } : {}),
 			canonicalKey: row.canonicalKey,
 			displayLabel: row.displayLabel,
 			votesCount: row.votesCount,
@@ -214,6 +224,7 @@ export function createSurveyRepository(dbProvider: () => AppDatabase = getDb): S
 			const db = dbProvider();
 			const rows = await db
 				.select({
+					id: surveyAnswerBuckets.id,
 					canonicalKey: surveyAnswerBuckets.canonicalKey,
 					displayLabel: surveyAnswerBuckets.displayLabel,
 					aliases: surveyAnswerBuckets.aliases,
@@ -235,6 +246,7 @@ export function createSurveyRepository(dbProvider: () => AppDatabase = getDb): S
 			const db = dbProvider();
 			const rows = await db
 				.select({
+					id: surveyAnswerBuckets.id,
 					questionId: surveyAnswerBuckets.questionId,
 					canonicalKey: surveyAnswerBuckets.canonicalKey,
 					displayLabel: surveyAnswerBuckets.displayLabel,
@@ -249,6 +261,7 @@ export function createSurveyRepository(dbProvider: () => AppDatabase = getDb): S
 			const grouped = new Map<
 				string,
 				Array<{
+					id: string;
 					canonicalKey: string;
 					displayLabel: string;
 					aliases: string[];
@@ -261,6 +274,7 @@ export function createSurveyRepository(dbProvider: () => AppDatabase = getDb): S
 			for (const row of rows) {
 				const list = grouped.get(row.questionId) ?? [];
 				list.push({
+					id: row.id,
 					canonicalKey: row.canonicalKey,
 					displayLabel: row.displayLabel,
 					aliases: Array.isArray(row.aliases) ? row.aliases : [],
@@ -272,6 +286,15 @@ export function createSurveyRepository(dbProvider: () => AppDatabase = getDb): S
 			}
 
 			return [...grouped.entries()].map(([qId, qRows]) => buildQuestionStats(qId, qRows));
+		},
+
+		async deleteBucket(bucketId: string): Promise<boolean> {
+			const db = dbProvider();
+			const deleted = await db
+				.delete(surveyAnswerBuckets)
+				.where(eq(surveyAnswerBuckets.id, bucketId))
+				.returning({ id: surveyAnswerBuckets.id });
+			return deleted.length > 0;
 		}
 	};
 }

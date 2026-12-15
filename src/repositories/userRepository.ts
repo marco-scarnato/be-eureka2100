@@ -37,6 +37,7 @@ export interface UpdateUserPreferencesInput {
 
 export interface UserRepository {
 	findById(userId: string): Promise<UserProfile | null>;
+	findByEmail(email: string): Promise<UserProfile | null>;
 	isNicknameTaken(nickname: string, excludeUserId?: string): Promise<boolean>;
 	updateNickname(userId: string, nickname: string): Promise<UserProfile | null>;
 	updatePreferences(userId: string, input: UpdateUserPreferencesInput): Promise<UserProfile | null>;
@@ -77,6 +78,18 @@ export function createUserRepository(dbProvider: () => AppDatabase = getDb): Use
 		async findById(userId: string): Promise<UserProfile | null> {
 			const db = dbProvider();
 			const [row] = await db.select().from(users).where(eq(users.id, userId)).limit(1);
+			return row ? toUserProfile(row) : null;
+		},
+
+		async findByEmail(email: string): Promise<UserProfile | null> {
+			const db = dbProvider();
+			const normalized = email.trim().toLowerCase();
+			if (!normalized) return null;
+			const [row] = await db
+				.select()
+				.from(users)
+				.where(sql`lower(${users.email}) = ${normalized}`)
+				.limit(1);
 			return row ? toUserProfile(row) : null;
 		},
 
