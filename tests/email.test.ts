@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { sendOtpEmail } from '../src/lib/email.js';
+import { sendNewsletterBatch, sendOtpEmail } from '../src/lib/email.js';
 
 describe('email OTP sender', () => {
 	afterEach(() => {
@@ -71,5 +71,154 @@ describe('email OTP sender', () => {
 				}
 			)
 		).rejects.toThrow('Resend API error (403): Forbidden');
+	});
+});
+
+describe('newsletter batch sender', () => {
+	afterEach(() => {
+		vi.restoreAllMocks();
+	});
+
+	it('sends immediate newsletter messages via POST https://api.resend.com/emails/batch', async () => {
+		const fetchMock = vi.fn().mockResolvedValueOnce(
+			new Response(JSON.stringify({ data: [{ id: 'email_1' }, { id: 'email_2' }] }), {
+				status: 200,
+				headers: { 'Content-Type': 'application/json' }
+			})
+		);
+
+		const result = await sendNewsletterBatch(
+			[
+				{
+					to: 'alice@example.com',
+					subject: 'Novità Eureka 2100',
+					bodyHtml: '<p>Ciao Alice!</p>',
+					bodyText: 'Ciao Alice!',
+					nickname: 'Alice',
+					unsubscribeUrl: 'https://www.console-eureka-2100.com/disiscrizione?token=tok1'
+				},
+				{
+					to: 'bob@example.com',
+					subject: 'Novità Eureka 2100',
+					bodyHtml: '<p>Ciao Bob!</p>',
+					bodyText: 'Ciao Bob!',
+					nickname: 'Bob',
+					unsubscribeUrl: 'https://www.console-eureka-2100.com/disiscrizione?token=tok2'
+				}
+			],
+			{
+				apiKey: 're_test_key',
+				from: 'Eureka 2100! <noreply@console-eureka-2100.com>',
+				fetchFn: fetchMock
+			}
+		);
+
+		expect(result).toEqual({
+			sentCount: 2,
+			failedCount: 0,
+			errors: [],
+			batchIds: ['email_1', 'email_2']
+		});
+		expect(fetchMock).toHaveBeenCalledTimes(1);
+
+		const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
+		expect(url).toBe('https://api.resend.com/emails/batch');
+		expect(init.method).toBe('POST');
+		const payload = JSON.parse(String(init.body)) as Array<Record<string, unknown>>;
+		expect(payload).toHaveLength(2);
+		expect(payload[0]?.to).toEqual(['alice@example.com']);
+		expect(payload[0]).not.toHaveProperty('scheduled_at');
+		expect(payload[1]?.to).toEqual(['bob@example.com']);
+		expect(payload[1]).not.toHaveProperty('scheduled_at');
+	});
+
+	it('captures batch HTTP errors cleanly without throwing', async () => {
+		const fetchMock = vi
+			.fn()
+			.mockResolvedValueOnce(new Response('{"message":"Invalid domain"}', { status: 403 }));
+
+		const result = await sendNewsletterBatch(
+			[
+				{
+					to: 'alice@example.com',
+					subject: 'Test',
+					bodyHtml: '<p>Ciao</p>',
+					bodyText: 'Ciao',
+					nickname: 'Alice',
+					unsubscribeUrl: 'https://www.console-eureka-2100.com/disiscrizione?token=tok1'
+				}
+			],
+			{
+				apiKey: 're_test_key',
+				from: 'Eureka 2100! <noreply@console-eureka-2100.com>',
+				fetchFn: fetchMock
+			}
+		);
+
+		expect(result.sentCount).toBe(0);
+		expect(result.failedCount).toBe(1);
+		expect(result.errors).toEqual(['Resend batch HTTP 403: {"message":"Invalid domain"}']);
+	});
+
+	it('sends scheduled newsletter messages individually via POST https://api.resend.com/emails with scheduled_at', async () => {
+		const fetchMock = vi
+			.fn()
+			.mockResolvedValueOnce(
+				new Response(JSON.stringify({ id: 'sched_1' }), {
+					status: 200,
+					headers: { 'Content-Type': 'application/json' }
+				})
+			)
+			.mockResolvedValueOnce(new Response('{"message":"Rate limit"}', { status: 429 }));
+
+		const scheduledAt = '2026-12-17T10:00:00.000Z';
+		const result = await sendNewsletterBatch(
+			[
+				{
+					to: 'alice@example.com',
+					subject: 'Campagna pianificata',
+					bodyHtml: '<p>A domani!</p>',
+					bodyText: 'A domani!',
+					nickname: 'Alice',
+					unsubscribeUrl: 'https://www.console-eureka-2100.com/disiscrizione?token=tok1',
+					scheduledAt
+				},
+				{
+					to: 'bob@example.com',
+					subject: 'Campagna pianificata',
+					bodyHtml: '<p>A domani!</p>',
+					bodyText: 'A domani!',
+					nickname: 'Bob',
+					unsubscribeUrl: 'https://www.console-eureka-2100.com/disiscrizione?token=tok2',
+					scheduledAt
+				}
+			],
+			{
+				apiKey: 're_test_key',
+				from: 'Eureka 2100! <noreply@console-eureka-2100.com>',
+				fetchFn: fetchMock,
+				scheduledRequestDelayMs: 0
+			}
+		);
+
+		expect(fetchMock).toHaveBeenCalledTimes(2);
+		const [url1, init1] = fetchMock.mock.calls[0] as [string, RequestInit];
+		const [url2, init2] = fetchMock.mock.calls[1] as [string, RequestInit];
+		expect(url1).toBe('https://api.resend.com/emails');
+		expect(url2).toBe('https://api.resend.com/emails');
+
+		const body1 = JSON.parse(String(init1.body)) as Record<string, unknown>;
+		const body2 = JSON.parse(String(init2.body)) as Record<string, unknown>;
+		expect(body1.to).toEqual(['alice@example.com']);
+		expect(body1.scheduled_at).toBe(scheduledAt);
+		expect(body2.to).toEqual(['bob@example.com']);
+		expect(body2.scheduled_at).toBe(scheduledAt);
+
+		expect(result).toEqual({
+			sentCount: 1,
+			failedCount: 1,
+			errors: ['Resend email HTTP 429 (bob@example.com): {"message":"Rate limit"}'],
+			batchIds: ['sched_1']
+		});
 	});
 });

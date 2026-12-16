@@ -210,9 +210,79 @@ export function renderNewsletterHtml(input: {
 	].join('');
 }
 
+export interface SendNewsletterOptions extends SendOtpEmailOptions {
+	scheduledRequestDelayMs?: number;
+}
+
+interface ResendEmailPayload {
+	from: string;
+	to: string[];
+	subject: string;
+	html: string;
+	text: string;
+	scheduled_at?: string;
+	headers: {
+		'List-Unsubscribe': string;
+		'List-Unsubscribe-Post': string;
+	};
+}
+
+function buildNewsletterEmailPayload(
+	msg: NewsletterEmailMessage,
+	from: string,
+	includeScheduledAt: boolean
+): ResendEmailPayload {
+	const siteUrl = msg.siteUrl ?? 'https://www.console-eureka-2100.com';
+	const unsubscribeFormUrl = msg.unsubscribeFormUrl ?? `${siteUrl}/disiscrizione`;
+	const useRawTemplate =
+		isFullHtmlDocument(msg.bodyHtml) || /\{\{\s*[a-zA-Z0-9_]+\s*\}\}/.test(msg.bodyHtml);
+
+	let finalHtml: string;
+	let finalText: string;
+
+	if (useRawTemplate) {
+		const rendered = renderEmailTemplate(msg.bodyHtml, {
+			nickname: msg.nickname,
+			name: msg.name ?? msg.nickname,
+			email: msg.to,
+			unsubscribeUrl: msg.unsubscribeUrl,
+			unsubscribeFormUrl,
+			siteUrl
+		});
+		finalHtml = rendered.html;
+		finalText = rendered.text;
+	} else {
+		finalHtml = renderNewsletterHtml({
+			subject: msg.subject,
+			previewText: msg.previewText ?? null,
+			bodyHtml: msg.bodyHtml,
+			nickname: msg.nickname,
+			unsubscribeUrl: msg.unsubscribeUrl
+		});
+		finalText = `${msg.bodyText}\n\n---\nPer non ricevere più email: ${msg.unsubscribeUrl}\nOppure gestisci con la tua email: ${unsubscribeFormUrl}`;
+	}
+
+	return {
+		from,
+		to: [msg.to],
+		subject: msg.subject,
+		html: finalHtml,
+		text: finalText,
+		...(includeScheduledAt && msg.scheduledAt ? { scheduled_at: msg.scheduledAt } : {}),
+		headers: {
+			'List-Unsubscribe': `<${msg.listUnsubscribeUrl ?? msg.unsubscribeUrl}>`,
+			'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+		}
+	};
+}
+
+function sleep(ms: number): Promise<void> {
+	return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 export async function sendNewsletterBatch(
 	messages: NewsletterEmailMessage[],
-	options: SendOtpEmailOptions = {}
+	options: SendNewsletterOptions = {}
 ): Promise<NewsletterBatchResult> {
 	if (messages.length === 0) {
 		return { sentCount: 0, failedCount: 0, errors: [] };
@@ -222,6 +292,7 @@ export async function sendNewsletterBatch(
 	const apiKey = options.apiKey !== undefined ? options.apiKey : env?.RESEND_API_KEY;
 	const from = options.from ?? env?.EMAIL_FROM ?? 'Eureka 2100! <noreply@console-eureka-2100.com>';
 	const fetchImpl = options.fetchFn ?? fetch;
+	const scheduledDelayMs = options.scheduledRequestDelayMs ?? 550;
 
 	if (!apiKey) {
 		console.info(
@@ -235,56 +306,16 @@ export async function sendNewsletterBatch(
 	const errors: string[] = [];
 	const batchIds: string[] = [];
 
+	const immediateMessages = messages.filter((msg) => !msg.scheduledAt);
+	const scheduledMessages = messages.filter((msg) => Boolean(msg.scheduledAt));
+
 	const CHUNK_SIZE = 100;
-	for (let i = 0; i < messages.length; i += CHUNK_SIZE) {
-		const chunk = messages.slice(i, i + CHUNK_SIZE);
-		const payload = chunk.map((msg) => {
-			const siteUrl = msg.siteUrl ?? 'https://www.console-eureka-2100.com';
-			const unsubscribeFormUrl = msg.unsubscribeFormUrl ?? `${siteUrl}/disiscrizione`;
-			const useRawTemplate =
-				isFullHtmlDocument(msg.bodyHtml) || /\{\{\s*[a-zA-Z0-9_]+\s*\}\}/.test(msg.bodyHtml);
-
-			let finalHtml: string;
-			let finalText: string;
-
-			if (useRawTemplate) {
-				const rendered = renderEmailTemplate(msg.bodyHtml, {
-					nickname: msg.nickname,
-					name: msg.name ?? msg.nickname,
-					email: msg.to,
-					unsubscribeUrl: msg.unsubscribeUrl,
-					unsubscribeFormUrl,
-					siteUrl
-				});
-				finalHtml = rendered.html;
-				finalText = rendered.text;
-			} else {
-				finalHtml = renderNewsletterHtml({
-					subject: msg.subject,
-					previewText: msg.previewText ?? null,
-					bodyHtml: msg.bodyHtml,
-					nickname: msg.nickname,
-					unsubscribeUrl: msg.unsubscribeUrl
-				});
-				finalText = `${msg.bodyText}\n\n---\nPer non ricevere più email: ${msg.unsubscribeUrl}\nOppure gestisci con la tua email: ${unsubscribeFormUrl}`;
-			}
-
-			return {
-				from,
-				to: [msg.to],
-				subject: msg.subject,
-				html: finalHtml,
-				text: finalText,
-				...(msg.scheduledAt ? { scheduled_at: msg.scheduledAt } : {}),
-				headers: {
-					'List-Unsubscribe': `<${msg.listUnsubscribeUrl ?? msg.unsubscribeUrl}>`,
-					'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
-				}
-			};
-		});
+	for (let i = 0; i < immediateMessages.length; i += CHUNK_SIZE) {
+		const chunk = immediateMessages.slice(i, i + CHUNK_SIZE);
+		const payload = chunk.map((msg) => buildNewsletterEmailPayload(msg, from, false));
 
 		try {
-			const response = await fetchImpl('https://api.resend.com/batch', {
+			const response = await fetchImpl('https://api.resend.com/emails/batch', {
 				method: 'POST',
 				headers: {
 					Authorization: `Bearer ${apiKey}`,
@@ -313,6 +344,43 @@ export async function sendNewsletterBatch(
 		} catch (err) {
 			failedCount += chunk.length;
 			errors.push(err instanceof Error ? err.message : String(err));
+		}
+	}
+
+	// Resend's POST /emails/batch does not support scheduled_at; scheduled emails must use POST /emails
+	for (let i = 0; i < scheduledMessages.length; i += 1) {
+		if (i > 0 && scheduledDelayMs > 0) {
+			await sleep(scheduledDelayMs);
+		}
+		const msg = scheduledMessages[i]!;
+		const payload = buildNewsletterEmailPayload(msg, from, true);
+
+		try {
+			const response = await fetchImpl('https://api.resend.com/emails', {
+				method: 'POST',
+				headers: {
+					Authorization: `Bearer ${apiKey}`,
+					'Content-Type': 'application/json'
+				},
+				body: JSON.stringify(payload)
+			});
+
+			if (!response.ok) {
+				const errBody = await response.text().catch(() => '');
+				failedCount += 1;
+				errors.push(`Resend email HTTP ${response.status} (${msg.to}): ${errBody}`);
+			} else {
+				const parsed = (await response.json().catch(() => null)) as { id?: string } | null;
+				if (typeof parsed?.id === 'string') {
+					batchIds.push(parsed.id);
+				}
+				sentCount += 1;
+			}
+		} catch (err) {
+			failedCount += 1;
+			errors.push(
+				`Resend email error (${msg.to}): ${err instanceof Error ? err.message : String(err)}`
+			);
 		}
 	}
 
