@@ -8,8 +8,8 @@ import {
 } from '../src/config/games.js';
 
 describe('game registry', () => {
-	it('contains all 12 games from Eureka 2100!', () => {
-		expect(GAME_REGISTRY).toHaveLength(12);
+	it('contains all 14 games from Eureka 2100!', () => {
+		expect(GAME_REGISTRY).toHaveLength(14);
 		const ids = listGamesCatalog().map((g) => g.gameId);
 		expect(ids).toEqual([
 			'cocktail-guesser',
@@ -23,8 +23,14 @@ describe('game registry', () => {
 			'dice-of-destiny',
 			'quartets',
 			'scale',
-			'survey'
+			'survey',
+			'trend-predictor',
+			'daily-quiz'
 		]);
+		const newIds = listGamesCatalog()
+			.filter((g) => g.isNew)
+			.map((g) => g.gameId);
+		expect(newIds).toEqual(['trend-predictor', 'daily-quiz']);
 	});
 
 	it('resolves valid game modes and rejects unknown ones', () => {
@@ -53,6 +59,10 @@ describe('game registry', () => {
 		expect(getGameModeConfig('scale', 'unlimited')).toBeDefined();
 		expect(getGameModeConfig('survey', 'daily')).toBeDefined();
 		expect(getGameModeConfig('survey', 'unlimited')).toBeDefined();
+		expect(getGameModeConfig('trend-predictor', 'daily')).toBeDefined();
+		expect(getGameModeConfig('trend-predictor', 'unlimited')).toBeDefined();
+		expect(getGameModeConfig('daily-quiz', 'daily')).toBeDefined();
+		expect(getGameModeConfig('daily-quiz', 'unlimited')).toBeUndefined();
 
 		expect(getGameModeConfig('vita-da-imperatore', 'story')?.modeConfig.label).toBe(
 			'Storia (35 Round)'

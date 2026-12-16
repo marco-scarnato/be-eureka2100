@@ -1,6 +1,13 @@
 export const DAILY_TIMEZONE = 'Europe/Rome';
 export const DAILY_EPOCH = '2026-01-01';
-export const DAILY_GAME_IDS = ['wordle', 'quartets', 'scale', 'survey'] as const;
+export const DAILY_GAME_IDS = [
+	'wordle',
+	'quartets',
+	'scale',
+	'survey',
+	'trend-predictor',
+	'daily-quiz'
+] as const;
 export type DailyGameId = (typeof DAILY_GAME_IDS)[number];
 
 export function isDailyGameId(value: string): value is DailyGameId {

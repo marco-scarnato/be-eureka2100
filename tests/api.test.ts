@@ -450,16 +450,24 @@ describe('HTTP API routes', () => {
 		expect(errRes.status).toBe(503);
 	});
 
-	it('returns the 12 games catalog and tracks game popularity', async () => {
+	it('returns the 14 games catalog and tracks game popularity', async () => {
 		const { app } = buildTestApp();
 		const res = await app.request('/api/v1/games');
 		expect(res.status).toBe(200);
 		const body = (await res.json()) as {
 			games: Array<{ gameId: string; category: string; isNew: boolean }>;
 		};
-		expect(body.games).toHaveLength(12);
+		expect(body.games).toHaveLength(14);
 		expect(body.games.find((g) => g.gameId === 'quartets')).toMatchObject({
 			category: 'parole',
+			isNew: false
+		});
+		expect(body.games.find((g) => g.gameId === 'trend-predictor')).toMatchObject({
+			category: 'trivia',
+			isNew: true
+		});
+		expect(body.games.find((g) => g.gameId === 'daily-quiz')).toMatchObject({
+			category: 'trivia',
 			isNew: true
 		});
 
@@ -813,6 +821,8 @@ describe('HTTP API routes', () => {
 		expect(dailyBody.challenges.quartets?.gameId).toBe('quartets');
 		expect(dailyBody.challenges.scale?.gameId).toBe('scale');
 		expect(dailyBody.challenges.survey?.gameId).toBe('survey');
+		expect(dailyBody.challenges['trend-predictor']?.gameId).toBe('trend-predictor');
+		expect(dailyBody.challenges['daily-quiz']?.gameId).toBe('daily-quiz');
 
 		const wordleDaily = await app.request('/api/v1/daily/wordle');
 		expect(wordleDaily.status).toBe(200);

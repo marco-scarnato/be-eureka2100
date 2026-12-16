@@ -294,7 +294,6 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 		gameId: 'quartets',
 		title: 'Quartets',
 		category: 'parole',
-		isNew: true,
 		modes: [
 			{
 				mode: 'daily',
@@ -318,7 +317,6 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 		gameId: 'scale',
 		title: 'Scale',
 		category: 'parole',
-		isNew: true,
 		modes: [
 			{
 				mode: 'daily',
@@ -342,6 +340,29 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 		gameId: 'survey',
 		title: 'Survey',
 		category: 'parole',
+		modes: [
+			{
+				mode: 'daily',
+				label: 'Sfida del Giorno',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			},
+			{
+				mode: 'unlimited',
+				label: 'Illimitata',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			}
+		]
+	},
+	{
+		gameId: 'trend-predictor',
+		title: 'Trendline',
+		category: 'trivia',
 		isNew: true,
 		modes: [
 			{
@@ -355,6 +376,22 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 			{
 				mode: 'unlimited',
 				label: 'Illimitata',
+				metricUnit: 'points',
+				sortDirection: 'desc',
+				minScore: 0,
+				maxScore: 100_000
+			}
+		]
+	},
+	{
+		gameId: 'daily-quiz',
+		title: 'Daily Quiz',
+		category: 'trivia',
+		isNew: true,
+		modes: [
+			{
+				mode: 'daily',
+				label: 'Sfida del Giorno',
 				metricUnit: 'points',
 				sortDirection: 'desc',
 				minScore: 0,
