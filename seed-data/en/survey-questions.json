@@ -1,0 +1,254 @@
+{
+	"questions": [
+		{
+			"id": "sv-en-01",
+			"question": "Name something people always bring to the beach",
+			"category": "Summer & Travel",
+			"answers": [
+				{ "id": "a1", "label": "Beach towel", "percent": 31, "aliases": ["towel", "towels"] },
+				{
+					"id": "a2",
+					"label": "Sunscreen",
+					"percent": 25,
+					"aliases": ["sunblock", "sun cream", "spf"]
+				},
+				{ "id": "a3", "label": "Sunglasses", "percent": 15, "aliases": ["shades", "glasses"] },
+				{
+					"id": "a4",
+					"label": "Beach umbrella",
+					"percent": 11,
+					"aliases": ["umbrella", "parasol"]
+				},
+				{
+					"id": "a5",
+					"label": "Water bottle",
+					"percent": 9,
+					"aliases": ["water", "drinks", "cooler"]
+				},
+				{
+					"id": "a6",
+					"label": "Flip-flops / Sandals",
+					"percent": 6,
+					"aliases": ["flip flops", "sandals", "slippers"]
+				}
+			]
+		},
+		{
+			"id": "sv-en-02",
+			"question": "Name something you always lose around the house",
+			"category": "Everyday Life",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Keys",
+					"percent": 34,
+					"aliases": ["house keys", "car keys", "key"]
+				},
+				{
+					"id": "a2",
+					"label": "TV Remote",
+					"percent": 24,
+					"aliases": ["remote", "remote control"]
+				},
+				{ "id": "a3", "label": "Phone", "percent": 16, "aliases": ["cell phone", "smartphone"] },
+				{
+					"id": "a4",
+					"label": "Glasses",
+					"percent": 11,
+					"aliases": ["reading glasses", "sunglasses"]
+				},
+				{ "id": "a5", "label": "Single sock", "percent": 8, "aliases": ["socks", "sock"] },
+				{ "id": "a6", "label": "Charger", "percent": 5, "aliases": ["phone charger", "cable"] }
+			]
+		},
+		{
+			"id": "sv-en-03",
+			"question": "Name a classic pizza topping",
+			"category": "Food & Drink",
+			"answers": [
+				{ "id": "a1", "label": "Pepperoni", "percent": 35, "aliases": ["salami"] },
+				{
+					"id": "a2",
+					"label": "Extra cheese / Mozzarella",
+					"percent": 22,
+					"aliases": ["cheese", "mozzarella"]
+				},
+				{ "id": "a3", "label": "Mushrooms", "percent": 16, "aliases": ["mushroom"] },
+				{ "id": "a4", "label": "Olives", "percent": 10, "aliases": ["black olives"] },
+				{ "id": "a5", "label": "Basil", "percent": 8, "aliases": ["fresh basil"] },
+				{ "id": "a6", "label": "Onions", "percent": 6, "aliases": ["red onion", "onion"] }
+			]
+		},
+		{
+			"id": "sv-en-04",
+			"question": "Name something people do first thing in the morning",
+			"category": "Daily Routine",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Check phone / alarm",
+					"percent": 30,
+					"aliases": ["phone", "turn off alarm", "scroll"]
+				},
+				{
+					"id": "a2",
+					"label": "Make coffee",
+					"percent": 26,
+					"aliases": ["coffee", "drink coffee", "tea"]
+				},
+				{ "id": "a3", "label": "Brush teeth", "percent": 17, "aliases": ["brush", "bathroom"] },
+				{ "id": "a4", "label": "Take a shower", "percent": 12, "aliases": ["shower", "wash face"] },
+				{ "id": "a5", "label": "Eat breakfast", "percent": 9, "aliases": ["breakfast"] },
+				{ "id": "a6", "label": "Hit snooze", "percent": 4, "aliases": ["snooze", "sleep more"] }
+			]
+		},
+		{
+			"id": "sv-en-05",
+			"question": "Name an animal you might see on an African safari",
+			"category": "Nature",
+			"answers": [
+				{ "id": "a1", "label": "Lion", "percent": 33, "aliases": ["lions"] },
+				{ "id": "a2", "label": "Elephant", "percent": 24, "aliases": ["elephants"] },
+				{ "id": "a3", "label": "Giraffe", "percent": 17, "aliases": ["giraffes"] },
+				{ "id": "a4", "label": "Zebra", "percent": 12, "aliases": ["zebras"] },
+				{ "id": "a5", "label": "Rhino", "percent": 7, "aliases": ["rhinoceros"] },
+				{
+					"id": "a6",
+					"label": "Leopard / Cheetah",
+					"percent": 5,
+					"aliases": ["leopard", "cheetah"]
+				}
+			]
+		},
+		{
+			"id": "sv-en-06",
+			"question": "Name something people forget to pack for a trip",
+			"category": "Travel",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Toothbrush / Toothpaste",
+					"percent": 32,
+					"aliases": ["toothbrush", "toothpaste"]
+				},
+				{
+					"id": "a2",
+					"label": "Phone charger / Adapter",
+					"percent": 25,
+					"aliases": ["charger", "power bank", "adapter"]
+				},
+				{
+					"id": "a3",
+					"label": "Underwear / Socks",
+					"percent": 16,
+					"aliases": ["underwear", "socks"]
+				},
+				{
+					"id": "a4",
+					"label": "Passport / ID",
+					"percent": 11,
+					"aliases": ["passport", "id", "documents"]
+				},
+				{ "id": "a5", "label": "Sunglasses", "percent": 8, "aliases": ["glasses"] },
+				{
+					"id": "a6",
+					"label": "Medication / Painkillers",
+					"percent": 5,
+					"aliases": ["medicine", "medication"]
+				}
+			]
+		},
+		{
+			"id": "sv-en-07",
+			"question": "Name something you see in a coffee shop",
+			"category": "Everyday Life",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Espresso machine",
+					"percent": 29,
+					"aliases": ["coffee machine", "barista"]
+				},
+				{
+					"id": "a2",
+					"label": "Laptops / Remote workers",
+					"percent": 24,
+					"aliases": ["laptop", "people working", "wifi"]
+				},
+				{
+					"id": "a3",
+					"label": "Pastries / Croissants",
+					"percent": 18,
+					"aliases": ["pastry", "croissant", "muffin"]
+				},
+				{ "id": "a4", "label": "Menu board", "percent": 12, "aliases": ["menu", "chalkboard"] },
+				{ "id": "a5", "label": "Mugs / Paper cups", "percent": 9, "aliases": ["cups", "mugs"] },
+				{ "id": "a6", "label": "Tip jar", "percent": 5, "aliases": ["tips"] }
+			]
+		},
+		{
+			"id": "sv-en-08",
+			"question": "Name a country famous for wine",
+			"category": "Food & Travel",
+			"answers": [
+				{ "id": "a1", "label": "France", "percent": 34, "aliases": ["french wine", "bordeaux"] },
+				{ "id": "a2", "label": "Italy", "percent": 31, "aliases": ["italian wine", "tuscany"] },
+				{ "id": "a3", "label": "Spain", "percent": 13, "aliases": ["rioja"] },
+				{
+					"id": "a4",
+					"label": "United States (California)",
+					"percent": 10,
+					"aliases": ["usa", "california", "napa"]
+				},
+				{ "id": "a5", "label": "Argentina", "percent": 6, "aliases": ["malbec"] },
+				{ "id": "a6", "label": "Chile", "percent": 4, "aliases": ["chilean wine"] }
+			]
+		},
+		{
+			"id": "sv-en-09",
+			"question": "Name a famous superhero",
+			"category": "Pop Culture",
+			"answers": [
+				{ "id": "a1", "label": "Spider-Man", "percent": 30, "aliases": ["spiderman"] },
+				{ "id": "a2", "label": "Batman", "percent": 25, "aliases": ["bruce wayne"] },
+				{ "id": "a3", "label": "Superman", "percent": 19, "aliases": ["clark kent"] },
+				{ "id": "a4", "label": "Iron Man", "percent": 12, "aliases": ["tony stark"] },
+				{ "id": "a5", "label": "Wonder Woman", "percent": 8, "aliases": ["diana"] },
+				{ "id": "a6", "label": "Captain America", "percent": 4, "aliases": ["steve rogers"] }
+			]
+		},
+		{
+			"id": "sv-en-10",
+			"question": "Name an excuse people give for being late",
+			"category": "Everyday Life",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Traffic",
+					"percent": 41,
+					"aliases": ["stuck in traffic", "car accident"]
+				},
+				{
+					"id": "a2",
+					"label": "Alarm didn't go off",
+					"percent": 22,
+					"aliases": ["overslept", "alarm"]
+				},
+				{
+					"id": "a3",
+					"label": "Public transit delay",
+					"percent": 14,
+					"aliases": ["train late", "bus", "subway"]
+				},
+				{ "id": "a4", "label": "Couldn't find parking", "percent": 9, "aliases": ["parking"] },
+				{
+					"id": "a5",
+					"label": "Car wouldn't start",
+					"percent": 7,
+					"aliases": ["flat tire", "car trouble"]
+				},
+				{ "id": "a6", "label": "Lost track of time", "percent": 4, "aliases": ["forgot"] }
+			]
+		}
+	]
+}

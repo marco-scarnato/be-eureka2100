@@ -1,0 +1,1304 @@
+{
+	"cocktails": [
+		{
+			"id": "aperol-spritz",
+			"name": "Aperol Spritz",
+			"aliases": ["spritz", "spritz veneziano", "venetian spritz", "spritz aperol"],
+			"difficulty": "easy",
+			"glass": "wine",
+			"color": "#FF6B1A",
+			"originCountry": "Italy",
+			"year": "1950s",
+			"description": "The iconic sunset-orange Veneto aperitivo born in postwar Padua as a bright bittersweet pre-dinner ritual.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "aperol",
+					"amount": "60 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "campari-spritz",
+			"name": "Campari Spritz",
+			"aliases": ["spritz campari", "bitter spritz", "spritz al campari"],
+			"difficulty": "easy",
+			"glass": "wine",
+			"color": "#D62828",
+			"originCountry": "Italy",
+			"year": "1950s",
+			"description": "A bolder ruby-red Northern Italian spritz variation favored by those who love a crisper, drier bitter edge.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "60 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "hugo-spritz",
+			"name": "Hugo Spritz",
+			"aliases": ["hugo", "spritz hugo"],
+			"difficulty": "easy",
+			"glass": "wine",
+			"color": "#E8F0C8",
+			"originCountry": "Italy",
+			"year": "2005",
+			"description": "Created by bartender Roland Gruber in South Tyrol as a floral, alpine twist on the classic Veneto spritz.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "elderflower-liqueur",
+					"amount": "30 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				},
+				{
+					"id": "mint",
+					"amount": "6 foglie"
+				}
+			]
+		},
+		{
+			"id": "negroni",
+			"name": "Negroni",
+			"aliases": ["negroni classico", "classic negroni"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#B81D24",
+			"originCountry": "Italy",
+			"year": "1919s",
+			"description": "Born in Florence in 1919 when Count Camillo Negroni asked bartender Fosco Scarselli to stiffen his usual drink.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "negroni-sbagliato",
+			"name": "Negroni Sbagliato",
+			"aliases": ["sbagliato"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#C92A2A",
+			"originCountry": "Italy",
+			"year": "1972s",
+			"description": "Invented by happy accident at Bar Basso in Milan when Mirko Stocchetto grabbed sparkling wine instead of gin.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "30 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "americano",
+			"name": "Americano",
+			"aliases": ["americano classico", "classic americano"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#B22222",
+			"originCountry": "Italy",
+			"year": "1860s",
+			"description": "Originally served as a Milano-Torino, renamed in early 1900s Milan in honor of visiting American fans.",
+			"ingredients": [
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "a colmare"
+				}
+			]
+		},
+		{
+			"id": "mojito",
+			"name": "Mojito",
+			"aliases": ["mojito cubano", "classic mojito"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#D8EFC8",
+			"originCountry": "Cuba",
+			"year": "1920s",
+			"description": "Havana’s iconic coastal highball balanced with bright citrus freshness and crushed garden mint.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "2 cucchiaini"
+				},
+				{
+					"id": "mint",
+					"amount": "8 foglie"
+				},
+				{
+					"id": "soda-water",
+					"amount": "a colmare"
+				}
+			]
+		},
+		{
+			"id": "gin-tonic",
+			"name": "Gin & Tonic",
+			"aliases": ["gin tonic", "gin and tonic", "gin e tonic", "gt"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#E4F2EC",
+			"originCountry": "United Kingdom",
+			"year": "1850s",
+			"description": "Born among British officers in colonial India mixing botanical spirits with quinine water.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "50 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "120 ml"
+				},
+				{
+					"id": "fresh-lime",
+					"amount": "1 spicchio"
+				}
+			]
+		},
+		{
+			"id": "moscow-mule",
+			"name": "Moscow Mule",
+			"aliases": ["mule", "vodka mule"],
+			"difficulty": "easy",
+			"glass": "mug",
+			"color": "#E6C97A",
+			"originCountry": "United States",
+			"year": "1941s",
+			"description": "Created at Hollywood’s Cock ’n’ Bull tavern in 1941, sparking the mid-century vodka and ginger beer craze.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "ginger-beer",
+					"amount": "120 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "cuba-libre",
+			"name": "Cuba Libre",
+			"aliases": ["rum and coke", "rum e cola", "cubata"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#4A2511",
+			"originCountry": "Cuba",
+			"year": "1900s",
+			"description": "Mixed in Havana in 1900 as a brisk, dark celebratory toast to Cuban independence.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "50 ml"
+				},
+				{
+					"id": "cola",
+					"amount": "120 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "margarita",
+			"name": "Margarita",
+			"aliases": ["classic margarita", "margarita classica"],
+			"difficulty": "easy",
+			"glass": "margarita",
+			"color": "#DCE8A0",
+			"originCountry": "Mexico",
+			"year": "1930s",
+			"description": "A timeless Mexican sour celebrated for crisp citrus bite and its unmistakable salted rim.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "50 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "20 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "salt",
+					"amount": "sul bordo"
+				}
+			]
+		},
+		{
+			"id": "sex-on-the-beach",
+			"name": "Sex on the Beach",
+			"aliases": ["sex on beach"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#F26430",
+			"originCountry": "United States",
+			"year": "1987s",
+			"description": "Created in Florida during a 1987 spring bartending contest, swiftly becoming a beachfront classic.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "40 ml"
+				},
+				{
+					"id": "peach-schnapps",
+					"amount": "20 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "40 ml"
+				}
+			]
+		},
+		{
+			"id": "pina-colada",
+			"name": "Piña Colada",
+			"aliases": ["pina colada", "pinacolada"],
+			"difficulty": "easy",
+			"glass": "hurricane",
+			"color": "#F6F0D8",
+			"originCountry": "Puerto Rico",
+			"year": "1954s",
+			"description": "Puerto Rico’s tropical national drink, crafted at San Juan’s Caribe Hilton in a rich pineapple silhouette.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coconut-cream",
+					"amount": "30 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "50 ml"
+				}
+			]
+		},
+		{
+			"id": "bellini",
+			"name": "Bellini",
+			"aliases": ["bellini veneziano"],
+			"difficulty": "easy",
+			"glass": "flute",
+			"color": "#F5B090",
+			"originCountry": "Italy",
+			"year": "1948s",
+			"description": "Invented by Giuseppe Cipriani at Harry’s Bar in Venice and named after Renaissance painter Giovanni Bellini.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "100 ml"
+				},
+				{
+					"id": "peach-puree",
+					"amount": "50 ml"
+				}
+			]
+		},
+		{
+			"id": "mimosa",
+			"name": "Mimosa",
+			"aliases": ["bucks fizz", "buck's fizz"],
+			"difficulty": "easy",
+			"glass": "flute",
+			"color": "#F7B538",
+			"originCountry": "France",
+			"year": "1925s",
+			"description": "Popularized at the Ritz Hotel in Paris, this golden morning pour remains the timeless emblem of brunch.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "75 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "75 ml"
+				}
+			]
+		},
+		{
+			"id": "bloody-mary",
+			"name": "Bloody Mary",
+			"aliases": ["classic bloody mary"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#C42B23",
+			"originCountry": "France",
+			"year": "1921s",
+			"description": "Originated at Harry’s New York Bar in Paris as a bold, savory, spiced recovery classic.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "tomato-juice",
+					"amount": "90 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "worcestershire-sauce",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "tabasco",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "celery",
+					"amount": "1 gambo"
+				}
+			]
+		},
+		{
+			"id": "limoncello-spritz",
+			"name": "Limoncello Spritz",
+			"aliases": ["spritz al limoncello", "amalfi spritz"],
+			"difficulty": "medium",
+			"glass": "wine",
+			"color": "#F7E56B",
+			"originCountry": "Italy",
+			"year": "2010s",
+			"description": "A sunlit Amalfi Coast classic turning Southern Italian hospitality into a vibrant citrus sparkler.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "limoncello",
+					"amount": "60 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "rossini",
+			"name": "Rossini",
+			"aliases": ["rossini veneziano"],
+			"difficulty": "medium",
+			"glass": "flute",
+			"color": "#E04658",
+			"originCountry": "Italy",
+			"year": "1940s",
+			"description": "A velvety Venetian tribute to composer Gioachino Rossini prized for its vivid crimson color.",
+			"ingredients": [
+				{
+					"id": "prosecco",
+					"amount": "100 ml"
+				},
+				{
+					"id": "strawberry-puree",
+					"amount": "50 ml"
+				}
+			]
+		},
+		{
+			"id": "garibaldi",
+			"name": "Garibaldi",
+			"aliases": ["campari orange", "campari and orange", "campari e arancia"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#E64A26",
+			"originCountry": "Italy",
+			"year": "1960s",
+			"description": "Named after Italy’s unification hero, uniting northern Milanese bitter craft with southern citrus groves.",
+			"ingredients": [
+				{
+					"id": "campari",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "120 ml"
+				}
+			]
+		},
+		{
+			"id": "long-island-iced-tea",
+			"name": "Long Island Iced Tea",
+			"aliases": ["long island", "long island ice tea", "liit"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#8A4F24",
+			"originCountry": "United States",
+			"year": "1972s",
+			"description": "Born on Long Island in 1972: a deceptively smooth amber highball famed for uniting five base spirits.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "15 ml"
+				},
+				{
+					"id": "gin",
+					"amount": "15 ml"
+				},
+				{
+					"id": "white-rum",
+					"amount": "15 ml"
+				},
+				{
+					"id": "tequila",
+					"amount": "15 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "cola",
+					"amount": "a colmare"
+				}
+			]
+		},
+		{
+			"id": "tequila-sunrise",
+			"name": "Tequila Sunrise",
+			"aliases": ["sunrise"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F47A20",
+			"originCountry": "United States",
+			"year": "1970s",
+			"description": "Reimagined in Sausalito and immortalized on 1970s rock tours with its layered dawn gradient.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "90 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "espresso-martini",
+			"name": "Espresso Martini",
+			"aliases": ["vodka espresso"],
+			"difficulty": "medium",
+			"glass": "martini",
+			"color": "#4A2C1D",
+			"originCountry": "United Kingdom",
+			"year": "1983s",
+			"description": "Shaken in 1983 London by Dick Bradsell for a guest seeking a bold evening pick-me-up.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "30 ml"
+				},
+				{
+					"id": "espresso",
+					"amount": "30 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "cosmopolitan",
+			"name": "Cosmopolitan",
+			"aliases": ["cosmo"],
+			"difficulty": "medium",
+			"glass": "martini",
+			"color": "#E05278",
+			"originCountry": "United States",
+			"year": "1987s",
+			"description": "Perfected in late-1980s Manhattan nightlife and instantly recognizable by its crisp neon pink hue.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "40 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "daiquiri",
+			"name": "Daiquiri",
+			"aliases": ["classic daiquiri", "daiquiri classico"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#E6EBB8",
+			"originCountry": "Cuba",
+			"year": "1898s",
+			"description": "Named after a Cuban coastal village near Santiago and revered by bartenders as a pure three-part test of balance.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "60 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "caipirinha",
+			"name": "Caipirinha",
+			"aliases": ["caipirinha brasiliana"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#D8E88A",
+			"originCountry": "Brazil",
+			"year": "1918s",
+			"description": "Brazil’s national cocktail from São Paulo state, evolved from a rustic remedy into a vibrant muddled classic.",
+			"ingredients": [
+				{
+					"id": "cachaca",
+					"amount": "60 ml"
+				},
+				{
+					"id": "fresh-lime",
+					"amount": "1 intero"
+				},
+				{
+					"id": "sugar",
+					"amount": "2 cucchiaini"
+				}
+			]
+		},
+		{
+			"id": "old-fashioned",
+			"name": "Old Fashioned",
+			"aliases": ["classic old fashioned", "old fashioned classico"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#B86B28",
+			"originCountry": "United States",
+			"year": "1880s",
+			"description": "The foundational 19th-century American whiskey cocktail built patiently over a large block of ice.",
+			"ingredients": [
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 zolletta"
+				},
+				{
+					"id": "angostura-bitters",
+					"amount": "2 gocce"
+				}
+			]
+		},
+		{
+			"id": "whiskey-sour",
+			"name": "Whiskey Sour",
+			"aliases": ["whisky sour", "boston sour"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#E6B45C",
+			"originCountry": "United States",
+			"year": "1862s",
+			"description": "First published in Jerry Thomas’s 1862 guide, pairing bright citrus with a silky velvety texture.",
+			"ingredients": [
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "20 ml"
+				},
+				{
+					"id": "egg-white",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "amaretto-sour",
+			"name": "Amaretto Sour",
+			"aliases": ["disaronno sour"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#D99B43",
+			"originCountry": "United States",
+			"year": "1974s",
+			"description": "A 1970s crowd-pleaser celebrating warm roasted almond depth beneath a brisk lemon foam.",
+			"ingredients": [
+				{
+					"id": "amaretto",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "10 ml"
+				},
+				{
+					"id": "egg-white",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "dry-martini",
+			"name": "Dry Martini",
+			"aliases": ["martini", "martini dry", "gin martini", "martini secco"],
+			"difficulty": "medium",
+			"glass": "martini",
+			"color": "#E6EFEA",
+			"originCountry": "United States",
+			"year": "Late 19th century",
+			"description": "The crystal-clear icon of grand hotel bars, famed for dry crispness and silver-screen poise.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "60 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "10 ml"
+				},
+				{
+					"id": "olive",
+					"amount": "1 oliva"
+				}
+			]
+		},
+		{
+			"id": "paloma",
+			"name": "Paloma",
+			"aliases": ["la paloma", "paloma mexicana"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F48C82",
+			"originCountry": "Mexico",
+			"year": "1950s",
+			"description": "Named after a beloved folk song, this pink Jalisco favorite refreshes with tart grapefruit sparkle.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "50 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "100 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "a colmare"
+				},
+				{
+					"id": "salt",
+					"amount": "1 pizzico"
+				}
+			]
+		},
+		{
+			"id": "white-russian",
+			"name": "White Russian",
+			"aliases": ["caucasian"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#E8D5B7",
+			"originCountry": "United States",
+			"year": "1965s",
+			"description": "A rich, velvety Californian creation from 1965 elevated decades later into cinema cult folklore.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "black-russian",
+			"name": "Black Russian",
+			"aliases": ["classic black russian"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#3E2417",
+			"originCountry": "Belgium",
+			"year": "1949s",
+			"description": "Created by Gustave Tops at Brussels’ Hotel Metropole in 1949 during the early Cold War.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "manhattan",
+			"name": "Manhattan",
+			"aliases": ["classic manhattan", "manhattan classico"],
+			"difficulty": "hard",
+			"glass": "martini",
+			"color": "#9E2A2B",
+			"originCountry": "United States",
+			"year": "1870s",
+			"description": "Born in exclusive 1870s New York clubs, this ruby stirred classic shaped modern mixology.",
+			"ingredients": [
+				{
+					"id": "rye-whiskey",
+					"amount": "50 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "20 ml"
+				},
+				{
+					"id": "angostura-bitters",
+					"amount": "2 gocce"
+				}
+			]
+		},
+		{
+			"id": "boulevardier",
+			"name": "Boulevardier",
+			"aliases": ["whiskey negroni"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#A62B24",
+			"originCountry": "France",
+			"year": "1927s",
+			"description": "Crafted in 1920s Paris for expatriate writer Erskine Gwynne, uniting bourbon depth with Italian bitters.",
+			"ingredients": [
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "dark-n-stormy",
+			"name": "Dark 'n' Stormy",
+			"aliases": ["dark and stormy", "dark n stormy"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#7D4E2D",
+			"originCountry": "Bermuda",
+			"year": "1920s",
+			"description": "Bermuda’s signature seafaring highball, likened by an old sailor to gathering storm clouds.",
+			"ingredients": [
+				{
+					"id": "dark-rum",
+					"amount": "60 ml"
+				},
+				{
+					"id": "ginger-beer",
+					"amount": "100 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "pornstar-martini",
+			"name": "Pornstar Martini",
+			"aliases": ["passion fruit martini", "maverick martini"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#F2A922",
+			"originCountry": "United Kingdom",
+			"year": "2002",
+			"description": "Invented in London by Douglas Ankrah, famous for exotic passion fruit aromatics and sparkling sidecar.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "passion-fruit-puree",
+					"amount": "30 ml"
+				},
+				{
+					"id": "vanilla-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "prosecco",
+					"amount": "45 ml"
+				}
+			]
+		},
+		{
+			"id": "french-75",
+			"name": "French 75",
+			"aliases": ["soixante quinze", "soixante-quinze"],
+			"difficulty": "hard",
+			"glass": "flute",
+			"color": "#F4E6A4",
+			"originCountry": "France",
+			"year": "1915s",
+			"description": "Named in wartime Paris after the fast-firing 75mm field gun for its brisk effervescent kick.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "champagne",
+					"amount": "60 ml"
+				}
+			]
+		},
+		{
+			"id": "mai-tai",
+			"name": "Mai Tai",
+			"aliases": ["maitai"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#D98A2B",
+			"originCountry": "United States",
+			"year": "1944s",
+			"description": "Crafted by Trader Vic in 1944 Oakland and named from the Tahitian phrase for \"out of this world\".",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dark-rum",
+					"amount": "30 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "orgeat-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "sidecar",
+			"name": "Sidecar",
+			"aliases": ["classic sidecar"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#D48A3B",
+			"originCountry": "France",
+			"year": "1920s",
+			"description": "A roaring twenties Parisian classic steeped in legend of a motorbike sidecar regular.",
+			"ingredients": [
+				{
+					"id": "cognac",
+					"amount": "50 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "20 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "sazerac",
+			"name": "Sazerac",
+			"aliases": ["classic sazerac"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#A64B24",
+			"originCountry": "United States",
+			"year": "1850s",
+			"description": "The official cocktail of New Orleans, prized in the French Quarter for its aromatic rinsed glass.",
+			"ingredients": [
+				{
+					"id": "rye-whiskey",
+					"amount": "50 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 zolletta"
+				},
+				{
+					"id": "peychauds-bitters",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "absinthe",
+					"amount": "vaporizzazione"
+				}
+			]
+		},
+		{
+			"id": "aviation",
+			"name": "Aviation",
+			"aliases": ["classic aviation"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#B8B8E0",
+			"originCountry": "United States",
+			"year": "1916s",
+			"description": "Published by Hugo Ensslin in 1916 New York, famous for its delicate twilight sky hue.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "15 ml"
+				},
+				{
+					"id": "creme-de-violette",
+					"amount": "7.5 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "last-word",
+			"name": "Last Word",
+			"aliases": ["the last word"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#A8D5A2",
+			"originCountry": "United States",
+			"year": "1915s",
+			"description": "Pre-Prohibition gem from the Detroit Athletic Club rediscovered for its crisp equal-parts harmony.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "green-chartreuse",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "22.5 ml"
+				}
+			]
+		},
+		{
+			"id": "paper-plane",
+			"name": "Paper Plane",
+			"aliases": ["the paper plane"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E06D3B",
+			"originCountry": "United States",
+			"year": "2007",
+			"description": "Modern 2007 classic by Sam Ross in Chicago inspired by M.I.A.’s hit track and equal-parts precision.",
+			"ingredients": [
+				{
+					"id": "bourbon",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "aperol",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "amaro-nonino",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "22.5 ml"
+				}
+			]
+		},
+		{
+			"id": "penicillin",
+			"name": "Penicillin",
+			"aliases": ["penicillin whisky"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#D9A441",
+			"originCountry": "United States",
+			"year": "2005",
+			"description": "Invented at New York’s Milk & Honey in 2005 as a smoky, honeyed modern classic.",
+			"ingredients": [
+				{
+					"id": "scotch-whisky",
+					"amount": "60 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "honey-ginger-syrup",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "peated-scotch",
+					"amount": "7.5 ml"
+				}
+			]
+		},
+		{
+			"id": "clover-club",
+			"name": "Clover Club",
+			"aliases": ["classic clover club"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#D95B7A",
+			"originCountry": "United States",
+			"year": "1890s",
+			"description": "Named after a 19th-century Philadelphia gentlemen’s club, admired for its ruby color and silken cap.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "raspberry-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "egg-white",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "mint-julep",
+			"name": "Mint Julep",
+			"aliases": ["julep"],
+			"difficulty": "hard",
+			"glass": "julep",
+			"color": "#B87333",
+			"originCountry": "United States",
+			"year": "Early 19th century",
+			"description": "Traditional emblem of the Kentucky Derby served over mounds of crushed ice in a frosted cup.",
+			"ingredients": [
+				{
+					"id": "bourbon",
+					"amount": "60 ml"
+				},
+				{
+					"id": "mint",
+					"amount": "8 foglie"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "bramble",
+			"name": "Bramble",
+			"aliases": ["gin bramble"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#8A2858",
+			"originCountry": "United Kingdom",
+			"year": "1984s",
+			"description": "Created in 1984 Soho by Dick Bradsell from childhood memories of wild English blackberry hedgerows.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "50 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "12.5 ml"
+				},
+				{
+					"id": "blackberry-liqueur",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "kir-royale",
+			"name": "Kir Royale",
+			"aliases": ["kir royal"],
+			"difficulty": "hard",
+			"glass": "flute",
+			"color": "#A6264C",
+			"originCountry": "France",
+			"year": "1950s",
+			"description": "An effervescent Burgundy toast honoring Dijon mayor Canon Félix Kir with champagne prestige.",
+			"ingredients": [
+				{
+					"id": "champagne",
+					"amount": "90 ml"
+				},
+				{
+					"id": "creme-de-cassis",
+					"amount": "10 ml"
+				}
+			]
+		}
+	]
+}

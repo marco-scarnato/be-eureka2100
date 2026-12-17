@@ -1,0 +1,1156 @@
+{
+	"puzzles": [
+		{
+			"id": "cm-01",
+			"title": "Queen Checkmate",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "3q1rk1/5pbp/5Qp1/8/8/2B5/5PPP/6K1 w - - 0 1",
+			"theme": "Direct Queen mate",
+			"explanation": "White delivers checkmate immediately with Qxg7#.",
+			"solution": [
+				{
+					"from": "f6",
+					"to": "g7",
+					"sanIt": "Dxg7#",
+					"sanEn": "Qxg7#"
+				}
+			]
+		},
+		{
+			"id": "cm-02",
+			"title": "Rook Checkmate",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "8/3Np2R/4k3/2R2N2/8/8/8/K7 w - - 0 1",
+			"theme": "Direct Rook mate",
+			"explanation": "White delivers checkmate immediately with Kxe7#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "e7",
+					"sanIt": "Txe7#",
+					"sanEn": "Kxe7#"
+				}
+			]
+		},
+		{
+			"id": "cm-03",
+			"title": "Pawn Checkmate",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "2r2r1k/2q1p2p/p2pbPp1/1p6/3B2PP/8/PPPQN3/1K1R3R w - - 0 1",
+			"theme": "Direct Pawn mate",
+			"explanation": "White delivers checkmate immediately with f7#.",
+			"solution": [
+				{
+					"from": "f6",
+					"to": "f7",
+					"sanIt": "f7#",
+					"sanEn": "f7#"
+				}
+			]
+		},
+		{
+			"id": "cm-04",
+			"title": "Rook Checkmate",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "2r2rk1/p1qn1p2/1p2p3/8/4P3/1P3P2/PBP1Q1P1/2K4R w - - 0 1",
+			"theme": "Direct Rook mate",
+			"explanation": "White delivers checkmate immediately with Kh8#.",
+			"solution": [
+				{
+					"from": "h1",
+					"to": "h8",
+					"sanIt": "Th8#",
+					"sanEn": "Kh8#"
+				}
+			]
+		},
+		{
+			"id": "cm-05",
+			"title": "Knight Checkmate",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "6k1/6np/6N1/5N2/8/8/7P/7K w - - 0 1",
+			"theme": "Direct Knight mate",
+			"explanation": "White delivers checkmate immediately with Nh6#.",
+			"solution": [
+				{
+					"from": "f5",
+					"to": "h6",
+					"sanIt": "Ch6#",
+					"sanEn": "Nh6#"
+				}
+			]
+		},
+		{
+			"id": "cm-06",
+			"title": "Rook Checkmate",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "r2r1k2/1p4RR/p1b1pP2/2n5/8/2Np4/PP4PP/6K1 w - - 0 1",
+			"theme": "Direct Rook mate",
+			"explanation": "White delivers checkmate immediately with Kh8#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "h8",
+					"sanIt": "Th8#",
+					"sanEn": "Kh8#"
+				}
+			]
+		},
+		{
+			"id": "cm-07",
+			"title": "Knight Maneuver",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "3N4/kpK5/PN6/1P6/8/8/8/8 w - - 0 1",
+			"theme": "Knight tactics",
+			"explanation": "White opens the combination with Nc8+ and forces Pawn checkmate with axb7#.",
+			"solution": [
+				{
+					"from": "b6",
+					"to": "c8",
+					"sanIt": "Cc8+",
+					"sanEn": "Nc8+"
+				},
+				{
+					"from": "a7",
+					"to": "a8",
+					"sanIt": "Ra8",
+					"sanEn": "Ka8"
+				},
+				{
+					"from": "a6",
+					"to": "b7",
+					"sanIt": "axb7#",
+					"sanEn": "axb7#"
+				}
+			]
+		},
+		{
+			"id": "cm-08",
+			"title": "Knight Maneuver",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "r6R/ppkb2r1/1nqN4/6p1/3Q4/1P3P2/1PP3P1/2KR4 w - - 0 1",
+			"theme": "Knight tactics",
+			"explanation": "White opens the combination with Nb5+ and forces Queen checkmate with Qd6#.",
+			"solution": [
+				{
+					"from": "d6",
+					"to": "b5",
+					"sanIt": "Cb5+",
+					"sanEn": "Nb5+"
+				},
+				{
+					"from": "c6",
+					"to": "b5",
+					"sanIt": "Dxb5",
+					"sanEn": "Qxb5"
+				},
+				{
+					"from": "d4",
+					"to": "d6",
+					"sanIt": "Dd6#",
+					"sanEn": "Qd6#"
+				}
+			]
+		},
+		{
+			"id": "cm-09",
+			"title": "Queen Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "rkbb4/1p3R2/pn1N4/4p1qP/8/2Q5/PPP3P1/7K w - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "White opens the combination with Qxc8+ and forces Queen checkmate with Qxb7#.",
+			"solution": [
+				{
+					"from": "c3",
+					"to": "c8",
+					"sanIt": "Dxc8+",
+					"sanEn": "Qxc8+"
+				},
+				{
+					"from": "b8",
+					"to": "a7",
+					"sanIt": "Ra7",
+					"sanEn": "Ka7"
+				},
+				{
+					"from": "c8",
+					"to": "b7",
+					"sanIt": "Dxb7#",
+					"sanEn": "Qxb7#"
+				}
+			]
+		},
+		{
+			"id": "cm-10",
+			"title": "Pawn Breakthrough",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "Q5qk/4K2p/6Pp/8/4B3/8/8/8 w - - 0 1",
+			"theme": "Mating net",
+			"explanation": "White opens the combination with g7+ and forces Queen checkmate with Qa1#.",
+			"solution": [
+				{
+					"from": "g6",
+					"to": "g7",
+					"sanIt": "g7+",
+					"sanEn": "g7+"
+				},
+				{
+					"from": "h8",
+					"to": "g7",
+					"sanIt": "Rxg7",
+					"sanEn": "Kxg7"
+				},
+				{
+					"from": "a8",
+					"to": "a1",
+					"sanIt": "Da1#",
+					"sanEn": "Qa1#"
+				}
+			]
+		},
+		{
+			"id": "cm-11",
+			"title": "Rook Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "2Q5/7R/2p3pp/2Pb1p1k/3PpP1q/4B2P/8/4n1K1 w - - 0 1",
+			"theme": "Rook sacrifice",
+			"explanation": "White opens the combination with Kxh6+ and forces Queen checkmate with Qh8#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "h6",
+					"sanIt": "Txh6+",
+					"sanEn": "Kxh6+"
+				},
+				{
+					"from": "h5",
+					"to": "h6",
+					"sanIt": "Rxh6",
+					"sanEn": "Kxh6"
+				},
+				{
+					"from": "c8",
+					"to": "h8",
+					"sanIt": "Dh8#",
+					"sanEn": "Qh8#"
+				}
+			]
+		},
+		{
+			"id": "cm-12",
+			"title": "Knight Maneuver",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "8/8/p2pp1Kp/1p1bk3/3R2P1/B3P3/2rN4/8 w - - 0 1",
+			"theme": "Knight tactics",
+			"explanation": "White opens the combination with Nf3+ and forces Bishop checkmate with Bxd6#.",
+			"solution": [
+				{
+					"from": "d2",
+					"to": "f3",
+					"sanIt": "Cf3+",
+					"sanEn": "Nf3+"
+				},
+				{
+					"from": "d5",
+					"to": "f3",
+					"sanIt": "Axf3",
+					"sanEn": "Bxf3"
+				},
+				{
+					"from": "a3",
+					"to": "d6",
+					"sanIt": "Axd6#",
+					"sanEn": "Bxd6#"
+				}
+			]
+		},
+		{
+			"id": "cm-13",
+			"title": "Queen Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "r4nk1/p4rbR/3q1p2/2pNp3/2B1P1Q1/P6P/1PP3P1/6K1 w - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "White opens the combination with Qxg7+ and forces Knight checkmate with Nxf6#.",
+			"solution": [
+				{
+					"from": "g4",
+					"to": "g7",
+					"sanIt": "Dxg7+",
+					"sanEn": "Qxg7+"
+				},
+				{
+					"from": "f7",
+					"to": "g7",
+					"sanIt": "Txg7",
+					"sanEn": "Kxg7"
+				},
+				{
+					"from": "d5",
+					"to": "f6",
+					"sanIt": "Cxf6#",
+					"sanEn": "Nxf6#"
+				}
+			]
+		},
+		{
+			"id": "cm-14",
+			"title": "Queen Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "K7/2N1p1q1/1pP1Qn2/1Pk3N1/2p3n1/P1p1p1B1/2P3b1/3r4 w - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "White opens the combination with Qxe3+ and forces Knight checkmate with Nge6#.",
+			"solution": [
+				{
+					"from": "e6",
+					"to": "e3",
+					"sanIt": "Dxe3+",
+					"sanEn": "Qxe3+"
+				},
+				{
+					"from": "d1",
+					"to": "d4",
+					"sanIt": "Td4",
+					"sanEn": "Kd4"
+				},
+				{
+					"from": "g5",
+					"to": "e6",
+					"sanIt": "Cge6#",
+					"sanEn": "Nge6#"
+				}
+			]
+		},
+		{
+			"id": "cm-15",
+			"title": "Queen Strike",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "6r1/R7/1np5/2R2Q2/1k5p/pp5r/bp5p/q5nK w - - 0 1",
+			"theme": "Queen attack",
+			"explanation": "White opens the combination with Qf4+ and forces Queen checkmate with Qxc4#.",
+			"solution": [
+				{
+					"from": "f5",
+					"to": "f4",
+					"sanIt": "Df4+",
+					"sanEn": "Qf4+"
+				},
+				{
+					"from": "b6",
+					"to": "c4",
+					"sanIt": "Cc4",
+					"sanEn": "Nc4"
+				},
+				{
+					"from": "f4",
+					"to": "c4",
+					"sanIt": "Dxc4#",
+					"sanEn": "Qxc4#"
+				}
+			]
+		},
+		{
+			"id": "cm-16",
+			"title": "Queen Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "4bn1k/p3q2p/2p1p2Q/1p2P3/3r4/3B4/PPP4R/2K3R1 w - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "White opens the combination with Qxf8+ and forces King checkmate with Kxh7#.",
+			"solution": [
+				{
+					"from": "h6",
+					"to": "f8",
+					"sanIt": "Dxf8+",
+					"sanEn": "Qxf8+"
+				},
+				{
+					"from": "e7",
+					"to": "f8",
+					"sanIt": "Dxf8",
+					"sanEn": "Qxf8"
+				},
+				{
+					"from": "h2",
+					"to": "h7",
+					"sanIt": "Txh7#",
+					"sanEn": "Kxh7#"
+				}
+			]
+		},
+		{
+			"id": "cm-17",
+			"title": "Queen Strike",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "8/6bQ/8/2B2Bkb/4K2n/8/q7/8 w - - 0 1",
+			"theme": "Queen attack",
+			"explanation": "White opens the combination with Qh6+ and forces Bishop checkmate with Be7#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "h6",
+					"sanIt": "Dh6+",
+					"sanEn": "Qh6+"
+				},
+				{
+					"from": "g7",
+					"to": "h6",
+					"sanIt": "Axh6",
+					"sanEn": "Bxh6"
+				},
+				{
+					"from": "c5",
+					"to": "e7",
+					"sanIt": "Ae7#",
+					"sanEn": "Be7#"
+				}
+			]
+		},
+		{
+			"id": "cm-18",
+			"title": "Queen Strike",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "nr1Nk3/2p1B3/1pp1B3/4nb2/4R3/6q1/8/3Q1K2 w - - 0 1",
+			"theme": "Queen attack",
+			"explanation": "White opens the combination with Qd7+ and forces Bishop checkmate with Bf7#.",
+			"solution": [
+				{
+					"from": "d1",
+					"to": "d7",
+					"sanIt": "Dd7+",
+					"sanEn": "Qd7+"
+				},
+				{
+					"from": "e5",
+					"to": "d7",
+					"sanIt": "Cxd7",
+					"sanEn": "Nxd7"
+				},
+				{
+					"from": "e6",
+					"to": "f7",
+					"sanIt": "Af7#",
+					"sanEn": "Bf7#"
+				}
+			]
+		},
+		{
+			"id": "cm-19",
+			"title": "Queen Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "1r3n1k/1qp3p1/6Pp/p3Q2P/2B5/8/PPP2B2/2K5 w - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "White opens the combination with Qxg7+ and forces Bishop checkmate with Bd4#.",
+			"solution": [
+				{
+					"from": "e5",
+					"to": "g7",
+					"sanIt": "Dxg7+",
+					"sanEn": "Qxg7+"
+				},
+				{
+					"from": "h8",
+					"to": "g7",
+					"sanIt": "Rxg7",
+					"sanEn": "Kxg7"
+				},
+				{
+					"from": "f2",
+					"to": "d4",
+					"sanIt": "Ad4#",
+					"sanEn": "Bd4#"
+				}
+			]
+		},
+		{
+			"id": "cm-20",
+			"title": "Queen Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "White opens the combination with Qxh7+ and forces Pawn checkmate with hxg6#.",
+			"solution": [
+				{
+					"from": "h6",
+					"to": "h7",
+					"sanIt": "Dxh7+",
+					"sanEn": "Qxh7+"
+				},
+				{
+					"from": "h8",
+					"to": "h7",
+					"sanIt": "Rxh7",
+					"sanEn": "Kxh7"
+				},
+				{
+					"from": "h5",
+					"to": "g6",
+					"sanIt": "hxg6#",
+					"sanEn": "hxg6#"
+				}
+			]
+		},
+		{
+			"id": "cm-21",
+			"title": "Rook Infiltration",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "4k2r/p1p2p1p/b1p2qpb/3P4/3r2P1/1BN1B3/PPP3PP/R1Q3KR b k - 0 1",
+			"theme": "Mating net",
+			"explanation": "Black opens the combination with Kd1+ and forces Bishop checkmate with Bxe3#.",
+			"solution": [
+				{
+					"from": "d4",
+					"to": "d1",
+					"sanIt": "Td1+",
+					"sanEn": "Kd1+"
+				},
+				{
+					"from": "c1",
+					"to": "d1",
+					"sanIt": "Dxd1",
+					"sanEn": "Qxd1"
+				},
+				{
+					"from": "h6",
+					"to": "e3",
+					"sanIt": "Axe3#",
+					"sanEn": "Bxe3#"
+				}
+			]
+		},
+		{
+			"id": "cm-22",
+			"title": "Queen Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "1br1r1k1/p2q1pp1/1p6/4p3/1PPp1n1n/P2PP1NP/1B1Q3K/3R2NR b - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "Black opens the combination with Qxh3+ and forces Knight checkmate with Nf3#.",
+			"solution": [
+				{
+					"from": "d7",
+					"to": "h3",
+					"sanIt": "Dxh3+",
+					"sanEn": "Qxh3+"
+				},
+				{
+					"from": "g1",
+					"to": "h3",
+					"sanIt": "Cxh3",
+					"sanEn": "Nxh3"
+				},
+				{
+					"from": "h4",
+					"to": "f3",
+					"sanIt": "Cf3#",
+					"sanEn": "Nf3#"
+				}
+			]
+		},
+		{
+			"id": "cm-23",
+			"title": "Rook Sacrifice",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "6k1/2R2p1p/4b1p1/7q/4P3/1P4Q1/P4PP1/3r1BK1 b - - 0 1",
+			"theme": "Rook sacrifice",
+			"explanation": "Black opens the combination with Kxf1+ and forces Queen checkmate with Qd1#.",
+			"solution": [
+				{
+					"from": "d1",
+					"to": "f1",
+					"sanIt": "Txf1+",
+					"sanEn": "Kxf1+"
+				},
+				{
+					"from": "g1",
+					"to": "f1",
+					"sanIt": "Rxf1",
+					"sanEn": "Kxf1"
+				},
+				{
+					"from": "h5",
+					"to": "d1",
+					"sanIt": "Dd1#",
+					"sanEn": "Qd1#"
+				}
+			]
+		},
+		{
+			"id": "cm-24",
+			"title": "Rook Infiltration",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "2r2qk1/p3p1bR/3p4/1b1P2Q1/1p4P1/1N2BP2/Pr6/K6R b - - 0 1",
+			"theme": "Mating net",
+			"explanation": "Black opens the combination with Kb1+ and forces Bishop checkmate with Bd3#.",
+			"solution": [
+				{
+					"from": "b2",
+					"to": "b1",
+					"sanIt": "Tb1+",
+					"sanEn": "Kb1+"
+				},
+				{
+					"from": "a1",
+					"to": "b1",
+					"sanIt": "Rxb1",
+					"sanEn": "Kxb1"
+				},
+				{
+					"from": "b5",
+					"to": "d3",
+					"sanIt": "Ad3#",
+					"sanEn": "Bd3#"
+				}
+			]
+		},
+		{
+			"id": "cm-25",
+			"title": "Knight Maneuver",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "4rr2/2p1n1R1/pq1pkp2/1N6/BpppN1P1/b5B1/8/3K3Q w - - 0 1",
+			"theme": "Knight tactics",
+			"explanation": "White opens the combination with Nc5+ and forces Queen checkmate with Qe4#.",
+			"solution": [
+				{
+					"from": "e4",
+					"to": "c5",
+					"sanIt": "Cc5+",
+					"sanEn": "Nc5+"
+				},
+				{
+					"from": "b6",
+					"to": "c5",
+					"sanIt": "Dxc5",
+					"sanEn": "Qxc5"
+				},
+				{
+					"from": "b5",
+					"to": "c7",
+					"sanIt": "Cxc7+",
+					"sanEn": "Nxc7+"
+				},
+				{
+					"from": "c5",
+					"to": "c7",
+					"sanIt": "Dxc7",
+					"sanEn": "Qxc7"
+				},
+				{
+					"from": "h1",
+					"to": "e4",
+					"sanIt": "De4#",
+					"sanEn": "Qe4#"
+				}
+			]
+		},
+		{
+			"id": "cm-26",
+			"title": "Rook Infiltration",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "6k1/6p1/3Np2p/2P1P3/1p2Q1Pb/1P5P/1qr5/5RK1 w - - 0 1",
+			"theme": "Mating net",
+			"explanation": "White opens the combination with Kf8+ and forces Queen checkmate with Qe8#.",
+			"solution": [
+				{
+					"from": "f1",
+					"to": "f8",
+					"sanIt": "Tf8+",
+					"sanEn": "Kf8+"
+				},
+				{
+					"from": "g8",
+					"to": "f8",
+					"sanIt": "Rxf8",
+					"sanEn": "Kxf8"
+				},
+				{
+					"from": "e4",
+					"to": "a8",
+					"sanIt": "Da8+",
+					"sanEn": "Qa8+"
+				},
+				{
+					"from": "f8",
+					"to": "e7",
+					"sanIt": "Re7",
+					"sanEn": "Ke7"
+				},
+				{
+					"from": "a8",
+					"to": "e8",
+					"sanIt": "De8#",
+					"sanEn": "Qe8#"
+				}
+			]
+		},
+		{
+			"id": "cm-27",
+			"title": "Queen Strike",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "3q1r1k/4N1pp/5pb1/8/R1Q5/8/6PP/7K w - - 0 1",
+			"theme": "Queen attack",
+			"explanation": "White opens the combination with Qg8+ and forces King checkmate with Kh4#.",
+			"solution": [
+				{
+					"from": "c4",
+					"to": "g8",
+					"sanIt": "Dg8+",
+					"sanEn": "Qg8+"
+				},
+				{
+					"from": "f8",
+					"to": "g8",
+					"sanIt": "Txg8",
+					"sanEn": "Kxg8"
+				},
+				{
+					"from": "e7",
+					"to": "g6",
+					"sanIt": "Cxg6+",
+					"sanEn": "Nxg6+"
+				},
+				{
+					"from": "h7",
+					"to": "g6",
+					"sanIt": "hxg6",
+					"sanEn": "hxg6"
+				},
+				{
+					"from": "a4",
+					"to": "h4",
+					"sanIt": "Th4#",
+					"sanEn": "Kh4#"
+				}
+			]
+		},
+		{
+			"id": "cm-28",
+			"title": "Knight Maneuver",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "8/8/2N4R/5pn1/4r1k1/4r3/6K1/5R2 w - - 0 1",
+			"theme": "Knight tactics",
+			"explanation": "White opens the combination with Ne5+ and forces King checkmate with Kh4#.",
+			"solution": [
+				{
+					"from": "c6",
+					"to": "e5",
+					"sanIt": "Ce5+",
+					"sanEn": "Ne5+"
+				},
+				{
+					"from": "e4",
+					"to": "e5",
+					"sanIt": "Txe5",
+					"sanEn": "Kxe5"
+				},
+				{
+					"from": "f1",
+					"to": "f4",
+					"sanIt": "Tf4+",
+					"sanEn": "Kf4+"
+				},
+				{
+					"from": "g4",
+					"to": "f4",
+					"sanIt": "Rxf4",
+					"sanEn": "Kxf4"
+				},
+				{
+					"from": "h6",
+					"to": "h4",
+					"sanIt": "Th4#",
+					"sanEn": "Kh4#"
+				}
+			]
+		},
+		{
+			"id": "cm-29",
+			"title": "Rook Infiltration",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "2R5/kp6/Pbp5/5Q2/2rq4/P7/5P2/6K1 w - - 0 1",
+			"theme": "Mating net",
+			"explanation": "White opens the combination with Ka8+ and forces Queen checkmate with Qxb7#.",
+			"solution": [
+				{
+					"from": "c8",
+					"to": "a8",
+					"sanIt": "Ta8+",
+					"sanEn": "Ka8+"
+				},
+				{
+					"from": "a7",
+					"to": "a8",
+					"sanIt": "Rxa8",
+					"sanEn": "Kxa8"
+				},
+				{
+					"from": "f5",
+					"to": "c8",
+					"sanIt": "Dc8+",
+					"sanEn": "Qc8+"
+				},
+				{
+					"from": "a8",
+					"to": "a7",
+					"sanIt": "Ra7",
+					"sanEn": "Ka7"
+				},
+				{
+					"from": "c8",
+					"to": "b7",
+					"sanIt": "Dxb7#",
+					"sanEn": "Qxb7#"
+				}
+			]
+		},
+		{
+			"id": "cm-30",
+			"title": "Queen Strike",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "2bQ4/1k6/1p6/pN6/6p1/3P1n2/5PK1/4q3 w - - 0 1",
+			"theme": "Queen attack",
+			"explanation": "White opens the combination with Qc7+ and forces Queen checkmate with Qc4#.",
+			"solution": [
+				{
+					"from": "d8",
+					"to": "c7",
+					"sanIt": "Dc7+",
+					"sanEn": "Qc7+"
+				},
+				{
+					"from": "b7",
+					"to": "a6",
+					"sanIt": "Ra6",
+					"sanEn": "Ka6"
+				},
+				{
+					"from": "c7",
+					"to": "c8",
+					"sanIt": "Dxc8+",
+					"sanEn": "Qxc8+"
+				},
+				{
+					"from": "a6",
+					"to": "b5",
+					"sanIt": "Rxb5",
+					"sanEn": "Kxb5"
+				},
+				{
+					"from": "c8",
+					"to": "c4",
+					"sanIt": "Dc4#",
+					"sanEn": "Qc4#"
+				}
+			]
+		},
+		{
+			"id": "cm-31",
+			"title": "Rook Infiltration",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "2r4r/k7/P7/8/q5p1/6p1/1R4P1/1Q3RK1 w - - 0 1",
+			"theme": "Mating net",
+			"explanation": "White opens the combination with Kb7+ and forces Queen checkmate with Qb7#.",
+			"solution": [
+				{
+					"from": "b2",
+					"to": "b7",
+					"sanIt": "Tb7+",
+					"sanEn": "Kb7+"
+				},
+				{
+					"from": "a7",
+					"to": "a8",
+					"sanIt": "Ra8",
+					"sanEn": "Ka8"
+				},
+				{
+					"from": "b7",
+					"to": "a7",
+					"sanIt": "Ta7+",
+					"sanEn": "Ka7+"
+				},
+				{
+					"from": "a8",
+					"to": "a7",
+					"sanIt": "Rxa7",
+					"sanEn": "Kxa7"
+				},
+				{
+					"from": "b1",
+					"to": "b7",
+					"sanIt": "Db7#",
+					"sanEn": "Qb7#"
+				}
+			]
+		},
+		{
+			"id": "cm-32",
+			"title": "Queen Strike",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "6rk/p6p/2p2P1P/1p1prNQ1/4q3/2P5/P2nNbP1/4R2K w - - 0 1",
+			"theme": "Queen attack",
+			"explanation": "White opens the combination with Qg7+ and forces Knight checkmate with Nh6#.",
+			"solution": [
+				{
+					"from": "g5",
+					"to": "g7",
+					"sanIt": "Dg7+",
+					"sanEn": "Qg7+"
+				},
+				{
+					"from": "g8",
+					"to": "g7",
+					"sanIt": "Txg7",
+					"sanEn": "Kxg7"
+				},
+				{
+					"from": "h6",
+					"to": "g7",
+					"sanIt": "hxg7+",
+					"sanEn": "hxg7+"
+				},
+				{
+					"from": "h8",
+					"to": "g8",
+					"sanIt": "Rg8",
+					"sanEn": "Kg8"
+				},
+				{
+					"from": "f5",
+					"to": "h6",
+					"sanIt": "Ch6#",
+					"sanEn": "Nh6#"
+				}
+			]
+		},
+		{
+			"id": "cm-33",
+			"title": "Queen Strike",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "q6n/6Q1/2p2p2/2Pk1P2/3P3p/4PPb1/2PK4/8 w - - 0 1",
+			"theme": "Queen attack",
+			"explanation": "White opens the combination with Qg8+ and forces Pawn checkmate with e4#.",
+			"solution": [
+				{
+					"from": "g7",
+					"to": "g8",
+					"sanIt": "Dg8+",
+					"sanEn": "Qg8+"
+				},
+				{
+					"from": "a8",
+					"to": "g8",
+					"sanIt": "Dxg8",
+					"sanEn": "Qxg8"
+				},
+				{
+					"from": "d2",
+					"to": "d3",
+					"sanIt": "Rd3",
+					"sanEn": "Kd3"
+				},
+				{
+					"from": "h4",
+					"to": "h3",
+					"sanIt": "h3",
+					"sanEn": "h3"
+				},
+				{
+					"from": "e3",
+					"to": "e4",
+					"sanIt": "e4#",
+					"sanEn": "e4#"
+				}
+			]
+		},
+		{
+			"id": "cm-34",
+			"title": "Bishop Sacrifice",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "b",
+			"fen": "r5k1/p3Qpbp/2p3p1/1p6/q3bN2/6PP/PP3P2/K2RR3 b - - 0 1",
+			"theme": "Bishop sacrifice",
+			"explanation": "Black opens the combination with Bxb2+ and forces Queen checkmate with Qc3#.",
+			"solution": [
+				{
+					"from": "g7",
+					"to": "b2",
+					"sanIt": "Axb2+",
+					"sanEn": "Bxb2+"
+				},
+				{
+					"from": "a1",
+					"to": "b2",
+					"sanIt": "Rxb2",
+					"sanEn": "Kxb2"
+				},
+				{
+					"from": "a4",
+					"to": "c2",
+					"sanIt": "Dc2+",
+					"sanEn": "Qc2+"
+				},
+				{
+					"from": "b2",
+					"to": "a1",
+					"sanIt": "Ra1",
+					"sanEn": "Ka1"
+				},
+				{
+					"from": "c2",
+					"to": "c3",
+					"sanIt": "Dc3#",
+					"sanEn": "Qc3#"
+				}
+			]
+		},
+		{
+			"id": "cm-35",
+			"title": "Queen Sacrifice",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "b",
+			"fen": "5QN1/1p5p/1p1P2p1/2P1pp2/1P2NkP1/1P3n2/r2q2P1/6RK b - - 0 1",
+			"theme": "Queen sacrifice",
+			"explanation": "Black opens the combination with Qxg2+ and forces King checkmate with Kxg1#.",
+			"solution": [
+				{
+					"from": "d2",
+					"to": "g2",
+					"sanIt": "Dxg2+",
+					"sanEn": "Qxg2+"
+				},
+				{
+					"from": "g1",
+					"to": "g2",
+					"sanIt": "Txg2",
+					"sanEn": "Kxg2"
+				},
+				{
+					"from": "a2",
+					"to": "a1",
+					"sanIt": "Ta1+",
+					"sanEn": "Ka1+"
+				},
+				{
+					"from": "g2",
+					"to": "g1",
+					"sanIt": "Tg1",
+					"sanEn": "Kg1"
+				},
+				{
+					"from": "a1",
+					"to": "g1",
+					"sanIt": "Txg1#",
+					"sanEn": "Kxg1#"
+				}
+			]
+		},
+		{
+			"id": "cm-36",
+			"title": "Rook Sacrifice",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "b",
+			"fen": "5k2/1q2pp1p/p5p1/1p6/P7/2brN1Pn/1PQ2P1P/2R2K2 b - - 0 1",
+			"theme": "Rook sacrifice",
+			"explanation": "Black opens the combination with Kxe3 and forces Queen checkmate with Qxf2#.",
+			"solution": [
+				{
+					"from": "d3",
+					"to": "e3",
+					"sanIt": "Txe3",
+					"sanEn": "Kxe3"
+				},
+				{
+					"from": "f2",
+					"to": "e3",
+					"sanIt": "fxe3",
+					"sanEn": "fxe3"
+				},
+				{
+					"from": "b7",
+					"to": "f3",
+					"sanIt": "Df3+",
+					"sanEn": "Qf3+"
+				},
+				{
+					"from": "c2",
+					"to": "f2",
+					"sanIt": "Df2",
+					"sanEn": "Qf2"
+				},
+				{
+					"from": "f3",
+					"to": "f2",
+					"sanIt": "Dxf2#",
+					"sanEn": "Qxf2#"
+				}
+			]
+		}
+	]
+}

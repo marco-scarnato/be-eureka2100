@@ -1,0 +1,3855 @@
+{
+	"datasets": [
+		{
+			"id": "tr-covid-google-trends",
+			"title": "Google Searches for \"Covid\"",
+			"subtitle": "Global Google Trends interest index (0–100, historical peak = 100)",
+			"category": "Society & Web",
+			"unit": "index",
+			"source": "Google Trends (2004–2025)",
+			"sourceNote": "Non-existent in public search before 2019; surges to 100 in 2020 and gradually declines afterward.",
+			"startYear": 2004,
+			"splitYear": 2017,
+			"endYear": 2025,
+			"yMin": 0,
+			"yMax": 100,
+			"yStep": 2,
+			"points": [
+				{
+					"year": 2004,
+					"value": 0
+				},
+				{
+					"year": 2005,
+					"value": 0
+				},
+				{
+					"year": 2006,
+					"value": 0
+				},
+				{
+					"year": 2007,
+					"value": 0
+				},
+				{
+					"year": 2008,
+					"value": 0
+				},
+				{
+					"year": 2009,
+					"value": 0
+				},
+				{
+					"year": 2010,
+					"value": 0
+				},
+				{
+					"year": 2011,
+					"value": 0
+				},
+				{
+					"year": 2012,
+					"value": 0
+				},
+				{
+					"year": 2013,
+					"value": 0
+				},
+				{
+					"year": 2014,
+					"value": 0
+				},
+				{
+					"year": 2015,
+					"value": 0
+				},
+				{
+					"year": 2016,
+					"value": 0
+				},
+				{
+					"year": 2017,
+					"value": 0
+				},
+				{
+					"year": 2018,
+					"value": 0
+				},
+				{
+					"year": 2019,
+					"value": 1
+				},
+				{
+					"year": 2020,
+					"value": 100
+				},
+				{
+					"year": 2021,
+					"value": 64
+				},
+				{
+					"year": 2022,
+					"value": 36
+				},
+				{
+					"year": 2023,
+					"value": 12
+				},
+				{
+					"year": 2024,
+					"value": 6
+				},
+				{
+					"year": 2025,
+					"value": 4
+				}
+			]
+		},
+		{
+			"id": "tr-morti-stradali-italia",
+			"title": "Road Traffic Fatalities in Italy",
+			"subtitle": "Annual deaths recorded within 30 days of road accidents",
+			"category": "Italy & Mobility",
+			"unit": "deaths",
+			"source": "ISTAT – ACI",
+			"sourceNote": "From over 7,000 in 2001 down to 3,428 in 2015, dipping during 2020 lockdowns (2,395) and stabilizing near 3,030 in 2023–2024.",
+			"startYear": 2001,
+			"splitYear": 2012,
+			"endYear": 2024,
+			"yMin": 1500,
+			"yMax": 7500,
+			"yStep": 50,
+			"points": [
+				{
+					"year": 2001,
+					"value": 7096
+				},
+				{
+					"year": 2002,
+					"value": 6980
+				},
+				{
+					"year": 2003,
+					"value": 6563
+				},
+				{
+					"year": 2004,
+					"value": 6122
+				},
+				{
+					"year": 2005,
+					"value": 5818
+				},
+				{
+					"year": 2006,
+					"value": 5669
+				},
+				{
+					"year": 2007,
+					"value": 5131
+				},
+				{
+					"year": 2008,
+					"value": 4725
+				},
+				{
+					"year": 2009,
+					"value": 4237
+				},
+				{
+					"year": 2010,
+					"value": 4114
+				},
+				{
+					"year": 2011,
+					"value": 3860
+				},
+				{
+					"year": 2012,
+					"value": 3753
+				},
+				{
+					"year": 2013,
+					"value": 3401
+				},
+				{
+					"year": 2014,
+					"value": 3381
+				},
+				{
+					"year": 2015,
+					"value": 3428
+				},
+				{
+					"year": 2016,
+					"value": 3283
+				},
+				{
+					"year": 2017,
+					"value": 3378
+				},
+				{
+					"year": 2018,
+					"value": 3334
+				},
+				{
+					"year": 2019,
+					"value": 3173
+				},
+				{
+					"year": 2020,
+					"value": 2395
+				},
+				{
+					"year": 2021,
+					"value": 2875
+				},
+				{
+					"year": 2022,
+					"value": 3159
+				},
+				{
+					"year": 2023,
+					"value": 3039
+				},
+				{
+					"year": 2024,
+					"value": 3030
+				}
+			]
+		},
+		{
+			"id": "tr-nati-vivi-italia",
+			"title": "Live Births in Italy",
+			"subtitle": "Annual resident births in Italy (thousands)",
+			"category": "Italy & Demographics",
+			"unit": "k births",
+			"source": "ISTAT – Demographic Balance",
+			"sourceNote": "After the 2008 peak (577k), births fall below 500k in 2015 down to a record low of 370k in 2024.",
+			"startYear": 2000,
+			"splitYear": 2010,
+			"endYear": 2024,
+			"yMin": 300,
+			"yMax": 620,
+			"yStep": 5,
+			"points": [
+				{
+					"year": 2000,
+					"value": 543
+				},
+				{
+					"year": 2001,
+					"value": 535
+				},
+				{
+					"year": 2002,
+					"value": 538
+				},
+				{
+					"year": 2003,
+					"value": 544
+				},
+				{
+					"year": 2004,
+					"value": 563
+				},
+				{
+					"year": 2005,
+					"value": 554
+				},
+				{
+					"year": 2006,
+					"value": 560
+				},
+				{
+					"year": 2007,
+					"value": 564
+				},
+				{
+					"year": 2008,
+					"value": 577
+				},
+				{
+					"year": 2009,
+					"value": 569
+				},
+				{
+					"year": 2010,
+					"value": 562
+				},
+				{
+					"year": 2011,
+					"value": 547
+				},
+				{
+					"year": 2012,
+					"value": 534
+				},
+				{
+					"year": 2013,
+					"value": 514
+				},
+				{
+					"year": 2014,
+					"value": 503
+				},
+				{
+					"year": 2015,
+					"value": 486
+				},
+				{
+					"year": 2016,
+					"value": 473
+				},
+				{
+					"year": 2017,
+					"value": 458
+				},
+				{
+					"year": 2018,
+					"value": 440
+				},
+				{
+					"year": 2019,
+					"value": 420
+				},
+				{
+					"year": 2020,
+					"value": 405
+				},
+				{
+					"year": 2021,
+					"value": 400
+				},
+				{
+					"year": 2022,
+					"value": 393
+				},
+				{
+					"year": 2023,
+					"value": 380
+				},
+				{
+					"year": 2024,
+					"value": 370
+				}
+			]
+		},
+		{
+			"id": "tr-auto-elettriche-globali",
+			"title": "Global Electric Car Sales",
+			"subtitle": "Annual BEV + PHEV registrations worldwide (million units)",
+			"category": "Energy & Tech",
+			"unit": "M units",
+			"source": "IEA – Global EV Outlook",
+			"sourceNote": "From 0.55M in 2015 the EV market accelerates exponentially after 2020, reaching 17.3M in 2024.",
+			"startYear": 2011,
+			"splitYear": 2018,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 20,
+			"yStep": 0.2,
+			"points": [
+				{
+					"year": 2011,
+					"value": 0.1
+				},
+				{
+					"year": 2012,
+					"value": 0.1
+				},
+				{
+					"year": 2013,
+					"value": 0.2
+				},
+				{
+					"year": 2014,
+					"value": 0.3
+				},
+				{
+					"year": 2015,
+					"value": 0.6
+				},
+				{
+					"year": 2016,
+					"value": 0.8
+				},
+				{
+					"year": 2017,
+					"value": 1.2
+				},
+				{
+					"year": 2018,
+					"value": 2
+				},
+				{
+					"year": 2019,
+					"value": 2.2
+				},
+				{
+					"year": 2020,
+					"value": 3
+				},
+				{
+					"year": 2021,
+					"value": 6.6
+				},
+				{
+					"year": 2022,
+					"value": 10.1
+				},
+				{
+					"year": 2023,
+					"value": 13.8
+				},
+				{
+					"year": 2024,
+					"value": 17.3
+				}
+			]
+		},
+		{
+			"id": "tr-inflazione-italia",
+			"title": "Italy Annual Average Inflation (CPI)",
+			"subtitle": "Annual percentage change in consumer prices (%)",
+			"category": "Economy",
+			"unit": "%",
+			"source": "ISTAT – NIC Index",
+			"sourceNote": "After near-zero years (2015–2020), the energy shock drives a peak of 8.1% in 2022 before cooling to 1.0% in 2024.",
+			"startYear": 2000,
+			"splitYear": 2016,
+			"endYear": 2024,
+			"yMin": -1,
+			"yMax": 10,
+			"yStep": 0.2,
+			"points": [
+				{
+					"year": 2000,
+					"value": 2.5
+				},
+				{
+					"year": 2001,
+					"value": 2.7
+				},
+				{
+					"year": 2002,
+					"value": 2.5
+				},
+				{
+					"year": 2003,
+					"value": 2.7
+				},
+				{
+					"year": 2004,
+					"value": 2.2
+				},
+				{
+					"year": 2005,
+					"value": 1.9
+				},
+				{
+					"year": 2006,
+					"value": 2.1
+				},
+				{
+					"year": 2007,
+					"value": 1.8
+				},
+				{
+					"year": 2008,
+					"value": 3.3
+				},
+				{
+					"year": 2009,
+					"value": 0.8
+				},
+				{
+					"year": 2010,
+					"value": 1.5
+				},
+				{
+					"year": 2011,
+					"value": 2.8
+				},
+				{
+					"year": 2012,
+					"value": 3
+				},
+				{
+					"year": 2013,
+					"value": 1.2
+				},
+				{
+					"year": 2014,
+					"value": 0.2
+				},
+				{
+					"year": 2015,
+					"value": 0.1
+				},
+				{
+					"year": 2016,
+					"value": -0.1
+				},
+				{
+					"year": 2017,
+					"value": 1.2
+				},
+				{
+					"year": 2018,
+					"value": 1.2
+				},
+				{
+					"year": 2019,
+					"value": 0.6
+				},
+				{
+					"year": 2020,
+					"value": -0.2
+				},
+				{
+					"year": 2021,
+					"value": 1.9
+				},
+				{
+					"year": 2022,
+					"value": 8.1
+				},
+				{
+					"year": 2023,
+					"value": 5.7
+				},
+				{
+					"year": 2024,
+					"value": 1
+				}
+			]
+		},
+		{
+			"id": "tr-utenti-internet-mondo",
+			"title": "Global Population Online",
+			"subtitle": "Percentage of world population using the Internet",
+			"category": "Energy & Tech",
+			"unit": "%",
+			"source": "World Bank / ITU",
+			"sourceNote": "Steady rise from 6.8% in 2000 to 39.9% in 2015, jumping in 2020 (60.1%) to over 71% in 2024.",
+			"startYear": 2000,
+			"splitYear": 2012,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 90,
+			"yStep": 1,
+			"points": [
+				{
+					"year": 2000,
+					"value": 6.8
+				},
+				{
+					"year": 2001,
+					"value": 8
+				},
+				{
+					"year": 2002,
+					"value": 10.6
+				},
+				{
+					"year": 2003,
+					"value": 12.2
+				},
+				{
+					"year": 2004,
+					"value": 14
+				},
+				{
+					"year": 2005,
+					"value": 15.6
+				},
+				{
+					"year": 2006,
+					"value": 17.5
+				},
+				{
+					"year": 2007,
+					"value": 20.4
+				},
+				{
+					"year": 2008,
+					"value": 22.9
+				},
+				{
+					"year": 2009,
+					"value": 25.4
+				},
+				{
+					"year": 2010,
+					"value": 28.4
+				},
+				{
+					"year": 2011,
+					"value": 30.8
+				},
+				{
+					"year": 2012,
+					"value": 33.4
+				},
+				{
+					"year": 2013,
+					"value": 35.6
+				},
+				{
+					"year": 2014,
+					"value": 37.9
+				},
+				{
+					"year": 2015,
+					"value": 39.9
+				},
+				{
+					"year": 2016,
+					"value": 43.3
+				},
+				{
+					"year": 2017,
+					"value": 45.8
+				},
+				{
+					"year": 2018,
+					"value": 49.4
+				},
+				{
+					"year": 2019,
+					"value": 53.7
+				},
+				{
+					"year": 2020,
+					"value": 60.1
+				},
+				{
+					"year": 2021,
+					"value": 63
+				},
+				{
+					"year": 2022,
+					"value": 65.2
+				},
+				{
+					"year": 2023,
+					"value": 67.4
+				},
+				{
+					"year": 2024,
+					"value": 71.2
+				}
+			]
+		},
+		{
+			"id": "tr-passeggeri-aerei-mondo",
+			"title": "Global Commercial Air Passengers",
+			"subtitle": "Annual scheduled airline passenger traffic (billions)",
+			"category": "Transport",
+			"unit": "B pax",
+			"source": "ICAO / IATA",
+			"sourceNote": "After peaking at 4.49B in 2019, traffic drops to 1.78B in 2020 and rebounds to 4.70B in 2024.",
+			"startYear": 2000,
+			"splitYear": 2018,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 6,
+			"yStep": 0.1,
+			"points": [
+				{
+					"year": 2000,
+					"value": 1.67
+				},
+				{
+					"year": 2001,
+					"value": 1.64
+				},
+				{
+					"year": 2002,
+					"value": 1.63
+				},
+				{
+					"year": 2003,
+					"value": 1.69
+				},
+				{
+					"year": 2004,
+					"value": 1.89
+				},
+				{
+					"year": 2005,
+					"value": 2.02
+				},
+				{
+					"year": 2006,
+					"value": 2.13
+				},
+				{
+					"year": 2007,
+					"value": 2.28
+				},
+				{
+					"year": 2008,
+					"value": 2.31
+				},
+				{
+					"year": 2009,
+					"value": 2.25
+				},
+				{
+					"year": 2010,
+					"value": 2.65
+				},
+				{
+					"year": 2011,
+					"value": 2.86
+				},
+				{
+					"year": 2012,
+					"value": 2.98
+				},
+				{
+					"year": 2013,
+					"value": 3.13
+				},
+				{
+					"year": 2014,
+					"value": 3.31
+				},
+				{
+					"year": 2015,
+					"value": 3.57
+				},
+				{
+					"year": 2016,
+					"value": 3.81
+				},
+				{
+					"year": 2017,
+					"value": 4.08
+				},
+				{
+					"year": 2018,
+					"value": 4.32
+				},
+				{
+					"year": 2019,
+					"value": 4.49
+				},
+				{
+					"year": 2020,
+					"value": 1.78
+				},
+				{
+					"year": 2021,
+					"value": 2.28
+				},
+				{
+					"year": 2022,
+					"value": 3.27
+				},
+				{
+					"year": 2023,
+					"value": 4.24
+				},
+				{
+					"year": 2024,
+					"value": 4.7
+				}
+			]
+		},
+		{
+			"id": "tr-anomalia-temperatura-globale",
+			"title": "Global Average Temperature Anomaly",
+			"subtitle": "Departure in °C compared to the 1951–1980 baseline",
+			"category": "Climate & Environment",
+			"unit": "°C",
+			"source": "NASA GISS (GISTEMP v4)",
+			"sourceNote": "From +0.42°C in 2000 and +0.90°C in 2015, warming accelerates in 2023 (+1.17°C) and hits a record +1.28°C in 2024.",
+			"startYear": 2000,
+			"splitYear": 2014,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 1.6,
+			"yStep": 0.05,
+			"points": [
+				{
+					"year": 2000,
+					"value": 0.4
+				},
+				{
+					"year": 2001,
+					"value": 0.54
+				},
+				{
+					"year": 2002,
+					"value": 0.63
+				},
+				{
+					"year": 2003,
+					"value": 0.62
+				},
+				{
+					"year": 2004,
+					"value": 0.54
+				},
+				{
+					"year": 2005,
+					"value": 0.68
+				},
+				{
+					"year": 2006,
+					"value": 0.64
+				},
+				{
+					"year": 2007,
+					"value": 0.66
+				},
+				{
+					"year": 2008,
+					"value": 0.54
+				},
+				{
+					"year": 2009,
+					"value": 0.66
+				},
+				{
+					"year": 2010,
+					"value": 0.72
+				},
+				{
+					"year": 2011,
+					"value": 0.61
+				},
+				{
+					"year": 2012,
+					"value": 0.65
+				},
+				{
+					"year": 2013,
+					"value": 0.68
+				},
+				{
+					"year": 2014,
+					"value": 0.75
+				},
+				{
+					"year": 2015,
+					"value": 0.9
+				},
+				{
+					"year": 2016,
+					"value": 1.01
+				},
+				{
+					"year": 2017,
+					"value": 0.92
+				},
+				{
+					"year": 2018,
+					"value": 0.85
+				},
+				{
+					"year": 2019,
+					"value": 0.98
+				},
+				{
+					"year": 2020,
+					"value": 1.02
+				},
+				{
+					"year": 2021,
+					"value": 0.85
+				},
+				{
+					"year": 2022,
+					"value": 0.89
+				},
+				{
+					"year": 2023,
+					"value": 1.17
+				},
+				{
+					"year": 2024,
+					"value": 1.28
+				}
+			]
+		},
+		{
+			"id": "tr-vinili-usa",
+			"title": "US Vinyl Record Sales",
+			"subtitle": "LP/EP albums shipped in the United States (million units)",
+			"category": "Culture & Media",
+			"unit": "M units",
+			"source": "RIAA",
+			"sourceNote": "From a low of 0.9M in 2006, vinyl stages a huge comeback: 16.9M in 2015 rising to 44M in 2024.",
+			"startYear": 2006,
+			"splitYear": 2016,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 50,
+			"yStep": 1,
+			"points": [
+				{
+					"year": 2006,
+					"value": 1
+				},
+				{
+					"year": 2007,
+					"value": 1
+				},
+				{
+					"year": 2008,
+					"value": 2
+				},
+				{
+					"year": 2009,
+					"value": 2
+				},
+				{
+					"year": 2010,
+					"value": 3
+				},
+				{
+					"year": 2011,
+					"value": 4
+				},
+				{
+					"year": 2012,
+					"value": 5
+				},
+				{
+					"year": 2013,
+					"value": 6
+				},
+				{
+					"year": 2014,
+					"value": 10
+				},
+				{
+					"year": 2015,
+					"value": 17
+				},
+				{
+					"year": 2016,
+					"value": 17
+				},
+				{
+					"year": 2017,
+					"value": 16
+				},
+				{
+					"year": 2018,
+					"value": 17
+				},
+				{
+					"year": 2019,
+					"value": 19
+				},
+				{
+					"year": 2020,
+					"value": 23
+				},
+				{
+					"year": 2021,
+					"value": 40
+				},
+				{
+					"year": 2022,
+					"value": 41
+				},
+				{
+					"year": 2023,
+					"value": 43
+				},
+				{
+					"year": 2024,
+					"value": 44
+				}
+			]
+		},
+		{
+			"id": "tr-turismo-internazionale",
+			"title": "International Tourist Arrivals Worldwide",
+			"subtitle": "Overnight international travelers globally (millions)",
+			"category": "Society & Web",
+			"unit": "M arrivals",
+			"source": "UNWTO / UN Tourism",
+			"sourceNote": "Climbing to 1,468M in 2019 before plunging to 400M in 2020 and fully recovering to 1,468M in 2024.",
+			"startYear": 2000,
+			"splitYear": 2017,
+			"endYear": 2024,
+			"yMin": 200,
+			"yMax": 1700,
+			"yStep": 20,
+			"points": [
+				{
+					"year": 2000,
+					"value": 674
+				},
+				{
+					"year": 2001,
+					"value": 674
+				},
+				{
+					"year": 2002,
+					"value": 694
+				},
+				{
+					"year": 2003,
+					"value": 686
+				},
+				{
+					"year": 2004,
+					"value": 756
+				},
+				{
+					"year": 2005,
+					"value": 798
+				},
+				{
+					"year": 2006,
+					"value": 844
+				},
+				{
+					"year": 2007,
+					"value": 900
+				},
+				{
+					"year": 2008,
+					"value": 917
+				},
+				{
+					"year": 2009,
+					"value": 883
+				},
+				{
+					"year": 2010,
+					"value": 951
+				},
+				{
+					"year": 2011,
+					"value": 997
+				},
+				{
+					"year": 2012,
+					"value": 1039
+				},
+				{
+					"year": 2013,
+					"value": 1087
+				},
+				{
+					"year": 2014,
+					"value": 1137
+				},
+				{
+					"year": 2015,
+					"value": 1184
+				},
+				{
+					"year": 2016,
+					"value": 1241
+				},
+				{
+					"year": 2017,
+					"value": 1332
+				},
+				{
+					"year": 2018,
+					"value": 1408
+				},
+				{
+					"year": 2019,
+					"value": 1468
+				},
+				{
+					"year": 2020,
+					"value": 400
+				},
+				{
+					"year": 2021,
+					"value": 456
+				},
+				{
+					"year": 2022,
+					"value": 963
+				},
+				{
+					"year": 2023,
+					"value": 1300
+				},
+				{
+					"year": 2024,
+					"value": 1468
+				}
+			]
+		},
+		{
+			"id": "tr-speranza-vita-italia",
+			"title": "Life Expectancy at Birth in Italy",
+			"subtitle": "Average expected lifespan for total population (years)",
+			"category": "Italy & Demographics",
+			"unit": "years",
+			"source": "ISTAT – Life Tables",
+			"sourceNote": "Rises from 79.6 years in 2000 to 83.2 in 2019, dips to 82.0 in 2020, and reaches 83.4 years in 2024.",
+			"startYear": 2000,
+			"splitYear": 2013,
+			"endYear": 2024,
+			"yMin": 78,
+			"yMax": 85,
+			"yStep": 0.1,
+			"points": [
+				{
+					"year": 2000,
+					"value": 79.6
+				},
+				{
+					"year": 2001,
+					"value": 79.9
+				},
+				{
+					"year": 2002,
+					"value": 80.1
+				},
+				{
+					"year": 2003,
+					"value": 80.1
+				},
+				{
+					"year": 2004,
+					"value": 80.7
+				},
+				{
+					"year": 2005,
+					"value": 80.8
+				},
+				{
+					"year": 2006,
+					"value": 81.2
+				},
+				{
+					"year": 2007,
+					"value": 81.3
+				},
+				{
+					"year": 2008,
+					"value": 81.5
+				},
+				{
+					"year": 2009,
+					"value": 81.6
+				},
+				{
+					"year": 2010,
+					"value": 81.7
+				},
+				{
+					"year": 2011,
+					"value": 82
+				},
+				{
+					"year": 2012,
+					"value": 82
+				},
+				{
+					"year": 2013,
+					"value": 82.4
+				},
+				{
+					"year": 2014,
+					"value": 82.7
+				},
+				{
+					"year": 2015,
+					"value": 82.4
+				},
+				{
+					"year": 2016,
+					"value": 82.9
+				},
+				{
+					"year": 2017,
+					"value": 82.8
+				},
+				{
+					"year": 2018,
+					"value": 83
+				},
+				{
+					"year": 2019,
+					"value": 83.2
+				},
+				{
+					"year": 2020,
+					"value": 82
+				},
+				{
+					"year": 2021,
+					"value": 82.5
+				},
+				{
+					"year": 2022,
+					"value": 82.6
+				},
+				{
+					"year": 2023,
+					"value": 83
+				},
+				{
+					"year": 2024,
+					"value": 83.4
+				}
+			]
+		},
+		{
+			"id": "tr-capacita-solare-mondo",
+			"title": "Global Installed Solar PV Capacity",
+			"subtitle": "Cumulative worldwide solar power capacity (Gigawatts)",
+			"category": "Energy & Tech",
+			"unit": "GW",
+			"source": "IEA – PVPS / Renewables",
+			"sourceNote": "From 40 GW in 2010 and 227 GW in 2015, solar PV doubles repeatedly to exceed 2,250 GW in 2024.",
+			"startYear": 2010,
+			"splitYear": 2017,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 2500,
+			"yStep": 25,
+			"points": [
+				{
+					"year": 2010,
+					"value": 40
+				},
+				{
+					"year": 2011,
+					"value": 71
+				},
+				{
+					"year": 2012,
+					"value": 102
+				},
+				{
+					"year": 2013,
+					"value": 139
+				},
+				{
+					"year": 2014,
+					"value": 178
+				},
+				{
+					"year": 2015,
+					"value": 227
+				},
+				{
+					"year": 2016,
+					"value": 303
+				},
+				{
+					"year": 2017,
+					"value": 402
+				},
+				{
+					"year": 2018,
+					"value": 505
+				},
+				{
+					"year": 2019,
+					"value": 620
+				},
+				{
+					"year": 2020,
+					"value": 740
+				},
+				{
+					"year": 2021,
+					"value": 942
+				},
+				{
+					"year": 2022,
+					"value": 1180
+				},
+				{
+					"year": 2023,
+					"value": 1620
+				},
+				{
+					"year": 2024,
+					"value": 2255
+				}
+			]
+		},
+		{
+			"id": "tr-disoccupazione-italia",
+			"title": "Italy Unemployment Rate",
+			"subtitle": "Annual average share of the labor force (%)",
+			"category": "Economy",
+			"unit": "%",
+			"source": "ISTAT – Labor Force Survey",
+			"sourceNote": "After peaking at 12.7% in 2014, unemployment declines steadily down to 6.5% in 2024.",
+			"startYear": 2004,
+			"splitYear": 2014,
+			"endYear": 2024,
+			"yMin": 4,
+			"yMax": 15,
+			"yStep": 0.2,
+			"points": [
+				{
+					"year": 2004,
+					"value": 8
+				},
+				{
+					"year": 2005,
+					"value": 7.7
+				},
+				{
+					"year": 2006,
+					"value": 6.8
+				},
+				{
+					"year": 2007,
+					"value": 6.1
+				},
+				{
+					"year": 2008,
+					"value": 6.7
+				},
+				{
+					"year": 2009,
+					"value": 7.8
+				},
+				{
+					"year": 2010,
+					"value": 8.4
+				},
+				{
+					"year": 2011,
+					"value": 8.4
+				},
+				{
+					"year": 2012,
+					"value": 10.7
+				},
+				{
+					"year": 2013,
+					"value": 12.1
+				},
+				{
+					"year": 2014,
+					"value": 12.7
+				},
+				{
+					"year": 2015,
+					"value": 11.9
+				},
+				{
+					"year": 2016,
+					"value": 11.7
+				},
+				{
+					"year": 2017,
+					"value": 11.2
+				},
+				{
+					"year": 2018,
+					"value": 10.6
+				},
+				{
+					"year": 2019,
+					"value": 10
+				},
+				{
+					"year": 2020,
+					"value": 9.2
+				},
+				{
+					"year": 2021,
+					"value": 9.5
+				},
+				{
+					"year": 2022,
+					"value": 8.1
+				},
+				{
+					"year": 2023,
+					"value": 7.7
+				},
+				{
+					"year": 2024,
+					"value": 6.5
+				}
+			]
+		},
+		{
+			"id": "tr-emissioni-co2-globali",
+			"title": "Global Fossil CO₂ Emissions",
+			"subtitle": "Billion metric tons of CO₂ emitted annually (GtCO₂)",
+			"category": "Climate & Environment",
+			"unit": "GtCO₂",
+			"source": "Global Carbon Budget",
+			"sourceNote": "Rising from 25.5 Gt in 2000 to 36.7 Gt in 2019, dipping to 34.8 Gt in 2020 and peaking at 37.8 Gt in 2024.",
+			"startYear": 2000,
+			"splitYear": 2011,
+			"endYear": 2024,
+			"yMin": 20,
+			"yMax": 42,
+			"yStep": 0.5,
+			"points": [
+				{
+					"year": 2000,
+					"value": 25.5
+				},
+				{
+					"year": 2001,
+					"value": 25.9
+				},
+				{
+					"year": 2002,
+					"value": 26.4
+				},
+				{
+					"year": 2003,
+					"value": 27.6
+				},
+				{
+					"year": 2004,
+					"value": 28.9
+				},
+				{
+					"year": 2005,
+					"value": 29.8
+				},
+				{
+					"year": 2006,
+					"value": 30.8
+				},
+				{
+					"year": 2007,
+					"value": 31.7
+				},
+				{
+					"year": 2008,
+					"value": 32.2
+				},
+				{
+					"year": 2009,
+					"value": 31.7
+				},
+				{
+					"year": 2010,
+					"value": 33.3
+				},
+				{
+					"year": 2011,
+					"value": 34.4
+				},
+				{
+					"year": 2012,
+					"value": 34.9
+				},
+				{
+					"year": 2013,
+					"value": 35.3
+				},
+				{
+					"year": 2014,
+					"value": 35.5
+				},
+				{
+					"year": 2015,
+					"value": 35.4
+				},
+				{
+					"year": 2016,
+					"value": 35.5
+				},
+				{
+					"year": 2017,
+					"value": 36
+				},
+				{
+					"year": 2018,
+					"value": 36.7
+				},
+				{
+					"year": 2019,
+					"value": 36.7
+				},
+				{
+					"year": 2020,
+					"value": 34.8
+				},
+				{
+					"year": 2021,
+					"value": 36.4
+				},
+				{
+					"year": 2022,
+					"value": 36.6
+				},
+				{
+					"year": 2023,
+					"value": 36.8
+				},
+				{
+					"year": 2024,
+					"value": 37.8
+				}
+			]
+		},
+		{
+			"id": "tr-abbonati-netflix",
+			"title": "Netflix Global Paid Subscribers",
+			"subtitle": "Year-end paid streaming memberships worldwide (millions)",
+			"category": "Culture & Media",
+			"unit": "M subs",
+			"source": "Netflix Shareholder Letters / SEC",
+			"sourceNote": "From 71M at end-2015, Netflix passes 200M in 2020 and ends 2024 above 301M.",
+			"startYear": 2011,
+			"splitYear": 2017,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 340,
+			"yStep": 5,
+			"points": [
+				{
+					"year": 2011,
+					"value": 22
+				},
+				{
+					"year": 2012,
+					"value": 25
+				},
+				{
+					"year": 2013,
+					"value": 41
+				},
+				{
+					"year": 2014,
+					"value": 54
+				},
+				{
+					"year": 2015,
+					"value": 71
+				},
+				{
+					"year": 2016,
+					"value": 89
+				},
+				{
+					"year": 2017,
+					"value": 111
+				},
+				{
+					"year": 2018,
+					"value": 139
+				},
+				{
+					"year": 2019,
+					"value": 167
+				},
+				{
+					"year": 2020,
+					"value": 204
+				},
+				{
+					"year": 2021,
+					"value": 222
+				},
+				{
+					"year": 2022,
+					"value": 231
+				},
+				{
+					"year": 2023,
+					"value": 260
+				},
+				{
+					"year": 2024,
+					"value": 302
+				}
+			]
+		},
+		{
+			"id": "tr-prezzo-oro-usd",
+			"title": "Annual Average Gold Price",
+			"subtitle": "LBMA average annual price per troy ounce (USD/oz)",
+			"category": "Economy",
+			"unit": "USD/oz",
+			"source": "World Gold Council / LBMA",
+			"sourceNote": "After peaking in 2011–2012 and cooling to $1,159/oz in 2015, gold rallies in 2020 ($1,774) to $2,386/oz in 2024.",
+			"startYear": 2000,
+			"splitYear": 2015,
+			"endYear": 2024,
+			"yMin": 200,
+			"yMax": 2700,
+			"yStep": 25,
+			"points": [
+				{
+					"year": 2000,
+					"value": 279
+				},
+				{
+					"year": 2001,
+					"value": 271
+				},
+				{
+					"year": 2002,
+					"value": 310
+				},
+				{
+					"year": 2003,
+					"value": 363
+				},
+				{
+					"year": 2004,
+					"value": 410
+				},
+				{
+					"year": 2005,
+					"value": 445
+				},
+				{
+					"year": 2006,
+					"value": 603
+				},
+				{
+					"year": 2007,
+					"value": 695
+				},
+				{
+					"year": 2008,
+					"value": 872
+				},
+				{
+					"year": 2009,
+					"value": 972
+				},
+				{
+					"year": 2010,
+					"value": 1225
+				},
+				{
+					"year": 2011,
+					"value": 1572
+				},
+				{
+					"year": 2012,
+					"value": 1669
+				},
+				{
+					"year": 2013,
+					"value": 1411
+				},
+				{
+					"year": 2014,
+					"value": 1266
+				},
+				{
+					"year": 2015,
+					"value": 1159
+				},
+				{
+					"year": 2016,
+					"value": 1251
+				},
+				{
+					"year": 2017,
+					"value": 1257
+				},
+				{
+					"year": 2018,
+					"value": 1268
+				},
+				{
+					"year": 2019,
+					"value": 1393
+				},
+				{
+					"year": 2020,
+					"value": 1774
+				},
+				{
+					"year": 2021,
+					"value": 1799
+				},
+				{
+					"year": 2022,
+					"value": 1800
+				},
+				{
+					"year": 2023,
+					"value": 1928
+				},
+				{
+					"year": 2024,
+					"value": 2386
+				}
+			]
+		},
+		{
+			"id": "tr-rinnovabili-italia",
+			"title": "Renewable Energy Share in Italy",
+			"subtitle": "Share of renewables in gross final energy consumption (%)",
+			"category": "Climate & Environment",
+			"unit": "%",
+			"source": "Eurostat (nrg_ind_ren)",
+			"sourceNote": "Climbs from 7.5% in 2005 to 17.5% in 2015, touches 20.4% in 2020, and stands at 19.4% in 2024.",
+			"startYear": 2005,
+			"splitYear": 2014,
+			"endYear": 2024,
+			"yMin": 5,
+			"yMax": 25,
+			"yStep": 0.5,
+			"points": [
+				{
+					"year": 2005,
+					"value": 7.5
+				},
+				{
+					"year": 2006,
+					"value": 8.3
+				},
+				{
+					"year": 2007,
+					"value": 9.8
+				},
+				{
+					"year": 2008,
+					"value": 11.5
+				},
+				{
+					"year": 2009,
+					"value": 12.8
+				},
+				{
+					"year": 2010,
+					"value": 13
+				},
+				{
+					"year": 2011,
+					"value": 12.9
+				},
+				{
+					"year": 2012,
+					"value": 15.4
+				},
+				{
+					"year": 2013,
+					"value": 16.7
+				},
+				{
+					"year": 2014,
+					"value": 17.1
+				},
+				{
+					"year": 2015,
+					"value": 17.5
+				},
+				{
+					"year": 2016,
+					"value": 17.4
+				},
+				{
+					"year": 2017,
+					"value": 18.3
+				},
+				{
+					"year": 2018,
+					"value": 17.8
+				},
+				{
+					"year": 2019,
+					"value": 18.2
+				},
+				{
+					"year": 2020,
+					"value": 20.4
+				},
+				{
+					"year": 2021,
+					"value": 19
+				},
+				{
+					"year": 2022,
+					"value": 19.1
+				},
+				{
+					"year": 2023,
+					"value": 19.6
+				},
+				{
+					"year": 2024,
+					"value": 19.4
+				}
+			]
+		},
+		{
+			"id": "tr-debito-pil-italia",
+			"title": "Italy Public Debt-to-GDP Ratio",
+			"subtitle": "Gross public debt as a percentage of nominal GDP (%)",
+			"category": "Economy",
+			"unit": "% GDP",
+			"source": "ISTAT / Bank of Italy",
+			"sourceNote": "Hovering near 135% during 2014–2019, spiking to 154.4% in 2020 before easing near 134–135% in 2023–2024.",
+			"startYear": 2000,
+			"splitYear": 2016,
+			"endYear": 2024,
+			"yMin": 95,
+			"yMax": 165,
+			"yStep": 1,
+			"points": [
+				{
+					"year": 2000,
+					"value": 109
+				},
+				{
+					"year": 2001,
+					"value": 108
+				},
+				{
+					"year": 2002,
+					"value": 105
+				},
+				{
+					"year": 2003,
+					"value": 104
+				},
+				{
+					"year": 2004,
+					"value": 103
+				},
+				{
+					"year": 2005,
+					"value": 106
+				},
+				{
+					"year": 2006,
+					"value": 107
+				},
+				{
+					"year": 2007,
+					"value": 104
+				},
+				{
+					"year": 2008,
+					"value": 106
+				},
+				{
+					"year": 2009,
+					"value": 117
+				},
+				{
+					"year": 2010,
+					"value": 119
+				},
+				{
+					"year": 2011,
+					"value": 120
+				},
+				{
+					"year": 2012,
+					"value": 126
+				},
+				{
+					"year": 2013,
+					"value": 132
+				},
+				{
+					"year": 2014,
+					"value": 135
+				},
+				{
+					"year": 2015,
+					"value": 135
+				},
+				{
+					"year": 2016,
+					"value": 135
+				},
+				{
+					"year": 2017,
+					"value": 134
+				},
+				{
+					"year": 2018,
+					"value": 134
+				},
+				{
+					"year": 2019,
+					"value": 134
+				},
+				{
+					"year": 2020,
+					"value": 154
+				},
+				{
+					"year": 2021,
+					"value": 147
+				},
+				{
+					"year": 2022,
+					"value": 138
+				},
+				{
+					"year": 2023,
+					"value": 134
+				},
+				{
+					"year": 2024,
+					"value": 135
+				}
+			]
+		},
+		{
+			"id": "tr-fao-prezzi-alimentari",
+			"title": "FAO Global Food Price Index",
+			"subtitle": "Nominal annual average (base 2014–2016 = 100)",
+			"category": "Economy",
+			"unit": "index",
+			"source": "FAO – Food Price Index",
+			"sourceNote": "After the 2015 trough (93.1), global food prices spike to 144.5 in 2022 before settling around 122 in 2024.",
+			"startYear": 2000,
+			"splitYear": 2013,
+			"endYear": 2024,
+			"yMin": 40,
+			"yMax": 160,
+			"yStep": 2,
+			"points": [
+				{
+					"year": 2000,
+					"value": 54
+				},
+				{
+					"year": 2001,
+					"value": 55
+				},
+				{
+					"year": 2002,
+					"value": 54
+				},
+				{
+					"year": 2003,
+					"value": 59
+				},
+				{
+					"year": 2004,
+					"value": 66
+				},
+				{
+					"year": 2005,
+					"value": 68
+				},
+				{
+					"year": 2006,
+					"value": 73
+				},
+				{
+					"year": 2007,
+					"value": 94
+				},
+				{
+					"year": 2008,
+					"value": 118
+				},
+				{
+					"year": 2009,
+					"value": 92
+				},
+				{
+					"year": 2010,
+					"value": 107
+				},
+				{
+					"year": 2011,
+					"value": 132
+				},
+				{
+					"year": 2012,
+					"value": 123
+				},
+				{
+					"year": 2013,
+					"value": 120
+				},
+				{
+					"year": 2014,
+					"value": 115
+				},
+				{
+					"year": 2015,
+					"value": 93
+				},
+				{
+					"year": 2016,
+					"value": 92
+				},
+				{
+					"year": 2017,
+					"value": 98
+				},
+				{
+					"year": 2018,
+					"value": 96
+				},
+				{
+					"year": 2019,
+					"value": 95
+				},
+				{
+					"year": 2020,
+					"value": 98
+				},
+				{
+					"year": 2021,
+					"value": 126
+				},
+				{
+					"year": 2022,
+					"value": 145
+				},
+				{
+					"year": 2023,
+					"value": 124
+				},
+				{
+					"year": 2024,
+					"value": 122
+				}
+			]
+		},
+		{
+			"id": "tr-laureati-giovani-italia",
+			"title": "Tertiary Graduates in Italy (Ages 25–34)",
+			"subtitle": "Share of 25–34 population with tertiary education (%)",
+			"category": "Italy & Demographics",
+			"unit": "%",
+			"source": "Eurostat (edat_lfse_03)",
+			"sourceNote": "Slow, steady rise from 16.2% in 2005 to 25.2% in 2015 and 31.6% in 2024.",
+			"startYear": 2005,
+			"splitYear": 2015,
+			"endYear": 2024,
+			"yMin": 10,
+			"yMax": 40,
+			"yStep": 0.5,
+			"points": [
+				{
+					"year": 2005,
+					"value": 16.2
+				},
+				{
+					"year": 2006,
+					"value": 17.3
+				},
+				{
+					"year": 2007,
+					"value": 18.8
+				},
+				{
+					"year": 2008,
+					"value": 19.9
+				},
+				{
+					"year": 2009,
+					"value": 20.2
+				},
+				{
+					"year": 2010,
+					"value": 20.8
+				},
+				{
+					"year": 2011,
+					"value": 21.1
+				},
+				{
+					"year": 2012,
+					"value": 22.5
+				},
+				{
+					"year": 2013,
+					"value": 22.9
+				},
+				{
+					"year": 2014,
+					"value": 24.2
+				},
+				{
+					"year": 2015,
+					"value": 25.2
+				},
+				{
+					"year": 2016,
+					"value": 25.6
+				},
+				{
+					"year": 2017,
+					"value": 26.8
+				},
+				{
+					"year": 2018,
+					"value": 27.7
+				},
+				{
+					"year": 2019,
+					"value": 27.8
+				},
+				{
+					"year": 2020,
+					"value": 28.6
+				},
+				{
+					"year": 2021,
+					"value": 28.3
+				},
+				{
+					"year": 2022,
+					"value": 29.2
+				},
+				{
+					"year": 2023,
+					"value": 30.6
+				},
+				{
+					"year": 2024,
+					"value": 31.6
+				}
+			]
+		},
+		{
+			"id": "tr-poverta-estrema-mondo",
+			"title": "World Population in Extreme Poverty",
+			"subtitle": "Share of global population below the international poverty line (%)",
+			"category": "Society & Web",
+			"unit": "%",
+			"source": "World Bank PIP",
+			"sourceNote": "Falls steadily from 36.2% in 2000 to 13.4% in 2015, briefly edges up in 2020, and drops near 10.1% in 2024.",
+			"startYear": 2000,
+			"splitYear": 2010,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 42,
+			"yStep": 0.5,
+			"points": [
+				{
+					"year": 2000,
+					"value": 36.2
+				},
+				{
+					"year": 2001,
+					"value": 34.4
+				},
+				{
+					"year": 2002,
+					"value": 32.8
+				},
+				{
+					"year": 2003,
+					"value": 31.1
+				},
+				{
+					"year": 2004,
+					"value": 29.1
+				},
+				{
+					"year": 2005,
+					"value": 27.3
+				},
+				{
+					"year": 2006,
+					"value": 25.8
+				},
+				{
+					"year": 2007,
+					"value": 24.1
+				},
+				{
+					"year": 2008,
+					"value": 23
+				},
+				{
+					"year": 2009,
+					"value": 22.1
+				},
+				{
+					"year": 2010,
+					"value": 21
+				},
+				{
+					"year": 2011,
+					"value": 18.8
+				},
+				{
+					"year": 2012,
+					"value": 17.2
+				},
+				{
+					"year": 2013,
+					"value": 15.5
+				},
+				{
+					"year": 2014,
+					"value": 14.3
+				},
+				{
+					"year": 2015,
+					"value": 13.4
+				},
+				{
+					"year": 2016,
+					"value": 12.6
+				},
+				{
+					"year": 2017,
+					"value": 11.8
+				},
+				{
+					"year": 2018,
+					"value": 11.2
+				},
+				{
+					"year": 2019,
+					"value": 10.8
+				},
+				{
+					"year": 2020,
+					"value": 11.4
+				},
+				{
+					"year": 2021,
+					"value": 11.1
+				},
+				{
+					"year": 2022,
+					"value": 10.9
+				},
+				{
+					"year": 2023,
+					"value": 10.5
+				},
+				{
+					"year": 2024,
+					"value": 10.1
+				}
+			]
+		},
+		{
+			"id": "tr-popolazione-mondiale",
+			"title": "Total World Population",
+			"subtitle": "Mid-year global demographic estimates (billions)",
+			"category": "Society & Web",
+			"unit": "B people",
+			"source": "World Bank / UN Population Division",
+			"sourceNote": "From 6.17B in 2000 to 7.43B in 2015, humanity passes 8B in late 2022 and reaches 8.12B in 2024.",
+			"startYear": 2000,
+			"splitYear": 2011,
+			"endYear": 2024,
+			"yMin": 5.5,
+			"yMax": 8.6,
+			"yStep": 0.05,
+			"points": [
+				{
+					"year": 2000,
+					"value": 6.17
+				},
+				{
+					"year": 2001,
+					"value": 6.25
+				},
+				{
+					"year": 2002,
+					"value": 6.33
+				},
+				{
+					"year": 2003,
+					"value": 6.41
+				},
+				{
+					"year": 2004,
+					"value": 6.48
+				},
+				{
+					"year": 2005,
+					"value": 6.56
+				},
+				{
+					"year": 2006,
+					"value": 6.64
+				},
+				{
+					"year": 2007,
+					"value": 6.72
+				},
+				{
+					"year": 2008,
+					"value": 6.81
+				},
+				{
+					"year": 2009,
+					"value": 6.9
+				},
+				{
+					"year": 2010,
+					"value": 6.99
+				},
+				{
+					"year": 2011,
+					"value": 7.07
+				},
+				{
+					"year": 2012,
+					"value": 7.16
+				},
+				{
+					"year": 2013,
+					"value": 7.25
+				},
+				{
+					"year": 2014,
+					"value": 7.34
+				},
+				{
+					"year": 2015,
+					"value": 7.43
+				},
+				{
+					"year": 2016,
+					"value": 7.51
+				},
+				{
+					"year": 2017,
+					"value": 7.6
+				},
+				{
+					"year": 2018,
+					"value": 7.68
+				},
+				{
+					"year": 2019,
+					"value": 7.76
+				},
+				{
+					"year": 2020,
+					"value": 7.84
+				},
+				{
+					"year": 2021,
+					"value": 7.91
+				},
+				{
+					"year": 2022,
+					"value": 7.98
+				},
+				{
+					"year": 2023,
+					"value": 8.05
+				},
+				{
+					"year": 2024,
+					"value": 8.12
+				}
+			]
+		},
+		{
+			"id": "tr-fecondita-italia",
+			"title": "Total Fertility Rate in Italy",
+			"subtitle": "Average births per woman in Italy",
+			"category": "Italy & Demographics",
+			"unit": "children",
+			"source": "ISTAT – Demographic Indicators",
+			"sourceNote": "After recovering to 1.44 in 2008–2010, fertility declines to an all-time low of 1.18 in 2024.",
+			"startYear": 1980,
+			"splitYear": 2005,
+			"endYear": 2024,
+			"yMin": 1,
+			"yMax": 1.8,
+			"yStep": 0.02,
+			"points": [
+				{
+					"year": 1980,
+					"value": 1.64
+				},
+				{
+					"year": 1981,
+					"value": 1.56
+				},
+				{
+					"year": 1982,
+					"value": 1.53
+				},
+				{
+					"year": 1983,
+					"value": 1.49
+				},
+				{
+					"year": 1984,
+					"value": 1.46
+				},
+				{
+					"year": 1985,
+					"value": 1.42
+				},
+				{
+					"year": 1986,
+					"value": 1.37
+				},
+				{
+					"year": 1987,
+					"value": 1.35
+				},
+				{
+					"year": 1988,
+					"value": 1.36
+				},
+				{
+					"year": 1989,
+					"value": 1.33
+				},
+				{
+					"year": 1990,
+					"value": 1.33
+				},
+				{
+					"year": 1991,
+					"value": 1.31
+				},
+				{
+					"year": 1992,
+					"value": 1.31
+				},
+				{
+					"year": 1993,
+					"value": 1.26
+				},
+				{
+					"year": 1994,
+					"value": 1.22
+				},
+				{
+					"year": 1995,
+					"value": 1.19
+				},
+				{
+					"year": 1996,
+					"value": 1.2
+				},
+				{
+					"year": 1997,
+					"value": 1.21
+				},
+				{
+					"year": 1998,
+					"value": 1.21
+				},
+				{
+					"year": 1999,
+					"value": 1.23
+				},
+				{
+					"year": 2000,
+					"value": 1.26
+				},
+				{
+					"year": 2001,
+					"value": 1.25
+				},
+				{
+					"year": 2002,
+					"value": 1.27
+				},
+				{
+					"year": 2003,
+					"value": 1.29
+				},
+				{
+					"year": 2004,
+					"value": 1.34
+				},
+				{
+					"year": 2005,
+					"value": 1.34
+				},
+				{
+					"year": 2006,
+					"value": 1.37
+				},
+				{
+					"year": 2007,
+					"value": 1.4
+				},
+				{
+					"year": 2008,
+					"value": 1.44
+				},
+				{
+					"year": 2009,
+					"value": 1.45
+				},
+				{
+					"year": 2010,
+					"value": 1.46
+				},
+				{
+					"year": 2011,
+					"value": 1.44
+				},
+				{
+					"year": 2012,
+					"value": 1.42
+				},
+				{
+					"year": 2013,
+					"value": 1.39
+				},
+				{
+					"year": 2014,
+					"value": 1.37
+				},
+				{
+					"year": 2015,
+					"value": 1.36
+				},
+				{
+					"year": 2016,
+					"value": 1.34
+				},
+				{
+					"year": 2017,
+					"value": 1.32
+				},
+				{
+					"year": 2018,
+					"value": 1.29
+				},
+				{
+					"year": 2019,
+					"value": 1.27
+				},
+				{
+					"year": 2020,
+					"value": 1.24
+				},
+				{
+					"year": 2021,
+					"value": 1.25
+				},
+				{
+					"year": 2022,
+					"value": 1.24
+				},
+				{
+					"year": 2023,
+					"value": 1.2
+				},
+				{
+					"year": 2024,
+					"value": 1.18
+				}
+			]
+		},
+		{
+			"id": "tr-petrolio-brent",
+			"title": "Annual Average Brent Crude Oil Price",
+			"subtitle": "Average spot price in US dollars per barrel (USD/bbl)",
+			"category": "Economy",
+			"unit": "USD/bbl",
+			"source": "U.S. EIA – Europe Brent Spot Price",
+			"sourceNote": "Surges above $111/bbl in 2012, drops to $42 in 2020, rebounds to $101 in 2022, and averages ~$81 in 2024.",
+			"startYear": 1990,
+			"splitYear": 2010,
+			"endYear": 2024,
+			"yMin": 10,
+			"yMax": 125,
+			"yStep": 2,
+			"points": [
+				{
+					"year": 1990,
+					"value": 24
+				},
+				{
+					"year": 1991,
+					"value": 20
+				},
+				{
+					"year": 1992,
+					"value": 19
+				},
+				{
+					"year": 1993,
+					"value": 17
+				},
+				{
+					"year": 1994,
+					"value": 16
+				},
+				{
+					"year": 1995,
+					"value": 17
+				},
+				{
+					"year": 1996,
+					"value": 21
+				},
+				{
+					"year": 1997,
+					"value": 19
+				},
+				{
+					"year": 1998,
+					"value": 13
+				},
+				{
+					"year": 1999,
+					"value": 18
+				},
+				{
+					"year": 2000,
+					"value": 29
+				},
+				{
+					"year": 2001,
+					"value": 24
+				},
+				{
+					"year": 2002,
+					"value": 25
+				},
+				{
+					"year": 2003,
+					"value": 29
+				},
+				{
+					"year": 2004,
+					"value": 38
+				},
+				{
+					"year": 2005,
+					"value": 55
+				},
+				{
+					"year": 2006,
+					"value": 65
+				},
+				{
+					"year": 2007,
+					"value": 72
+				},
+				{
+					"year": 2008,
+					"value": 97
+				},
+				{
+					"year": 2009,
+					"value": 62
+				},
+				{
+					"year": 2010,
+					"value": 80
+				},
+				{
+					"year": 2011,
+					"value": 111
+				},
+				{
+					"year": 2012,
+					"value": 112
+				},
+				{
+					"year": 2013,
+					"value": 109
+				},
+				{
+					"year": 2014,
+					"value": 99
+				},
+				{
+					"year": 2015,
+					"value": 52
+				},
+				{
+					"year": 2016,
+					"value": 44
+				},
+				{
+					"year": 2017,
+					"value": 54
+				},
+				{
+					"year": 2018,
+					"value": 71
+				},
+				{
+					"year": 2019,
+					"value": 64
+				},
+				{
+					"year": 2020,
+					"value": 42
+				},
+				{
+					"year": 2021,
+					"value": 71
+				},
+				{
+					"year": 2022,
+					"value": 101
+				},
+				{
+					"year": 2023,
+					"value": 82
+				},
+				{
+					"year": 2024,
+					"value": 81
+				}
+			]
+		},
+		{
+			"id": "tr-mortalita-infantile-mondo",
+			"title": "Global Under-5 Child Mortality Rate",
+			"subtitle": "Deaths before age 5 per 1,000 live births worldwide",
+			"category": "Society & Web",
+			"unit": "‰ births",
+			"source": "World Bank / UN IGME",
+			"sourceNote": "One of history’s sharpest public-health gains: falling from 93.3‰ in 1990 down to 37.0‰ in 2023.",
+			"startYear": 1990,
+			"splitYear": 2008,
+			"endYear": 2023,
+			"yMin": 20,
+			"yMax": 100,
+			"yStep": 1,
+			"points": [
+				{
+					"year": 1990,
+					"value": 93
+				},
+				{
+					"year": 1991,
+					"value": 92
+				},
+				{
+					"year": 1992,
+					"value": 91
+				},
+				{
+					"year": 1993,
+					"value": 90
+				},
+				{
+					"year": 1994,
+					"value": 89
+				},
+				{
+					"year": 1995,
+					"value": 87
+				},
+				{
+					"year": 1996,
+					"value": 85
+				},
+				{
+					"year": 1997,
+					"value": 83
+				},
+				{
+					"year": 1998,
+					"value": 81
+				},
+				{
+					"year": 1999,
+					"value": 79
+				},
+				{
+					"year": 2000,
+					"value": 76
+				},
+				{
+					"year": 2001,
+					"value": 74
+				},
+				{
+					"year": 2002,
+					"value": 71
+				},
+				{
+					"year": 2003,
+					"value": 69
+				},
+				{
+					"year": 2004,
+					"value": 66
+				},
+				{
+					"year": 2005,
+					"value": 64
+				},
+				{
+					"year": 2006,
+					"value": 61
+				},
+				{
+					"year": 2007,
+					"value": 59
+				},
+				{
+					"year": 2008,
+					"value": 56
+				},
+				{
+					"year": 2009,
+					"value": 54
+				},
+				{
+					"year": 2010,
+					"value": 52
+				},
+				{
+					"year": 2011,
+					"value": 50
+				},
+				{
+					"year": 2012,
+					"value": 48
+				},
+				{
+					"year": 2013,
+					"value": 46
+				},
+				{
+					"year": 2014,
+					"value": 44
+				},
+				{
+					"year": 2015,
+					"value": 43
+				},
+				{
+					"year": 2016,
+					"value": 42
+				},
+				{
+					"year": 2017,
+					"value": 41
+				},
+				{
+					"year": 2018,
+					"value": 40
+				},
+				{
+					"year": 2019,
+					"value": 39
+				},
+				{
+					"year": 2020,
+					"value": 38
+				},
+				{
+					"year": 2021,
+					"value": 38
+				},
+				{
+					"year": 2022,
+					"value": 37
+				},
+				{
+					"year": 2023,
+					"value": 37
+				}
+			]
+		},
+		{
+			"id": "tr-capacita-eolica-mondo",
+			"title": "Global Installed Wind Power Capacity",
+			"subtitle": "Cumulative onshore + offshore wind capacity worldwide (GW)",
+			"category": "Energy & Tech",
+			"unit": "GW",
+			"source": "IRENA / IEA",
+			"sourceNote": "From 74 GW in 2005 and 370 GW in 2014, wind capacity passes 1,000 GW in 2023 and reaches 1,131 GW in 2024.",
+			"startYear": 2005,
+			"splitYear": 2014,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 1300,
+			"yStep": 20,
+			"points": [
+				{
+					"year": 2005,
+					"value": 74
+				},
+				{
+					"year": 2006,
+					"value": 90
+				},
+				{
+					"year": 2007,
+					"value": 108
+				},
+				{
+					"year": 2008,
+					"value": 128
+				},
+				{
+					"year": 2009,
+					"value": 160
+				},
+				{
+					"year": 2010,
+					"value": 198
+				},
+				{
+					"year": 2011,
+					"value": 238
+				},
+				{
+					"year": 2012,
+					"value": 283
+				},
+				{
+					"year": 2013,
+					"value": 319
+				},
+				{
+					"year": 2014,
+					"value": 370
+				},
+				{
+					"year": 2015,
+					"value": 433
+				},
+				{
+					"year": 2016,
+					"value": 487
+				},
+				{
+					"year": 2017,
+					"value": 540
+				},
+				{
+					"year": 2018,
+					"value": 592
+				},
+				{
+					"year": 2019,
+					"value": 651
+				},
+				{
+					"year": 2020,
+					"value": 743
+				},
+				{
+					"year": 2021,
+					"value": 824
+				},
+				{
+					"year": 2022,
+					"value": 901
+				},
+				{
+					"year": 2023,
+					"value": 1017
+				},
+				{
+					"year": 2024,
+					"value": 1131
+				}
+			]
+		},
+		{
+			"id": "tr-cinema-biglietti-italia",
+			"title": "Cinema Tickets Sold in Italy",
+			"subtitle": "Annual theatrical admissions (millions)",
+			"category": "Culture & Media",
+			"unit": "M tickets",
+			"source": "Cinetel / ANICA",
+			"sourceNote": "Hovering around 90–110M through 2019 (97.7M), plunging to 28M in 2020 and recovering to ~70M in 2023–2024.",
+			"startYear": 2010,
+			"splitYear": 2018,
+			"endYear": 2024,
+			"yMin": 15,
+			"yMax": 120,
+			"yStep": 2,
+			"points": [
+				{
+					"year": 2010,
+					"value": 110
+				},
+				{
+					"year": 2011,
+					"value": 101
+				},
+				{
+					"year": 2012,
+					"value": 91
+				},
+				{
+					"year": 2013,
+					"value": 97
+				},
+				{
+					"year": 2014,
+					"value": 92
+				},
+				{
+					"year": 2015,
+					"value": 99
+				},
+				{
+					"year": 2016,
+					"value": 105
+				},
+				{
+					"year": 2017,
+					"value": 92
+				},
+				{
+					"year": 2018,
+					"value": 86
+				},
+				{
+					"year": 2019,
+					"value": 98
+				},
+				{
+					"year": 2020,
+					"value": 28
+				},
+				{
+					"year": 2021,
+					"value": 25
+				},
+				{
+					"year": 2022,
+					"value": 45
+				},
+				{
+					"year": 2023,
+					"value": 71
+				},
+				{
+					"year": 2024,
+					"value": 70
+				}
+			]
+		},
+		{
+			"id": "tr-benzina-italia",
+			"title": "Average Retail Gasoline Price in Italy",
+			"subtitle": "Weighted national average at the pump (€/liter, taxes included)",
+			"category": "Italy & Mobility",
+			"unit": "€/L",
+			"source": "MIMIT / MASE",
+			"sourceNote": "Rises from €1.22/L in 2005 to €1.79/L in 2012, dips to €1.43/L in 2020, and climbs above €1.81/L in 2022–2024.",
+			"startYear": 2005,
+			"splitYear": 2014,
+			"endYear": 2024,
+			"yMin": 1,
+			"yMax": 2.1,
+			"yStep": 0.02,
+			"points": [
+				{
+					"year": 2005,
+					"value": 1.22
+				},
+				{
+					"year": 2006,
+					"value": 1.28
+				},
+				{
+					"year": 2007,
+					"value": 1.3
+				},
+				{
+					"year": 2008,
+					"value": 1.38
+				},
+				{
+					"year": 2009,
+					"value": 1.24
+				},
+				{
+					"year": 2010,
+					"value": 1.36
+				},
+				{
+					"year": 2011,
+					"value": 1.56
+				},
+				{
+					"year": 2012,
+					"value": 1.79
+				},
+				{
+					"year": 2013,
+					"value": 1.76
+				},
+				{
+					"year": 2014,
+					"value": 1.73
+				},
+				{
+					"year": 2015,
+					"value": 1.55
+				},
+				{
+					"year": 2016,
+					"value": 1.44
+				},
+				{
+					"year": 2017,
+					"value": 1.53
+				},
+				{
+					"year": 2018,
+					"value": 1.61
+				},
+				{
+					"year": 2019,
+					"value": 1.57
+				},
+				{
+					"year": 2020,
+					"value": 1.43
+				},
+				{
+					"year": 2021,
+					"value": 1.62
+				},
+				{
+					"year": 2022,
+					"value": 1.81
+				},
+				{
+					"year": 2023,
+					"value": 1.85
+				},
+				{
+					"year": 2024,
+					"value": 1.82
+				}
+			]
+		},
+		{
+			"id": "tr-spesa-militare-mondo",
+			"title": "Global Military Expenditure",
+			"subtitle": "Worldwide annual defense spending (trillion current USD)",
+			"category": "Economy",
+			"unit": "T USD",
+			"source": "SIPRI Military Expenditure Database",
+			"sourceNote": "From $1.03T in 2000 to $1.73T in 2013, accelerating after 2020 to reach $2.72T in 2024.",
+			"startYear": 2000,
+			"splitYear": 2013,
+			"endYear": 2024,
+			"yMin": 0.8,
+			"yMax": 3,
+			"yStep": 0.05,
+			"points": [
+				{
+					"year": 2000,
+					"value": 1.03
+				},
+				{
+					"year": 2001,
+					"value": 1.06
+				},
+				{
+					"year": 2002,
+					"value": 1.13
+				},
+				{
+					"year": 2003,
+					"value": 1.22
+				},
+				{
+					"year": 2004,
+					"value": 1.31
+				},
+				{
+					"year": 2005,
+					"value": 1.36
+				},
+				{
+					"year": 2006,
+					"value": 1.41
+				},
+				{
+					"year": 2007,
+					"value": 1.47
+				},
+				{
+					"year": 2008,
+					"value": 1.56
+				},
+				{
+					"year": 2009,
+					"value": 1.61
+				},
+				{
+					"year": 2010,
+					"value": 1.63
+				},
+				{
+					"year": 2011,
+					"value": 1.72
+				},
+				{
+					"year": 2012,
+					"value": 1.74
+				},
+				{
+					"year": 2013,
+					"value": 1.73
+				},
+				{
+					"year": 2014,
+					"value": 1.72
+				},
+				{
+					"year": 2015,
+					"value": 1.68
+				},
+				{
+					"year": 2016,
+					"value": 1.69
+				},
+				{
+					"year": 2017,
+					"value": 1.74
+				},
+				{
+					"year": 2018,
+					"value": 1.82
+				},
+				{
+					"year": 2019,
+					"value": 1.92
+				},
+				{
+					"year": 2020,
+					"value": 1.98
+				},
+				{
+					"year": 2021,
+					"value": 2.11
+				},
+				{
+					"year": 2022,
+					"value": 2.24
+				},
+				{
+					"year": 2023,
+					"value": 2.44
+				},
+				{
+					"year": 2024,
+					"value": 2.72
+				}
+			]
+		},
+		{
+			"id": "tr-smartphone-spedizioni-mondo",
+			"title": "Global Smartphone Shipments",
+			"subtitle": "Devices shipped worldwide by manufacturers (billion units)",
+			"category": "Energy & Tech",
+			"unit": "B units",
+			"source": "IDC Mobile Phone Tracker",
+			"sourceNote": "After surging to a 2016 peak (1.47B), shipments mature at 1.17B in 2023 and tick up to 1.24B in 2024.",
+			"startYear": 2011,
+			"splitYear": 2017,
+			"endYear": 2024,
+			"yMin": 0.3,
+			"yMax": 1.7,
+			"yStep": 0.02,
+			"points": [
+				{
+					"year": 2011,
+					"value": 0.47
+				},
+				{
+					"year": 2012,
+					"value": 0.72
+				},
+				{
+					"year": 2013,
+					"value": 1.02
+				},
+				{
+					"year": 2014,
+					"value": 1.3
+				},
+				{
+					"year": 2015,
+					"value": 1.44
+				},
+				{
+					"year": 2016,
+					"value": 1.47
+				},
+				{
+					"year": 2017,
+					"value": 1.46
+				},
+				{
+					"year": 2018,
+					"value": 1.4
+				},
+				{
+					"year": 2019,
+					"value": 1.37
+				},
+				{
+					"year": 2020,
+					"value": 1.29
+				},
+				{
+					"year": 2021,
+					"value": 1.35
+				},
+				{
+					"year": 2022,
+					"value": 1.21
+				},
+				{
+					"year": 2023,
+					"value": 1.17
+				},
+				{
+					"year": 2024,
+					"value": 1.24
+				}
+			]
+		},
+		{
+			"id": "tr-alfabetizzazione-adulti-mondo",
+			"title": "Global Adult Literacy Rate",
+			"subtitle": "Share of people aged 15+ able to read and write (%)",
+			"category": "Society & Web",
+			"unit": "%",
+			"source": "World Bank / UNESCO UIS",
+			"sourceNote": "Rises steadily from 67.8% in 1980 to 81.1% in 2000 and reaches 87.4% in 2022.",
+			"startYear": 1980,
+			"splitYear": 2005,
+			"endYear": 2022,
+			"yMin": 60,
+			"yMax": 95,
+			"yStep": 0.5,
+			"points": [
+				{
+					"year": 1980,
+					"value": 67.8
+				},
+				{
+					"year": 1981,
+					"value": 68.5
+				},
+				{
+					"year": 1982,
+					"value": 69.2
+				},
+				{
+					"year": 1983,
+					"value": 69.9
+				},
+				{
+					"year": 1984,
+					"value": 70.6
+				},
+				{
+					"year": 1985,
+					"value": 71.3
+				},
+				{
+					"year": 1986,
+					"value": 72
+				},
+				{
+					"year": 1987,
+					"value": 72.7
+				},
+				{
+					"year": 1988,
+					"value": 73.3
+				},
+				{
+					"year": 1989,
+					"value": 74
+				},
+				{
+					"year": 1990,
+					"value": 74.6
+				},
+				{
+					"year": 1991,
+					"value": 75.3
+				},
+				{
+					"year": 1992,
+					"value": 76
+				},
+				{
+					"year": 1993,
+					"value": 76.7
+				},
+				{
+					"year": 1994,
+					"value": 77.4
+				},
+				{
+					"year": 1995,
+					"value": 78.1
+				},
+				{
+					"year": 1996,
+					"value": 78.8
+				},
+				{
+					"year": 1997,
+					"value": 79.4
+				},
+				{
+					"year": 1998,
+					"value": 80
+				},
+				{
+					"year": 1999,
+					"value": 80.6
+				},
+				{
+					"year": 2000,
+					"value": 81.1
+				},
+				{
+					"year": 2001,
+					"value": 81.5
+				},
+				{
+					"year": 2002,
+					"value": 81.9
+				},
+				{
+					"year": 2003,
+					"value": 82.2
+				},
+				{
+					"year": 2004,
+					"value": 82.5
+				},
+				{
+					"year": 2005,
+					"value": 82.9
+				},
+				{
+					"year": 2006,
+					"value": 83.2
+				},
+				{
+					"year": 2007,
+					"value": 83.5
+				},
+				{
+					"year": 2008,
+					"value": 83.8
+				},
+				{
+					"year": 2009,
+					"value": 84.1
+				},
+				{
+					"year": 2010,
+					"value": 84.4
+				},
+				{
+					"year": 2011,
+					"value": 84.7
+				},
+				{
+					"year": 2012,
+					"value": 85.1
+				},
+				{
+					"year": 2013,
+					"value": 85.4
+				},
+				{
+					"year": 2014,
+					"value": 85.7
+				},
+				{
+					"year": 2015,
+					"value": 86
+				},
+				{
+					"year": 2016,
+					"value": 86.2
+				},
+				{
+					"year": 2017,
+					"value": 86.5
+				},
+				{
+					"year": 2018,
+					"value": 86.7
+				},
+				{
+					"year": 2019,
+					"value": 86.9
+				},
+				{
+					"year": 2020,
+					"value": 87.1
+				},
+				{
+					"year": 2021,
+					"value": 87.2
+				},
+				{
+					"year": 2022,
+					"value": 87.4
+				}
+			]
+		},
+		{
+			"id": "tr-bitcoin-chiusura-annua",
+			"title": "Bitcoin Year-End Closing Price",
+			"subtitle": "December 31 closing price in thousands of USD (k USD)",
+			"category": "Economy",
+			"unit": "k USD",
+			"source": "CoinGlass / BTC-USD Historical Data",
+			"sourceNote": "After the 2017 rally ($14.2k) and 2018 pullback ($3.7k), climbs to $46.3k in 2021, $16.5k in 2022, and $93.4k in 2024.",
+			"startYear": 2013,
+			"splitYear": 2018,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 100,
+			"yStep": 2,
+			"points": [
+				{
+					"year": 2013,
+					"value": 0.8
+				},
+				{
+					"year": 2014,
+					"value": 0.3
+				},
+				{
+					"year": 2015,
+					"value": 0.4
+				},
+				{
+					"year": 2016,
+					"value": 1
+				},
+				{
+					"year": 2017,
+					"value": 14.2
+				},
+				{
+					"year": 2018,
+					"value": 3.7
+				},
+				{
+					"year": 2019,
+					"value": 7.2
+				},
+				{
+					"year": 2020,
+					"value": 29
+				},
+				{
+					"year": 2021,
+					"value": 46.3
+				},
+				{
+					"year": 2022,
+					"value": 16.5
+				},
+				{
+					"year": 2023,
+					"value": 42.3
+				},
+				{
+					"year": 2024,
+					"value": 93.4
+				}
+			]
+		},
+		{
+			"id": "tr-abbonati-spotify",
+			"title": "Spotify Premium Paid Subscribers",
+			"subtitle": "Year-end paying subscribers globally (millions)",
+			"category": "Culture & Media",
+			"unit": "M subs",
+			"source": "Spotify Shareholder Reports / SEC",
+			"sourceNote": "From 28M at end-2015, exceeds 124M in 2019 and grows steadily to 263M in 2024.",
+			"startYear": 2015,
+			"splitYear": 2019,
+			"endYear": 2024,
+			"yMin": 0,
+			"yMax": 300,
+			"yStep": 5,
+			"points": [
+				{
+					"year": 2015,
+					"value": 28
+				},
+				{
+					"year": 2016,
+					"value": 48
+				},
+				{
+					"year": 2017,
+					"value": 71
+				},
+				{
+					"year": 2018,
+					"value": 96
+				},
+				{
+					"year": 2019,
+					"value": 124
+				},
+				{
+					"year": 2020,
+					"value": 155
+				},
+				{
+					"year": 2021,
+					"value": 180
+				},
+				{
+					"year": 2022,
+					"value": 205
+				},
+				{
+					"year": 2023,
+					"value": 236
+				},
+				{
+					"year": 2024,
+					"value": 263
+				}
+			]
+		},
+		{
+			"id": "tr-urbanizzazione-mondo",
+			"title": "Global Urban Population Share",
+			"subtitle": "Share of world population living in urban areas (%)",
+			"category": "Society & Web",
+			"unit": "%",
+			"source": "World Bank / UN Urbanization Prospects",
+			"sourceNote": "Crosses the historic 50% threshold around 2008 and rises linearly to 57.7% in 2024.",
+			"startYear": 2000,
+			"splitYear": 2012,
+			"endYear": 2024,
+			"yMin": 44,
+			"yMax": 62,
+			"yStep": 0.5,
+			"points": [
+				{
+					"year": 2000,
+					"value": 46.7
+				},
+				{
+					"year": 2001,
+					"value": 47.1
+				},
+				{
+					"year": 2002,
+					"value": 47.6
+				},
+				{
+					"year": 2003,
+					"value": 48.1
+				},
+				{
+					"year": 2004,
+					"value": 48.5
+				},
+				{
+					"year": 2005,
+					"value": 49
+				},
+				{
+					"year": 2006,
+					"value": 49.5
+				},
+				{
+					"year": 2007,
+					"value": 50
+				},
+				{
+					"year": 2008,
+					"value": 50.6
+				},
+				{
+					"year": 2009,
+					"value": 51.1
+				},
+				{
+					"year": 2010,
+					"value": 51.6
+				},
+				{
+					"year": 2011,
+					"value": 52.1
+				},
+				{
+					"year": 2012,
+					"value": 52.6
+				},
+				{
+					"year": 2013,
+					"value": 53.1
+				},
+				{
+					"year": 2014,
+					"value": 53.6
+				},
+				{
+					"year": 2015,
+					"value": 54.4
+				},
+				{
+					"year": 2016,
+					"value": 54.8
+				},
+				{
+					"year": 2017,
+					"value": 55.2
+				},
+				{
+					"year": 2018,
+					"value": 55.6
+				},
+				{
+					"year": 2019,
+					"value": 55.9
+				},
+				{
+					"year": 2020,
+					"value": 56.2
+				},
+				{
+					"year": 2021,
+					"value": 56.6
+				},
+				{
+					"year": 2022,
+					"value": 57
+				},
+				{
+					"year": 2023,
+					"value": 57.3
+				},
+				{
+					"year": 2024,
+					"value": 57.7
+				}
+			]
+		},
+		{
+			"id": "tr-ai-google-trends",
+			"title": "Google Searches for \"Artificial Intelligence\"",
+			"subtitle": "Relative worldwide Google Trends interest index (0–100)",
+			"category": "Energy & Tech",
+			"unit": "index",
+			"source": "Google Trends (2004–2025)",
+			"sourceNote": "Quiet under index 12 through 2022 before surging sharply with generative AI in 2023 up to peak 100 in 2025.",
+			"startYear": 2004,
+			"splitYear": 2018,
+			"endYear": 2025,
+			"yMin": 0,
+			"yMax": 100,
+			"yStep": 2,
+			"points": [
+				{
+					"year": 2004,
+					"value": 4
+				},
+				{
+					"year": 2005,
+					"value": 4
+				},
+				{
+					"year": 2006,
+					"value": 4
+				},
+				{
+					"year": 2007,
+					"value": 4
+				},
+				{
+					"year": 2008,
+					"value": 4
+				},
+				{
+					"year": 2009,
+					"value": 4
+				},
+				{
+					"year": 2010,
+					"value": 4
+				},
+				{
+					"year": 2011,
+					"value": 4
+				},
+				{
+					"year": 2012,
+					"value": 4
+				},
+				{
+					"year": 2013,
+					"value": 4
+				},
+				{
+					"year": 2014,
+					"value": 4
+				},
+				{
+					"year": 2015,
+					"value": 5
+				},
+				{
+					"year": 2016,
+					"value": 6
+				},
+				{
+					"year": 2017,
+					"value": 8
+				},
+				{
+					"year": 2018,
+					"value": 9
+				},
+				{
+					"year": 2019,
+					"value": 10
+				},
+				{
+					"year": 2020,
+					"value": 10
+				},
+				{
+					"year": 2021,
+					"value": 11
+				},
+				{
+					"year": 2022,
+					"value": 13
+				},
+				{
+					"year": 2023,
+					"value": 54
+				},
+				{
+					"year": 2024,
+					"value": 78
+				},
+				{
+					"year": 2025,
+					"value": 100
+				}
+			]
+		}
+	]
+}

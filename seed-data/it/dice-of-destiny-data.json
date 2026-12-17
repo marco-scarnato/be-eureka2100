@@ -1,0 +1,492 @@
+{
+	"maxRounds": 25,
+	"baseRerollsPerRound": 3,
+	"baseDraftRerollsPerRound": 1,
+	"hands": [
+		{
+			"id": "five-of-a-kind",
+			"label": "Destino",
+			"shortRule": "5 dadi uguali",
+			"baseBones": 140,
+			"baseMult": 9
+		},
+		{
+			"id": "four-of-a-kind",
+			"label": "Poker",
+			"shortRule": "4 dadi uguali",
+			"baseBones": 95,
+			"baseMult": 6.5
+		},
+		{
+			"id": "large-straight",
+			"label": "Scala Grande",
+			"shortRule": "5 valori consecutivi (1–5 o 2–6)",
+			"baseBones": 75,
+			"baseMult": 5.5
+		},
+		{
+			"id": "full-house",
+			"label": "Full",
+			"shortRule": "3 dadi uguali + 2 dadi uguali",
+			"baseBones": 60,
+			"baseMult": 4.5
+		},
+		{
+			"id": "small-straight",
+			"label": "Scala Piccola",
+			"shortRule": "4 valori consecutivi",
+			"baseBones": 45,
+			"baseMult": 3.5
+		},
+		{
+			"id": "three-of-a-kind",
+			"label": "Tris",
+			"shortRule": "3 dadi uguali",
+			"baseBones": 35,
+			"baseMult": 3
+		},
+		{
+			"id": "two-pair",
+			"label": "Doppia Coppia",
+			"shortRule": "2 coppie distinte",
+			"baseBones": 25,
+			"baseMult": 2.5
+		},
+		{
+			"id": "pair",
+			"label": "Coppia",
+			"shortRule": "2 dadi uguali",
+			"baseBones": 15,
+			"baseMult": 2
+		},
+		{
+			"id": "high-die",
+			"label": "Dado Alto",
+			"shortRule": "Nessuna combinazione (conta il dado più alto)",
+			"baseBones": 10,
+			"baseMult": 1
+		}
+	],
+	"rounds": [
+		{ "round": 1, "targetScore": 200, "hands": 3, "baseRerolls": 3 },
+		{ "round": 2, "targetScore": 280, "hands": 3, "baseRerolls": 3 },
+		{ "round": 3, "targetScore": 350, "hands": 3, "baseRerolls": 3 },
+		{ "round": 4, "targetScore": 450, "hands": 3, "baseRerolls": 3 },
+		{ "round": 5, "targetScore": 570, "hands": 3, "baseRerolls": 3 },
+		{ "round": 6, "targetScore": 710, "hands": 3, "baseRerolls": 3 },
+		{ "round": 7, "targetScore": 860, "hands": 3, "baseRerolls": 3 },
+		{ "round": 8, "targetScore": 1000, "hands": 3, "baseRerolls": 3 },
+		{ "round": 9, "targetScore": 1180, "hands": 3, "baseRerolls": 3 },
+		{ "round": 10, "targetScore": 1380, "hands": 3, "baseRerolls": 3 },
+		{ "round": 11, "targetScore": 2100, "hands": 4, "baseRerolls": 4 },
+		{ "round": 12, "targetScore": 2750, "hands": 4, "baseRerolls": 4 },
+		{ "round": 13, "targetScore": 3450, "hands": 4, "baseRerolls": 4 },
+		{ "round": 14, "targetScore": 4200, "hands": 4, "baseRerolls": 4 },
+		{ "round": 15, "targetScore": 5000, "hands": 4, "baseRerolls": 4 },
+		{ "round": 16, "targetScore": 6000, "hands": 4, "baseRerolls": 4 },
+		{ "round": 17, "targetScore": 7300, "hands": 4, "baseRerolls": 4 },
+		{ "round": 18, "targetScore": 9200, "hands": 4, "baseRerolls": 4 },
+		{ "round": 19, "targetScore": 10900, "hands": 4, "baseRerolls": 4 },
+		{ "round": 20, "targetScore": 12800, "hands": 4, "baseRerolls": 4 },
+		{ "round": 21, "targetScore": 16000, "hands": 5, "baseRerolls": 5 },
+		{ "round": 22, "targetScore": 19500, "hands": 5, "baseRerolls": 5 },
+		{ "round": 23, "targetScore": 23500, "hands": 5, "baseRerolls": 5 },
+		{ "round": 24, "targetScore": 28000, "hands": 5, "baseRerolls": 5 },
+		{ "round": 25, "targetScore": 33000, "hands": 5, "baseRerolls": 5 }
+	],
+	"skulls": [
+		{
+			"id": "bone-talon",
+			"name": "Teschio d'Avorio",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+12 Ossa su ogni mano giocata.",
+			"trigger": { "kind": "always" },
+			"effect": { "addBones": 12 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-twin",
+			"name": "Teschio Gemello",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+24 Ossa se giochi una Coppia o Doppia Coppia.",
+			"trigger": { "kind": "hand-in", "handIds": ["pair", "two-pair"] },
+			"effect": { "addBones": 24 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-trinity",
+			"name": "Teschio Triplice",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+55 Ossa se giochi un Tris, Full, Poker o Destino.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["three-of-a-kind", "full-house", "four-of-a-kind", "five-of-a-kind"]
+			},
+			"effect": { "addBones": 55 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-ladder",
+			"name": "Teschio della Scala",
+			"family": "bones",
+			"rarity": "rare",
+			"description": "+80 Ossa se giochi una Scala Piccola o Scala Grande.",
+			"trigger": { "kind": "hand-in", "handIds": ["small-straight", "large-straight"] },
+			"effect": { "addBones": 80 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-blind",
+			"name": "Teschio Cieco Blu",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+25 Ossa se giochi la mano senza aver usato ritiri in questo turno.",
+			"trigger": { "kind": "no-rerolls-used" },
+			"effect": { "addBones": 25 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-crown-six",
+			"name": "Teschio del Sei",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+12 Ossa per ogni dado con valore 6 presente nel tiro.",
+			"trigger": { "kind": "per-die-value", "value": 6 },
+			"effect": { "perMatchBones": 12 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-even-tide",
+			"name": "Teschio dei Pari",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+8 Ossa per ogni dado pari (2, 4 o 6) nel tiro.",
+			"trigger": { "kind": "per-even-die" },
+			"effect": { "perMatchBones": 8 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-heavy-hand",
+			"name": "Teschio del Colosso",
+			"family": "bones",
+			"rarity": "rare",
+			"description": "+70 Ossa se la somma di tutti i 5 dadi è almeno 20.",
+			"trigger": { "kind": "sum-at-least", "threshold": 20 },
+			"effect": { "addBones": 70 },
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-low-ash",
+			"name": "Teschio delle Ceneri",
+			"family": "bones",
+			"rarity": "rare",
+			"description": "+75 Ossa se la somma di tutti i 5 dadi è 14 o inferiore.",
+			"trigger": { "kind": "sum-at-most", "threshold": 14 },
+			"effect": { "addBones": 75 },
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-spark",
+			"name": "Teschio Scarlatto",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+1 Mult su ogni mano giocata.",
+			"trigger": { "kind": "always" },
+			"effect": { "addMult": 1 },
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-duet",
+			"name": "Teschio della Coppia",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+2 Mult quando giochi Coppia o Doppia Coppia.",
+			"trigger": { "kind": "hand-in", "handIds": ["pair", "two-pair"] },
+			"effect": { "addMult": 2 },
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-trio",
+			"name": "Teschio del Tris",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+3 Mult quando giochi Tris, Full, Poker o Destino.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["three-of-a-kind", "full-house", "four-of-a-kind", "five-of-a-kind"]
+			},
+			"effect": { "addMult": 3 },
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-blind",
+			"name": "Teschio Cieco Rosso",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "+2 Mult se giochi la mano senza usare ritiri in questo turno.",
+			"trigger": { "kind": "no-rerolls-used" },
+			"effect": { "addMult": 2 },
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-royal",
+			"name": "Teschio Reale",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1,65 Mult quando giochi Full, Poker o Destino.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["full-house", "four-of-a-kind", "five-of-a-kind"]
+			},
+			"effect": { "mulMult": 1.65 },
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-straight",
+			"name": "Teschio della Marcia",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1,65 Mult quando giochi una Scala Piccola o Scala Grande.",
+			"trigger": { "kind": "hand-in", "handIds": ["small-straight", "large-straight"] },
+			"effect": { "mulMult": 1.65 },
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-last-stand",
+			"name": "Teschio dell'Ultimo Respiro",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1,75 Mult quando giochi l'ultimo tiro rimasto nel round.",
+			"trigger": { "kind": "last-hand-of-round" },
+			"effect": { "mulMult": 1.75 },
+			"minRound": 4,
+			"maxStacks": 1
+		},
+		{
+			"id": "fury-parity",
+			"name": "Teschio della Simmetria",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1,32 Mult se almeno 4 dadi su 5 sono pari.",
+			"trigger": { "kind": "at-least-4-even" },
+			"effect": { "mulMult": 1.32 },
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-odd-blood",
+			"name": "Teschio dei Dispari",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1,32 Mult se almeno 4 dadi su 5 sono dispari.",
+			"trigger": { "kind": "at-least-4-odd" },
+			"effect": { "mulMult": 1.32 },
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-oracle-blind",
+			"name": "Teschio dell'Audacia",
+			"family": "fury",
+			"rarity": "epic",
+			"description": "×1,4 Mult se giochi la mano senza usare ritiri in questo turno.",
+			"trigger": { "kind": "no-rerolls-used" },
+			"effect": { "mulMult": 1.4 },
+			"minRound": 7,
+			"maxStacks": 1
+		},
+		{
+			"id": "fury-six-fire",
+			"name": "Teschio della Fiamma",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+1 Mult per ogni dado con valore 6 presente nel tiro.",
+			"trigger": { "kind": "per-die-value", "value": 6 },
+			"effect": { "perMatchMult": 1 },
+			"maxStacks": 2
+		},
+		{
+			"id": "eclipse-pact",
+			"name": "Teschio d'Eclissi",
+			"family": "eclipse",
+			"rarity": "common",
+			"description": "+12 Ossa e +1 Mult su ogni mano giocata.",
+			"trigger": { "kind": "always" },
+			"effect": { "addBones": 12, "addMult": 1 },
+			"maxStacks": 2
+		},
+		{
+			"id": "eclipse-pair-growth",
+			"name": "Teschio dell'Eco",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "+15 Ossa e guadagna +12 Ossa permanenti ogni volta che giochi Coppia o Doppia Coppia.",
+			"trigger": { "kind": "hand-in", "handIds": ["pair", "two-pair"] },
+			"effect": { "addBones": 15, "scaleAddBones": 12 },
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-trio-growth",
+			"name": "Teschio della Spirale",
+			"family": "eclipse",
+			"rarity": "epic",
+			"description": "+1 Mult e guadagna +1,2 Mult permanente ogni volta che giochi Tris o superiore.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": [
+					"three-of-a-kind",
+					"small-straight",
+					"full-house",
+					"large-straight",
+					"four-of-a-kind",
+					"five-of-a-kind"
+				]
+			},
+			"effect": { "addMult": 1, "scaleAddMult": 1.2 },
+			"minRound": 4,
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-blind-growth",
+			"name": "Teschio del Silenzio",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "+8 Ossa e guadagna +5 Ossa permanenti ogni volta che giochi senza ritiri.",
+			"trigger": { "kind": "no-rerolls-used" },
+			"effect": { "addBones": 8, "scaleAddBones": 5 },
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-legion",
+			"name": "Teschio della Legione",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "+10 Ossa per ogni Teschio che possiedi nella tua collezione.",
+			"trigger": { "kind": "per-owned-skull" },
+			"effect": { "perMatchBones": 10 },
+			"minRound": 6,
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-crimson-resonance",
+			"name": "Teschio della Risonanza",
+			"family": "eclipse",
+			"rarity": "epic",
+			"description": "×1,12 Mult moltiplicato per ogni Teschio Furia (Rosso) che possiedi.",
+			"trigger": { "kind": "per-family-skull", "family": "fury" },
+			"effect": { "perMatchMulMult": 0.12 },
+			"minRound": 8,
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-tome-pairs",
+			"name": "Grimorio delle Coppie",
+			"family": "eclipse",
+			"rarity": "common",
+			"description": "Potenzia per tutta la partita Coppia e Doppia Coppia (+20 Base, +2 Mult).",
+			"trigger": { "kind": "always" },
+			"effect": {
+				"upgradeHands": {
+					"handIds": ["pair", "two-pair"],
+					"addBones": 20,
+					"addMult": 2
+				}
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "eclipse-tome-high",
+			"name": "Grimorio delle Corone",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "Potenzia per tutta la partita Tris, Full, Poker e Destino (+32 Base, +2 Mult).",
+			"trigger": { "kind": "always" },
+			"effect": {
+				"upgradeHands": {
+					"handIds": ["three-of-a-kind", "full-house", "four-of-a-kind", "five-of-a-kind"],
+					"addBones": 32,
+					"addMult": 2
+				}
+			},
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fate-wind",
+			"name": "Teschio del Vento",
+			"family": "fate",
+			"rarity": "common",
+			"description": "+1 Ritiro disponibile all'inizio di ogni round.",
+			"trigger": { "kind": "always" },
+			"effect": { "passiveRoundRerolls": 1 },
+			"maxStacks": 2
+		},
+		{
+			"id": "fate-tempest",
+			"name": "Teschio della Tempesta",
+			"family": "fate",
+			"rarity": "epic",
+			"description": "+2 Ritiri disponibili all'inizio di ogni round.",
+			"trigger": { "kind": "always" },
+			"effect": { "passiveRoundRerolls": 2 },
+			"minRound": 8,
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-spare-pair",
+			"name": "Teschio del Ritorno",
+			"family": "fate",
+			"rarity": "rare",
+			"description": "Quando giochi una Doppia Coppia ottieni +1 Ritiro e ×1,2 Mult.",
+			"trigger": { "kind": "hand-in", "handIds": ["two-pair"] },
+			"effect": { "grantRerolls": 1, "mulMult": 1.2 },
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-spare-straight",
+			"name": "Teschio del Sentiero",
+			"family": "fate",
+			"rarity": "rare",
+			"description": "Quando giochi Scala Piccola o Grande ottieni +1 Ritiro e +2 Mult.",
+			"trigger": { "kind": "hand-in", "handIds": ["small-straight", "large-straight"] },
+			"effect": { "grantRerolls": 1, "addMult": 2 },
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-hoard",
+			"name": "Teschio dell'Avaro",
+			"family": "fate",
+			"rarity": "common",
+			"description": "+5 Ossa e +0,15 Mult per ogni Ritiro ancora non speso quando giochi la mano.",
+			"trigger": { "kind": "per-unused-reroll" },
+			"effect": { "perMatchBones": 5, "perMatchMult": 0.15 },
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-altar-prism",
+			"name": "Teschio dell'Altare",
+			"family": "fate",
+			"rarity": "common",
+			"description": "+10 Ossa sempre e +1 Ricarica extra all'Altare del Destino dopo ogni round.",
+			"trigger": { "kind": "always" },
+			"effect": { "addBones": 10, "passiveDraftRerolls": 1 },
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-hourglass",
+			"name": "Clessidra del Fato",
+			"family": "fate",
+			"rarity": "epic",
+			"description": "+1 Tiro e +1 Ritiro extra in tutti i round dal 21 al 25.",
+			"trigger": { "kind": "always" },
+			"effect": { "passiveExtraBossHands": 1 },
+			"minRound": 8,
+			"maxStacks": 1
+		}
+	]
+}

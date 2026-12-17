@@ -1,0 +1,491 @@
+{
+	"spectra": [
+		{
+			"id": "en-temp-food",
+			"leftLabel": "Ice Cold",
+			"rightLabel": "Scalding Hot",
+			"category": "Food & Drink",
+			"items": [
+				{
+					"name": "Ice cube",
+					"value": 0,
+					"aliases": ["ice", "popsicle"],
+					"note": "Below freezing."
+				},
+				{
+					"name": "Gelato",
+					"value": 1,
+					"aliases": ["ice cream", "sorbet"],
+					"note": "Served well below 0°C."
+				},
+				{ "name": "Iced latte", "value": 2, "aliases": ["cold brew"], "note": "Chilled over ice." },
+				{
+					"name": "Draft beer",
+					"value": 2,
+					"aliases": ["lager", "cold beer"],
+					"note": "Served cellar-cold at ~4°C."
+				},
+				{
+					"name": "Caesar salad",
+					"value": 3,
+					"aliases": ["salad"],
+					"note": "Crisp chilled leaves."
+				},
+				{
+					"name": "Ripe banana",
+					"value": 4,
+					"aliases": ["apple", "fruit"],
+					"note": "Room temperature."
+				},
+				{
+					"name": "Lukewarm water",
+					"value": 5,
+					"aliases": ["tap water", "bread"],
+					"note": "Dead center between cold and hot."
+				},
+				{
+					"name": "Fresh croissant",
+					"value": 6,
+					"aliases": ["pastry", "warm bread"],
+					"note": "Pleasantly warm from the oven."
+				},
+				{
+					"name": "Margherita pizza",
+					"value": 7,
+					"aliases": ["pizza"],
+					"note": "Hot from the stone oven."
+				},
+				{
+					"name": "Cappuccino",
+					"value": 8,
+					"aliases": ["hot latte"],
+					"note": "Steamed milk around 65°C."
+				},
+				{
+					"name": "Espresso shot",
+					"value": 9,
+					"aliases": ["espresso", "coffee"],
+					"note": "Freshly brewed near 90°C."
+				},
+				{
+					"name": "Boiling broth",
+					"value": 10,
+					"aliases": ["boiling water", "soup"],
+					"note": "Full 100°C rolling boil."
+				}
+			]
+		},
+		{
+			"id": "en-speed-animals",
+			"leftLabel": "Glacially Slow",
+			"rightLabel": "Supersonic",
+			"category": "Nature & Physics",
+			"items": [
+				{
+					"name": "Garden snail",
+					"value": 0,
+					"aliases": ["snail", "slug"],
+					"note": "Less than 0.05 km/h."
+				},
+				{
+					"name": "Three-toed sloth",
+					"value": 1,
+					"aliases": ["sloth"],
+					"note": "Famous tree-dwelling slowpoke."
+				},
+				{
+					"name": "Giant tortoise",
+					"value": 1,
+					"aliases": ["tortoise", "turtle"],
+					"note": "Steady ~0.3 km/h."
+				},
+				{
+					"name": "Walking human",
+					"value": 3,
+					"aliases": ["person walking", "pedestrian"],
+					"note": "Around 5 km/h."
+				},
+				{
+					"name": "Olympic sprinter",
+					"value": 5,
+					"aliases": ["usain bolt", "sprinter"],
+					"note": "Peaks near 44 km/h."
+				},
+				{
+					"name": "Greyhound",
+					"value": 6,
+					"aliases": ["racing dog", "horse"],
+					"note": "Over 70 km/h on track."
+				},
+				{
+					"name": "Cheetah",
+					"value": 8,
+					"aliases": ["cheetah sprint"],
+					"note": "Fastest land animal (~110 km/h)."
+				},
+				{
+					"name": "Peregrine falcon",
+					"value": 9,
+					"aliases": ["falcon"],
+					"note": "Over 320 km/h in a dive."
+				},
+				{
+					"name": "Commercial airliner",
+					"value": 10,
+					"aliases": ["jet", "airplane"],
+					"note": "Cruising around 900 km/h."
+				},
+				{
+					"name": "City bicycle",
+					"value": 4,
+					"aliases": ["bicycle", "bike"],
+					"note": "Everyday 20 km/h commute."
+				}
+			]
+		},
+		{
+			"id": "en-spice-level",
+			"leftLabel": "Zero Heat",
+			"rightLabel": "Liquid Fire",
+			"category": "Food & Drink",
+			"items": [
+				{
+					"name": "Steamed white rice",
+					"value": 0,
+					"aliases": ["rice", "milk"],
+					"note": "Completely mild."
+				},
+				{
+					"name": "Bell pepper",
+					"value": 1,
+					"aliases": ["sweet pepper"],
+					"note": "0 Scoville units."
+				},
+				{
+					"name": "Black peppercorn",
+					"value": 3,
+					"aliases": ["black pepper"],
+					"note": "Warm piperine bite."
+				},
+				{
+					"name": "Wasabi paste",
+					"value": 5,
+					"aliases": ["wasabi", "horseradish"],
+					"note": "Sharp nasal kick, fades fast."
+				},
+				{
+					"name": "Jalapeño",
+					"value": 6,
+					"aliases": ["jalapeno"],
+					"note": "2,500–8,000 Scoville units."
+				},
+				{
+					"name": "Cayenne pepper",
+					"value": 7,
+					"aliases": ["cayenne", "chili powder"],
+					"note": "30,000–50,000 SHU."
+				},
+				{
+					"name": "Thai bird's eye chili",
+					"value": 8,
+					"aliases": ["thai chili"],
+					"note": "50,000–100,000 SHU."
+				},
+				{
+					"name": "Habanero",
+					"value": 9,
+					"aliases": ["scotch bonnet"],
+					"note": "Up to 350,000 SHU."
+				},
+				{
+					"name": "Carolina Reaper",
+					"value": 10,
+					"aliases": ["ghost pepper", "pepper x"],
+					"note": "Over 1.6 million SHU."
+				},
+				{
+					"name": "Pesto Genovese",
+					"value": 1,
+					"aliases": ["pesto", "butter"],
+					"note": "Aromatic, not spicy."
+				}
+			]
+		},
+		{
+			"id": "en-size-things",
+			"leftLabel": "Microscopic",
+			"rightLabel": "Astronomical",
+			"category": "Science & Scale",
+			"items": [
+				{
+					"name": "Water molecule",
+					"value": 0,
+					"aliases": ["atom", "molecule"],
+					"note": "Sub-nanometer scale."
+				},
+				{
+					"name": "Red blood cell",
+					"value": 1,
+					"aliases": ["cell", "bacteria"],
+					"note": "About 7 micrometers."
+				},
+				{
+					"name": "Grain of sand",
+					"value": 2,
+					"aliases": ["sand"],
+					"note": "Roughly 1 millimeter."
+				},
+				{ "name": "Tennis ball", "value": 3, "aliases": ["apple"], "note": "About 6.7 cm wide." },
+				{
+					"name": "Grand piano",
+					"value": 5,
+					"aliases": ["car", "piano"],
+					"note": "Around 2–3 meters."
+				},
+				{ "name": "Blue whale", "value": 6, "aliases": ["whale"], "note": "Up to 30 meters long." },
+				{
+					"name": "Eiffel Tower",
+					"value": 7,
+					"aliases": ["skyscraper"],
+					"note": "330 meters tall."
+				},
+				{
+					"name": "Mount Everest",
+					"value": 8,
+					"aliases": ["everest"],
+					"note": "8,849 meters above sea level."
+				},
+				{
+					"name": "Planet Earth",
+					"value": 9,
+					"aliases": ["earth", "moon"],
+					"note": "12,742 km diameter."
+				},
+				{
+					"name": "The Sun",
+					"value": 10,
+					"aliases": ["sun", "jupiter"],
+					"note": "1.39 million km across."
+				}
+			]
+		},
+		{
+			"id": "en-danger-sports",
+			"leftLabel": "Zero Risk",
+			"rightLabel": "Extreme Adrenaline",
+			"category": "Sports & Leisure",
+			"items": [
+				{ "name": "Chess", "value": 0, "aliases": ["checkers"], "note": "Only mental fatigue." },
+				{
+					"name": "Bowling",
+					"value": 1,
+					"aliases": ["darts", "golf"],
+					"note": "Low-impact indoor leisure."
+				},
+				{
+					"name": "Table tennis",
+					"value": 2,
+					"aliases": ["ping pong", "badminton"],
+					"note": "Light reflex sport."
+				},
+				{
+					"name": "Road cycling",
+					"value": 5,
+					"aliases": ["cycling"],
+					"note": "Traffic and high-speed descents."
+				},
+				{
+					"name": "Downhill skiing",
+					"value": 6,
+					"aliases": ["skiing", "snowboarding"],
+					"note": "Knee injuries and icy slopes."
+				},
+				{
+					"name": "Rock climbing",
+					"value": 7,
+					"aliases": ["bouldering", "climbing"],
+					"note": "Requires strict belay safety."
+				},
+				{
+					"name": "Boxing",
+					"value": 8,
+					"aliases": ["mma", "rugby"],
+					"note": "Full-contact blows."
+				},
+				{
+					"name": "Big wave surfing",
+					"value": 9,
+					"aliases": ["surfing"],
+					"note": "20-meter ocean walls."
+				},
+				{
+					"name": "BASE jumping",
+					"value": 10,
+					"aliases": ["wingsuit", "free solo"],
+					"note": "Minimal margin for error."
+				},
+				{
+					"name": "Swimming",
+					"value": 2,
+					"aliases": ["lap swimming"],
+					"note": "Joint-friendly cardio."
+				}
+			]
+		},
+		{
+			"id": "en-volume-sound",
+			"leftLabel": "Dead Silent",
+			"rightLabel": "Ear-Splitting",
+			"category": "Everyday Life",
+			"items": [
+				{
+					"name": "Snowfall at night",
+					"value": 0,
+					"aliases": ["silence", "vacuum"],
+					"note": "Near 0 dB."
+				},
+				{
+					"name": "Whispering",
+					"value": 2,
+					"aliases": ["whisper", "library"],
+					"note": "Around 30 dB."
+				},
+				{ "name": "Quiet office", "value": 4, "aliases": ["rain"], "note": "About 50 dB." },
+				{
+					"name": "Normal conversation",
+					"value": 5,
+					"aliases": ["talking", "cafe"],
+					"note": "Around 60 dB."
+				},
+				{
+					"name": "Vacuum cleaner",
+					"value": 6,
+					"aliases": ["blender", "hair dryer"],
+					"note": "75–80 dB."
+				},
+				{
+					"name": "Subway train",
+					"value": 7,
+					"aliases": ["heavy traffic", "lawnmower"],
+					"note": "85–90 dB."
+				},
+				{
+					"name": "Rock concert",
+					"value": 9,
+					"aliases": ["nightclub", "siren"],
+					"note": "110+ dB near speakers."
+				},
+				{
+					"name": "Jet engine at takeoff",
+					"value": 10,
+					"aliases": ["rocket launch", "jet"],
+					"note": "Over 140 dB."
+				}
+			]
+		},
+		{
+			"id": "en-age-inventions",
+			"leftLabel": "Ancient History",
+			"rightLabel": "Brand New",
+			"category": "History & Tech",
+			"items": [
+				{
+					"name": "The Wheel",
+					"value": 0,
+					"aliases": ["fire", "pottery"],
+					"note": "~3500 BCE in Mesopotamia."
+				},
+				{
+					"name": "Paper",
+					"value": 1,
+					"aliases": ["compass"],
+					"note": "Invented in Han Dynasty China."
+				},
+				{
+					"name": "Printing press",
+					"value": 3,
+					"aliases": ["gutenberg"],
+					"note": "Gutenberg, ~1440."
+				},
+				{
+					"name": "Steam engine",
+					"value": 5,
+					"aliases": ["locomotive"],
+					"note": "18th-century Industrial Revolution."
+				},
+				{
+					"name": "Telephone",
+					"value": 6,
+					"aliases": ["lightbulb", "radio"],
+					"note": "Late 1800s."
+				},
+				{
+					"name": "Television",
+					"value": 7,
+					"aliases": ["penicillin"],
+					"note": "First half of the 20th century."
+				},
+				{
+					"name": "World Wide Web",
+					"value": 8,
+					"aliases": ["internet"],
+					"note": "Tim Berners-Lee, 1989–1991."
+				},
+				{ "name": "iPhone", "value": 9, "aliases": ["smartphone"], "note": "Unveiled in 2007." },
+				{
+					"name": "Generative AI chatbots",
+					"value": 10,
+					"aliases": ["chatgpt", "ai"],
+					"note": "Mainstream boom 2022–present."
+				}
+			]
+		},
+		{
+			"id": "en-luxury-cost",
+			"leftLabel": "Pocket Change",
+			"rightLabel": "Billionaire Tier",
+			"category": "Society & Economy",
+			"items": [
+				{
+					"name": "Stick of gum",
+					"value": 0,
+					"aliases": ["candy", "stamp"],
+					"note": "Under a dollar."
+				},
+				{ "name": "Double espresso", "value": 1, "aliases": ["coffee"], "note": "A few dollars." },
+				{
+					"name": "Paperback novel",
+					"value": 2,
+					"aliases": ["book", "movie ticket"],
+					"note": "Around $15."
+				},
+				{ "name": "Running shoes", "value": 4, "aliases": ["sneakers"], "note": "$100–$180." },
+				{
+					"name": "Flagship smartphone",
+					"value": 5,
+					"aliases": ["iphone", "laptop"],
+					"note": "Around $1,000."
+				},
+				{
+					"name": "Compact hatchback",
+					"value": 7,
+					"aliases": ["used car", "car"],
+					"note": "Tens of thousands."
+				},
+				{
+					"name": "City apartment",
+					"value": 8,
+					"aliases": ["house"],
+					"note": "Hundreds of thousands."
+				},
+				{ "name": "Private jet", "value": 9, "aliases": ["yacht"], "note": "Tens of millions." },
+				{
+					"name": "Orbital space station",
+					"value": 10,
+					"aliases": ["iss", "aircraft carrier"],
+					"note": "Over $100 billion."
+				}
+			]
+		}
+	]
+}

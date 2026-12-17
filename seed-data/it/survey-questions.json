@@ -1,0 +1,913 @@
+{
+	"questions": [
+		{
+			"id": "sv-01",
+			"question": "Nomina qualcosa che la gente porta sempre in spiaggia",
+			"category": "Estate & Vacanze",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Asciugamano / Telo mare",
+					"percent": 31,
+					"aliases": ["asciugamano", "telo", "telo mare", "salvietta"]
+				},
+				{
+					"id": "a2",
+					"label": "Crema solare",
+					"percent": 24,
+					"aliases": ["crema", "crema solare", "protezione solare", "solare"]
+				},
+				{
+					"id": "a3",
+					"label": "Occhiali da sole",
+					"percent": 15,
+					"aliases": ["occhiali", "occhiali da sole"]
+				},
+				{ "id": "a4", "label": "Ombrellone", "percent": 12, "aliases": ["ombrellone"] },
+				{
+					"id": "a5",
+					"label": "Acqua / Borraccia",
+					"percent": 9,
+					"aliases": ["acqua", "borraccia", "bottiglia d'acqua"]
+				},
+				{
+					"id": "a6",
+					"label": "Ciabatte / Infradito",
+					"percent": 6,
+					"aliases": ["ciabatte", "infradito", "sandali"]
+				}
+			]
+		},
+		{
+			"id": "sv-02",
+			"question": "Cosa non manca mai sulla tavola della colazione italiana?",
+			"category": "Cibo & Tradizioni",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Caffè / Espresso",
+					"percent": 34,
+					"aliases": ["caffe", "caffè", "espresso", "moka"]
+				},
+				{ "id": "a2", "label": "Biscotti", "percent": 20, "aliases": ["biscotti", "frollini"] },
+				{
+					"id": "a3",
+					"label": "Cornetto / Brioche",
+					"percent": 17,
+					"aliases": ["cornetto", "brioche", "croissant"]
+				},
+				{
+					"id": "a4",
+					"label": "Latte / Cappuccino",
+					"percent": 13,
+					"aliases": ["latte", "cappuccino"]
+				},
+				{
+					"id": "a5",
+					"label": "Fette biscottate e marmellata",
+					"percent": 9,
+					"aliases": ["fette biscottate", "marmellata", "pane e marmellata"]
+				},
+				{
+					"id": "a6",
+					"label": "Succo d'arancia",
+					"percent": 5,
+					"aliases": ["succo", "spremuta", "succo d'arancia"]
+				}
+			]
+		},
+		{
+			"id": "sv-03",
+			"question": "Nomina una scusa classica per arrivare in ritardo",
+			"category": "Vita Quotidiana",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Traffico",
+					"percent": 36,
+					"aliases": ["traffico", "coda", "ingorgo"]
+				},
+				{
+					"id": "a2",
+					"label": "Sveglia non suonata",
+					"percent": 22,
+					"aliases": ["sveglia", "non ho sentito la sveglia", "ho dormito troppo"]
+				},
+				{
+					"id": "a3",
+					"label": "Treno / Bus in ritardo",
+					"percent": 16,
+					"aliases": ["treno", "autobus", "bus", "mezzi", "metro"]
+				},
+				{
+					"id": "a4",
+					"label": "Parcheggio introvabile",
+					"percent": 10,
+					"aliases": ["parcheggio", "non trovavo parcheggio"]
+				},
+				{
+					"id": "a5",
+					"label": "Pioggia / Maltempo",
+					"percent": 7,
+					"aliases": ["pioggia", "maltempo", "temporale"]
+				},
+				{
+					"id": "a6",
+					"label": "Imprevisto a casa / Chiavi perse",
+					"percent": 6,
+					"aliases": ["chiavi", "imprevisto", "non trovavo le chiavi"]
+				}
+			]
+		},
+		{
+			"id": "sv-04",
+			"question": "Qual è il condimento più amato per la pasta?",
+			"category": "Cucina",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Pomodoro e basilico",
+					"percent": 29,
+					"aliases": ["pomodoro", "sugo", "sugo al pomodoro"]
+				},
+				{
+					"id": "a2",
+					"label": "Ragù alla bolognese",
+					"percent": 23,
+					"aliases": ["ragu", "ragù", "bolognese"]
+				},
+				{ "id": "a3", "label": "Carbonara", "percent": 21, "aliases": ["carbonara"] },
+				{ "id": "a4", "label": "Pesto alla genovese", "percent": 13, "aliases": ["pesto"] },
+				{
+					"id": "a5",
+					"label": "Aglio, olio e peperoncino",
+					"percent": 7,
+					"aliases": ["aglio e olio", "aglio olio"]
+				},
+				{
+					"id": "a6",
+					"label": "Amatriciana / Cacio e pepe",
+					"percent": 5,
+					"aliases": ["amatriciana", "cacio e pepe"]
+				}
+			]
+		},
+		{
+			"id": "sv-05",
+			"question": "Nomina qualcosa che si perde più spesso in casa",
+			"category": "Casa",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Chiavi",
+					"percent": 33,
+					"aliases": ["chiavi", "chiavi di casa", "chiavi auto"]
+				},
+				{
+					"id": "a2",
+					"label": "Telecomando",
+					"percent": 22,
+					"aliases": ["telecomando", "telecomando tv"]
+				},
+				{
+					"id": "a3",
+					"label": "Smartphone / Cellulare",
+					"percent": 17,
+					"aliases": ["telefono", "cellulare", "smartphone"]
+				},
+				{
+					"id": "a4",
+					"label": "Occhiali",
+					"percent": 12,
+					"aliases": ["occhiali", "occhiali da vista"]
+				},
+				{ "id": "a5", "label": "Calzini spaiati", "percent": 8, "aliases": ["calzini", "calze"] },
+				{ "id": "a6", "label": "Portafoglio", "percent": 5, "aliases": ["portafoglio"] }
+			]
+		},
+		{
+			"id": "sv-06",
+			"question": "Cosa metti subito in valigia per una vacanza?",
+			"category": "Viaggi",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Vestiti / Intimo",
+					"percent": 30,
+					"aliases": ["vestiti", "abiti", "magliette", "intimo", "pantaloni"]
+				},
+				{
+					"id": "a2",
+					"label": "Spazzolino e dentifricio",
+					"percent": 21,
+					"aliases": ["spazzolino", "dentifricio", "beauty case"]
+				},
+				{
+					"id": "a3",
+					"label": "Caricabatterie",
+					"percent": 18,
+					"aliases": ["caricabatterie", "caricatore", "cavo"]
+				},
+				{
+					"id": "a4",
+					"label": "Documenti / Passaporto",
+					"percent": 13,
+					"aliases": ["documenti", "passaporto", "carta d'identita"]
+				},
+				{ "id": "a5", "label": "Scarpe", "percent": 9, "aliases": ["scarpe", "sneaker"] },
+				{ "id": "a6", "label": "Pigiama", "percent": 5, "aliases": ["pigiama"] }
+			]
+		},
+		{
+			"id": "sv-07",
+			"question": "Nomina una città italiana famosa nel mondo per il turismo",
+			"category": "Italia",
+			"answers": [
+				{ "id": "a1", "label": "Roma", "percent": 35, "aliases": ["roma"] },
+				{ "id": "a2", "label": "Venezia", "percent": 24, "aliases": ["venezia"] },
+				{ "id": "a3", "label": "Firenze", "percent": 18, "aliases": ["firenze"] },
+				{ "id": "a4", "label": "Milano", "percent": 10, "aliases": ["milano"] },
+				{ "id": "a5", "label": "Napoli", "percent": 7, "aliases": ["napoli"] },
+				{ "id": "a6", "label": "Pisa / Verona", "percent": 4, "aliases": ["pisa", "verona"] }
+			]
+		},
+		{
+			"id": "sv-08",
+			"question": "Quale gusto di gelato ordini più spesso in gelateria?",
+			"category": "Cibo",
+			"answers": [
+				{ "id": "a1", "label": "Pistacchio", "percent": 27, "aliases": ["pistacchio"] },
+				{
+					"id": "a2",
+					"label": "Cioccolato",
+					"percent": 23,
+					"aliases": ["cioccolato", "cioccolato fondente"]
+				},
+				{ "id": "a3", "label": "Nocciola", "percent": 18, "aliases": ["nocciola"] },
+				{ "id": "a4", "label": "Stracciatella", "percent": 13, "aliases": ["stracciatella"] },
+				{
+					"id": "a5",
+					"label": "Fragola / Limone",
+					"percent": 10,
+					"aliases": ["fragola", "limone"]
+				},
+				{
+					"id": "a6",
+					"label": "Fiordilatte / Crema",
+					"percent": 6,
+					"aliases": ["fiordilatte", "fior di latte", "crema", "vaniglia"]
+				}
+			]
+		},
+		{
+			"id": "sv-09",
+			"question": "Cosa fai appena ti svegli la mattina?",
+			"category": "Abitudini",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Spengo la sveglia / Guardo il telefono",
+					"percent": 31,
+					"aliases": ["telefono", "smartphone", "sveglia", "guardo il cellulare"]
+				},
+				{
+					"id": "a2",
+					"label": "Faccio il caffè",
+					"percent": 25,
+					"aliases": ["caffe", "caffè", "bevo il caffe"]
+				},
+				{
+					"id": "a3",
+					"label": "Vado in bagno / Mi lavo la faccia",
+					"percent": 19,
+					"aliases": ["bagno", "lavo la faccia", "lavo i denti", "doccia"]
+				},
+				{
+					"id": "a4",
+					"label": "Faccio colazione",
+					"percent": 13,
+					"aliases": ["colazione", "mangio"]
+				},
+				{
+					"id": "a5",
+					"label": "Apro le tapparelle / finestre",
+					"percent": 6,
+					"aliases": ["finestra", "tapparelle", "apro la finestra"]
+				},
+				{ "id": "a6", "label": "Mi vesto", "percent": 4, "aliases": ["mi vesto", "vestirmi"] }
+			]
+		},
+		{
+			"id": "sv-10",
+			"question": "Nomina qualcosa che trovi nel cassetto della scrivania",
+			"category": "Ufficio & Studio",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Penne e matite",
+					"percent": 34,
+					"aliases": ["penna", "penne", "matita", "matite"]
+				},
+				{
+					"id": "a2",
+					"label": "Post-it / Foglietti",
+					"percent": 19,
+					"aliases": ["post it", "post-it", "fogli", "bloc notes", "quaderno"]
+				},
+				{
+					"id": "a3",
+					"label": "Forbici / Nastro adesivo",
+					"percent": 15,
+					"aliases": ["forbici", "scotch", "nastro adesivo"]
+				},
+				{
+					"id": "a4",
+					"label": "Graffette / Elastici",
+					"percent": 11,
+					"aliases": ["graffette", "fermagli", "elastici"]
+				},
+				{
+					"id": "a5",
+					"label": "Cavi USB / Chiavette",
+					"percent": 10,
+					"aliases": ["cavi", "chiavetta usb", "usb", "caricatore"]
+				},
+				{
+					"id": "a6",
+					"label": "Gomma / Temperino",
+					"percent": 7,
+					"aliases": ["gomma", "temperino", "righello"]
+				}
+			]
+		},
+		{
+			"id": "sv-11",
+			"question": "Quale pizza si ordina di più il sabato sera?",
+			"category": "Cucina",
+			"answers": [
+				{ "id": "a1", "label": "Margherita", "percent": 34, "aliases": ["margherita"] },
+				{
+					"id": "a2",
+					"label": "Diavola",
+					"percent": 22,
+					"aliases": ["diavola", "salame piccante"]
+				},
+				{ "id": "a3", "label": "Capricciosa", "percent": 14, "aliases": ["capricciosa"] },
+				{
+					"id": "a4",
+					"label": "Quattro Formaggi",
+					"percent": 12,
+					"aliases": ["quattro formaggi", "4 formaggi"]
+				},
+				{
+					"id": "a5",
+					"label": "Prosciutto e funghi",
+					"percent": 9,
+					"aliases": ["prosciutto e funghi", "boscaiola"]
+				},
+				{
+					"id": "a6",
+					"label": "Marinara / Bufala",
+					"percent": 6,
+					"aliases": ["marinara", "bufala", "napoli"]
+				}
+			]
+		},
+		{
+			"id": "sv-12",
+			"question": "Nomina un regalo classico di Natale sotto l'albero",
+			"category": "Feste",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Maglione / Sciarpa",
+					"percent": 26,
+					"aliases": ["maglione", "sciarpa", "guanti", "vestiti"]
+				},
+				{ "id": "a2", "label": "Profumo", "percent": 21, "aliases": ["profumo"] },
+				{ "id": "a3", "label": "Libro", "percent": 17, "aliases": ["libro", "libri"] },
+				{
+					"id": "a4",
+					"label": "Giocattolo / Gioco da tavolo",
+					"percent": 14,
+					"aliases": ["giocattolo", "giochi", "lego", "gioco da tavolo"]
+				},
+				{
+					"id": "a5",
+					"label": "Calzini / Pantofole",
+					"percent": 11,
+					"aliases": ["calzini", "pantofole", "pigiama"]
+				},
+				{
+					"id": "a6",
+					"label": "Buono regalo / Cioccolatini",
+					"percent": 8,
+					"aliases": ["buono regalo", "gift card", "cioccolatini", "soldi"]
+				}
+			]
+		},
+		{
+			"id": "sv-13",
+			"question": "Cosa dimentichi più facilmente quando esci di casa?",
+			"category": "Vita Quotidiana",
+			"answers": [
+				{ "id": "a1", "label": "Ombrello", "percent": 28, "aliases": ["ombrello"] },
+				{ "id": "a2", "label": "Chiavi", "percent": 24, "aliases": ["chiavi"] },
+				{ "id": "a3", "label": "Portafoglio", "percent": 18, "aliases": ["portafoglio", "soldi"] },
+				{
+					"id": "a4",
+					"label": "Smartphone",
+					"percent": 13,
+					"aliases": ["telefono", "cellulare", "smartphone"]
+				},
+				{ "id": "a5", "label": "Occhiali da sole / vista", "percent": 9, "aliases": ["occhiali"] },
+				{
+					"id": "a6",
+					"label": "Borsa della spesa / Auricolari",
+					"percent": 5,
+					"aliases": ["auricolari", "cuffie", "borsa", "busta"]
+				}
+			]
+		},
+		{
+			"id": "sv-14",
+			"question": "Nomina un animale domestico molto comune",
+			"category": "Animali",
+			"answers": [
+				{ "id": "a1", "label": "Cane", "percent": 40, "aliases": ["cane"] },
+				{ "id": "a2", "label": "Gatto", "percent": 34, "aliases": ["gatto"] },
+				{ "id": "a3", "label": "Pesce rosso", "percent": 9, "aliases": ["pesce", "pesce rosso"] },
+				{
+					"id": "a4",
+					"label": "Canarino / Pappagallino",
+					"percent": 7,
+					"aliases": ["uccellino", "canarino", "pappagallo"]
+				},
+				{ "id": "a5", "label": "Criceto", "percent": 5, "aliases": ["criceto", "coniglio"] },
+				{ "id": "a6", "label": "Tartaruga", "percent": 3, "aliases": ["tartaruga"] }
+			]
+		},
+		{
+			"id": "sv-15",
+			"question": "Quale bevanda ordini più spesso all'aperitivo?",
+			"category": "Mixology",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Spritz",
+					"percent": 38,
+					"aliases": ["spritz", "aperol spritz", "campari spritz"]
+				},
+				{ "id": "a2", "label": "Birra", "percent": 20, "aliases": ["birra"] },
+				{
+					"id": "a3",
+					"label": "Vino / Prosecco",
+					"percent": 16,
+					"aliases": ["prosecco", "vino", "vino bianco"]
+				},
+				{ "id": "a4", "label": "Negroni", "percent": 11, "aliases": ["negroni", "americano"] },
+				{
+					"id": "a5",
+					"label": "Analcolico / Crodino",
+					"percent": 8,
+					"aliases": ["analcolico", "crodino", "sanbitter"]
+				},
+				{
+					"id": "a6",
+					"label": "Gin Tonic / Hugo",
+					"percent": 5,
+					"aliases": ["gin tonic", "hugo", "mojito"]
+				}
+			]
+		},
+		{
+			"id": "sv-16",
+			"question": "Nomina qualcosa che fa rumore durante la notte in casa",
+			"category": "Casa",
+			"answers": [
+				{ "id": "a1", "label": "Frigorifero", "percent": 29, "aliases": ["frigorifero", "frigo"] },
+				{
+					"id": "a2",
+					"label": "Rubinetto che gocciola",
+					"percent": 20,
+					"aliases": ["rubinetto", "goccia", "acqua"]
+				},
+				{
+					"id": "a3",
+					"label": "Vento / Finestre",
+					"percent": 16,
+					"aliases": ["vento", "finestra", "tapparella", "persiane"]
+				},
+				{
+					"id": "a4",
+					"label": "Caldaia / Termosifoni",
+					"percent": 14,
+					"aliases": ["termosifone", "caldaia", "tubi"]
+				},
+				{
+					"id": "a5",
+					"label": "Gatto / Cane",
+					"percent": 10,
+					"aliases": ["gatto", "cane", "animale"]
+				},
+				{
+					"id": "a6",
+					"label": "Orologio a muro / Vicini",
+					"percent": 8,
+					"aliases": ["orologio", "vicini", "ascensore"]
+				}
+			]
+		},
+		{
+			"id": "sv-17",
+			"question": "Qual è il frutto più presente nel cestino della frutta?",
+			"category": "Cibo",
+			"answers": [
+				{ "id": "a1", "label": "Mela", "percent": 31, "aliases": ["mela", "mele"] },
+				{ "id": "a2", "label": "Banana", "percent": 25, "aliases": ["banana", "banane"] },
+				{
+					"id": "a3",
+					"label": "Arancia / Mandarino",
+					"percent": 18,
+					"aliases": ["arancia", "arance", "mandarino"]
+				},
+				{ "id": "a4", "label": "Pera", "percent": 10, "aliases": ["pera", "pere"] },
+				{ "id": "a5", "label": "Limone", "percent": 8, "aliases": ["limone", "limoni"] },
+				{ "id": "a6", "label": "Kiwi / Pesca", "percent": 5, "aliases": ["kiwi", "pesca", "uva"] }
+			]
+		},
+		{
+			"id": "sv-18",
+			"question": "Nomina uno sport che guardi volentieri in TV",
+			"category": "Sport",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Calcio",
+					"percent": 39,
+					"aliases": ["calcio", "champions", "serie a"]
+				},
+				{
+					"id": "a2",
+					"label": "Formula 1",
+					"percent": 20,
+					"aliases": ["formula 1", "f1", "motori"]
+				},
+				{ "id": "a3", "label": "Tennis", "percent": 15, "aliases": ["tennis"] },
+				{ "id": "a4", "label": "MotoGP", "percent": 10, "aliases": ["motogp", "moto"] },
+				{
+					"id": "a5",
+					"label": "Basket",
+					"percent": 8,
+					"aliases": ["basket", "pallacanestro", "nba"]
+				},
+				{
+					"id": "a6",
+					"label": "Pallavolo / Ciclismo",
+					"percent": 6,
+					"aliases": ["pallavolo", "volley", "ciclismo", "sci"]
+				}
+			]
+		},
+		{
+			"id": "sv-19",
+			"question": "Cosa metti nel frigorifero appena torni dalla spesa?",
+			"category": "Cucina",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Latte e yogurt",
+					"percent": 28,
+					"aliases": ["latte", "yogurt", "latticini"]
+				},
+				{
+					"id": "a2",
+					"label": "Formaggi e salumi",
+					"percent": 23,
+					"aliases": ["formaggio", "mozzarella", "prosciutto", "salumi"]
+				},
+				{
+					"id": "a3",
+					"label": "Verdura e frutta",
+					"percent": 19,
+					"aliases": ["verdura", "insalata", "frutta"]
+				},
+				{ "id": "a4", "label": "Uova", "percent": 12, "aliases": ["uova"] },
+				{
+					"id": "a5",
+					"label": "Carne o pesce",
+					"percent": 9,
+					"aliases": ["carne", "pesce", "pollo"]
+				},
+				{
+					"id": "a6",
+					"label": "Acqua / Bibite",
+					"percent": 6,
+					"aliases": ["acqua", "bibite", "birra", "burro"]
+				}
+			]
+		},
+		{
+			"id": "sv-20",
+			"question": "Nomina qualcosa che fai durante un lungo viaggio in treno",
+			"category": "Viaggi",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Ascolto musica / Podcast",
+					"percent": 27,
+					"aliases": ["musica", "ascolto musica", "podcast", "cuffie"]
+				},
+				{
+					"id": "a2",
+					"label": "Leggo un libro",
+					"percent": 23,
+					"aliases": ["leggo", "libro", "leggere"]
+				},
+				{
+					"id": "a3",
+					"label": "Guardo serie / film sul telefono",
+					"percent": 19,
+					"aliases": ["film", "serie tv", "telefono", "netflix"]
+				},
+				{
+					"id": "a4",
+					"label": "Dormo",
+					"percent": 15,
+					"aliases": ["dormo", "dormire", "pisolino"]
+				},
+				{
+					"id": "a5",
+					"label": "Guardo dal finestrino",
+					"percent": 8,
+					"aliases": ["finestrino", "paesaggio", "guardo fuori"]
+				},
+				{
+					"id": "a6",
+					"label": "Lavoro al PC / Gioco",
+					"percent": 5,
+					"aliases": ["lavoro", "computer", "gioco", "cruciverba"]
+				}
+			]
+		},
+		{
+			"id": "sv-21",
+			"question": "Quale strumento musicale vorresti saper suonare?",
+			"category": "Musica",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Pianoforte",
+					"percent": 33,
+					"aliases": ["piano", "pianoforte", "tastiera"]
+				},
+				{
+					"id": "a2",
+					"label": "Chitarra",
+					"percent": 30,
+					"aliases": ["chitarra", "chitarra elettrica"]
+				},
+				{ "id": "a3", "label": "Batteria", "percent": 13, "aliases": ["batteria"] },
+				{ "id": "a4", "label": "Violino", "percent": 10, "aliases": ["violino"] },
+				{ "id": "a5", "label": "Sassofono", "percent": 7, "aliases": ["sax", "sassofono"] },
+				{
+					"id": "a6",
+					"label": "Basso / Tromba",
+					"percent": 4,
+					"aliases": ["basso", "tromba", "flauto"]
+				}
+			]
+		},
+		{
+			"id": "sv-22",
+			"question": "Nomina una cosa che compri sempre al cinema",
+			"category": "Tempo Libero",
+			"answers": [
+				{ "id": "a1", "label": "Popcorn", "percent": 46, "aliases": ["popcorn", "pop corn"] },
+				{
+					"id": "a2",
+					"label": "Bibita / Coca-Cola",
+					"percent": 22,
+					"aliases": ["cola", "coca cola", "bibita", "aranciata"]
+				},
+				{ "id": "a3", "label": "Acqua", "percent": 11, "aliases": ["acqua", "bottiglietta"] },
+				{ "id": "a4", "label": "Nachos", "percent": 8, "aliases": ["nachos", "patatine"] },
+				{
+					"id": "a5",
+					"label": "Caramelle / Cioccolatini",
+					"percent": 7,
+					"aliases": ["caramelle", "m&ms", "cioccolatini", "gommose"]
+				},
+				{ "id": "a6", "label": "Biglietto", "percent": 4, "aliases": ["biglietto"] }
+			]
+		},
+		{
+			"id": "sv-23",
+			"question": "Qual è la prima cosa che cerchi quando entri in un hotel?",
+			"category": "Viaggi",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Password del Wi-Fi",
+					"percent": 30,
+					"aliases": ["wifi", "wi-fi", "internet", "password"]
+				},
+				{ "id": "a2", "label": "Bagno / Doccia", "percent": 24, "aliases": ["bagno", "doccia"] },
+				{ "id": "a3", "label": "Letto / Cuscini", "percent": 19, "aliases": ["letto", "cuscini"] },
+				{
+					"id": "a4",
+					"label": "Vista dalla finestra / Balcone",
+					"percent": 11,
+					"aliases": ["vista", "finestra", "balcone"]
+				},
+				{
+					"id": "a5",
+					"label": "Presa della corrente vicino al letto",
+					"percent": 8,
+					"aliases": ["presa", "corrente", "spina"]
+				},
+				{
+					"id": "a6",
+					"label": "Aria condizionata / Frigo bar",
+					"percent": 5,
+					"aliases": ["aria condizionata", "frigobar", "tv"]
+				}
+			]
+		},
+		{
+			"id": "sv-24",
+			"question": "Nomina un ingrediente base di un dolce fatto in casa",
+			"category": "Cucina",
+			"answers": [
+				{ "id": "a1", "label": "Farina", "percent": 28, "aliases": ["farina"] },
+				{ "id": "a2", "label": "Zucchero", "percent": 24, "aliases": ["zucchero"] },
+				{ "id": "a3", "label": "Uova", "percent": 21, "aliases": ["uova", "uovo"] },
+				{ "id": "a4", "label": "Burro", "percent": 12, "aliases": ["burro", "olio"] },
+				{ "id": "a5", "label": "Latte", "percent": 7, "aliases": ["latte"] },
+				{
+					"id": "a6",
+					"label": "Lievito / Cioccolato",
+					"percent": 6,
+					"aliases": ["lievito", "cioccolato", "cacao"]
+				}
+			]
+		},
+		{
+			"id": "sv-25",
+			"question": "Cosa metti nello zaino per una gita in montagna?",
+			"category": "Natura",
+			"answers": [
+				{
+					"id": "a1",
+					"label": "Acqua / Borraccia",
+					"percent": 30,
+					"aliases": ["acqua", "borraccia"]
+				},
+				{
+					"id": "a2",
+					"label": "Giacca a vento / K-way",
+					"percent": 22,
+					"aliases": ["giacca", "kway", "k-way", "felpa", "antivento"]
+				},
+				{
+					"id": "a3",
+					"label": "Panini / Snack",
+					"percent": 20,
+					"aliases": ["panini", "cibo", "cioccolato", "frutta secca", "snack"]
+				},
+				{
+					"id": "a4",
+					"label": "Cerotti / Kit pronto soccorso",
+					"percent": 11,
+					"aliases": ["cerotti", "pronto soccorso", "kit medico"]
+				},
+				{
+					"id": "a5",
+					"label": "Occhiali da sole / Crema",
+					"percent": 8,
+					"aliases": ["occhiali", "crema solare", "cappello"]
+				},
+				{
+					"id": "a6",
+					"label": "Mappa / Power bank",
+					"percent": 6,
+					"aliases": ["mappa", "bussola", "powerbank", "torcia"]
+				}
+			]
+		},
+		{
+			"id": "sv-26",
+			"question": "Nomina una lingua straniera più studiata in Italia",
+			"category": "Cultura",
+			"answers": [
+				{ "id": "a1", "label": "Inglese", "percent": 48, "aliases": ["inglese"] },
+				{ "id": "a2", "label": "Spagnolo", "percent": 20, "aliases": ["spagnolo"] },
+				{ "id": "a3", "label": "Francese", "percent": 16, "aliases": ["francese"] },
+				{ "id": "a4", "label": "Tedesco", "percent": 9, "aliases": ["tedesco"] },
+				{
+					"id": "a5",
+					"label": "Cinese / Giapponese",
+					"percent": 4,
+					"aliases": ["cinese", "giapponese", "portoghese"]
+				}
+			]
+		},
+		{
+			"id": "sv-27",
+			"question": "Quale festa o ricorrenza dell'anno preferisci?",
+			"category": "Feste",
+			"answers": [
+				{ "id": "a1", "label": "Natale", "percent": 42, "aliases": ["natale"] },
+				{ "id": "a2", "label": "Compleanno", "percent": 19, "aliases": ["compleanno"] },
+				{ "id": "a3", "label": "Capodanno", "percent": 14, "aliases": ["capodanno"] },
+				{ "id": "a4", "label": "Ferragosto / Estate", "percent": 10, "aliases": ["ferragosto"] },
+				{ "id": "a5", "label": "Pasqua", "percent": 8, "aliases": ["pasqua"] },
+				{
+					"id": "a6",
+					"label": "Carnevale / Halloween",
+					"percent": 5,
+					"aliases": ["carnevale", "halloween"]
+				}
+			]
+		},
+		{
+			"id": "sv-28",
+			"question": "Nomina un elettrodomestico senza cui non potresti vivere",
+			"category": "Casa",
+			"answers": [
+				{ "id": "a1", "label": "Frigorifero", "percent": 31, "aliases": ["frigo", "frigorifero"] },
+				{ "id": "a2", "label": "Lavatrice", "percent": 27, "aliases": ["lavatrice"] },
+				{
+					"id": "a3",
+					"label": "Macchina del caffè",
+					"percent": 15,
+					"aliases": ["macchina del caffe", "caffettiera"]
+				},
+				{ "id": "a4", "label": "Lavastoviglie", "percent": 11, "aliases": ["lavastoviglie"] },
+				{
+					"id": "a5",
+					"label": "Forno / Microonde",
+					"percent": 8,
+					"aliases": ["forno", "microonde", "friggitrice ad aria"]
+				},
+				{
+					"id": "a6",
+					"label": "Aspirapolvere / Condizionatore",
+					"percent": 6,
+					"aliases": ["aspirapolvere", "condizionatore", "phon"]
+				}
+			]
+		},
+		{
+			"id": "sv-29",
+			"question": "Qual è il gioco da tavolo o di carte più classico in famiglia?",
+			"category": "Giochi",
+			"answers": [
+				{ "id": "a1", "label": "Tombola", "percent": 28, "aliases": ["tombola"] },
+				{ "id": "a2", "label": "Monopoli", "percent": 24, "aliases": ["monopoli", "monopoly"] },
+				{
+					"id": "a3",
+					"label": "Scopa / Briscola",
+					"percent": 18,
+					"aliases": ["scopa", "briscola", "carte"]
+				},
+				{ "id": "a4", "label": "Risiko", "percent": 12, "aliases": ["risiko"] },
+				{ "id": "a5", "label": "Uno", "percent": 9, "aliases": ["uno"] },
+				{
+					"id": "a6",
+					"label": "Scarabeo / Mercante in fiera",
+					"percent": 6,
+					"aliases": ["scarabeo", "mercante in fiera", "cluedo"]
+				}
+			]
+		},
+		{
+			"id": "sv-30",
+			"question": "Nomina qualcosa di colore giallo che trovi in cucina",
+			"category": "Casa & Cucina",
+			"answers": [
+				{ "id": "a1", "label": "Limone", "percent": 34, "aliases": ["limone", "limoni"] },
+				{ "id": "a2", "label": "Banana", "percent": 24, "aliases": ["banana", "banane"] },
+				{ "id": "a3", "label": "Spugna per i piatti", "percent": 14, "aliases": ["spugna"] },
+				{
+					"id": "a4",
+					"label": "Burro / Olio",
+					"percent": 11,
+					"aliases": ["burro", "olio", "mais", "polenta"]
+				},
+				{
+					"id": "a5",
+					"label": "Peperone giallo",
+					"percent": 8,
+					"aliases": ["peperone", "peperone giallo"]
+				},
+				{
+					"id": "a6",
+					"label": "Pasta / Tuorlo d'uovo",
+					"percent": 6,
+					"aliases": ["pasta", "uovo", "tuorlo", "senape"]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"modes": [
+		{
+			"id": "marathon",
+			"title": "Maratona",
+			"badge": "Classica",
+			"description": "Parti dal livello 1: la velocità di caduta aumenta progressivamente ogni 8 righe.",
+			"startLevel": 1,
+			"targetLines": null,
+			"scoreMultiplier": 1
+		}
+	],
+	"gravityMsByLevel": [
+		780, 680, 580, 490, 410, 340, 280, 230, 185, 150, 120, 96, 78, 64, 52, 43, 36, 30, 25, 20
+	]
+}

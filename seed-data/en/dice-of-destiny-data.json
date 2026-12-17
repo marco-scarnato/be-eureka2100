@@ -1,0 +1,765 @@
+{
+	"maxRounds": 25,
+	"baseRerollsPerRound": 3,
+	"baseDraftRerollsPerRound": 1,
+	"hands": [
+		{
+			"id": "five-of-a-kind",
+			"label": "Destiny",
+			"shortRule": "5 of a kind",
+			"baseBones": 140,
+			"baseMult": 9
+		},
+		{
+			"id": "four-of-a-kind",
+			"label": "Four of a Kind",
+			"shortRule": "4 matching dice",
+			"baseBones": 95,
+			"baseMult": 6.5
+		},
+		{
+			"id": "large-straight",
+			"label": "Large Straight",
+			"shortRule": "5 consecutive values (1–5 or 2–6)",
+			"baseBones": 75,
+			"baseMult": 5.5
+		},
+		{
+			"id": "full-house",
+			"label": "Full House",
+			"shortRule": "3 of a kind + a pair",
+			"baseBones": 60,
+			"baseMult": 4.5
+		},
+		{
+			"id": "small-straight",
+			"label": "Small Straight",
+			"shortRule": "4 consecutive values",
+			"baseBones": 45,
+			"baseMult": 3.5
+		},
+		{
+			"id": "three-of-a-kind",
+			"label": "Three of a Kind",
+			"shortRule": "3 matching dice",
+			"baseBones": 35,
+			"baseMult": 3
+		},
+		{
+			"id": "two-pair",
+			"label": "Two Pair",
+			"shortRule": "2 distinct pairs",
+			"baseBones": 25,
+			"baseMult": 2.5
+		},
+		{
+			"id": "pair",
+			"label": "Pair",
+			"shortRule": "2 matching dice",
+			"baseBones": 15,
+			"baseMult": 2
+		},
+		{
+			"id": "high-die",
+			"label": "High Die",
+			"shortRule": "No combo (highest die counts)",
+			"baseBones": 10,
+			"baseMult": 1
+		}
+	],
+	"rounds": [
+		{
+			"round": 1,
+			"targetScore": 200,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 2,
+			"targetScore": 360,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 3,
+			"targetScore": 580,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 4,
+			"targetScore": 860,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 5,
+			"targetScore": 1220,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 6,
+			"targetScore": 1680,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 7,
+			"targetScore": 2250,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 8,
+			"targetScore": 2950,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 9,
+			"targetScore": 3800,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 10,
+			"targetScore": 4850,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 11,
+			"targetScore": 6100,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 12,
+			"targetScore": 7600,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 13,
+			"targetScore": 9400,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 14,
+			"targetScore": 11500,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 15,
+			"targetScore": 14000,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 16,
+			"targetScore": 17000,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 17,
+			"targetScore": 20500,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 18,
+			"targetScore": 24600,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 19,
+			"targetScore": 29400,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 20,
+			"targetScore": 35000,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 21,
+			"targetScore": 41500,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 22,
+			"targetScore": 49000,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 23,
+			"targetScore": 57800,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 24,
+			"targetScore": 68000,
+			"hands": 3,
+			"baseRerolls": 3
+		},
+		{
+			"round": 25,
+			"targetScore": 80000,
+			"hands": 3,
+			"baseRerolls": 3
+		}
+	],
+	"skulls": [
+		{
+			"id": "bone-talon",
+			"name": "Ivory Skull",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+12 Bones on every hand played.",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"addBones": 12
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-twin",
+			"name": "Twin Skull",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+24 Bones when you play Pair or Two Pair.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["pair", "two-pair"]
+			},
+			"effect": {
+				"addBones": 24
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-trinity",
+			"name": "Trinity Skull",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+55 Bones when you play Three of a Kind, Full House, Four of a Kind, or Destiny.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["three-of-a-kind", "full-house", "four-of-a-kind", "five-of-a-kind"]
+			},
+			"effect": {
+				"addBones": 55
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-ladder",
+			"name": "Ladder Skull",
+			"family": "bones",
+			"rarity": "rare",
+			"description": "+80 Bones when you play Small Straight or Large Straight.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["small-straight", "large-straight"]
+			},
+			"effect": {
+				"addBones": 80
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-blind",
+			"name": "Blind Blue Skull",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+25 Bones if you play the hand with zero rerolls used this turn.",
+			"trigger": {
+				"kind": "no-rerolls-used"
+			},
+			"effect": {
+				"addBones": 25
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-crown-six",
+			"name": "Crown of Sixes",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+12 Bones for every die showing 6 in the roll.",
+			"trigger": {
+				"kind": "per-die-value",
+				"value": 6
+			},
+			"effect": {
+				"perMatchBones": 12
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-even-tide",
+			"name": "Even Tide Skull",
+			"family": "bones",
+			"rarity": "common",
+			"description": "+8 Bones for every even die (2, 4, or 6) in the roll.",
+			"trigger": {
+				"kind": "per-even-die"
+			},
+			"effect": {
+				"perMatchBones": 8
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-heavy-hand",
+			"name": "Colossus Skull",
+			"family": "bones",
+			"rarity": "rare",
+			"description": "+70 Bones if the sum of all 5 dice is at least 20.",
+			"trigger": {
+				"kind": "sum-at-least",
+				"threshold": 20
+			},
+			"effect": {
+				"addBones": 70
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "bone-low-ash",
+			"name": "Ash Skull",
+			"family": "bones",
+			"rarity": "rare",
+			"description": "+75 Bones if the sum of all 5 dice is 14 or lower.",
+			"trigger": {
+				"kind": "sum-at-most",
+				"threshold": 14
+			},
+			"effect": {
+				"addBones": 75
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-spark",
+			"name": "Scarlet Skull",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+1 Mult on every hand played.",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"addMult": 1
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-duet",
+			"name": "Duet Skull",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+2 Mult when you play Pair or Two Pair.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["pair", "two-pair"]
+			},
+			"effect": {
+				"addMult": 2
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-trio",
+			"name": "Trio Skull",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+3 Mult when you play Three of a Kind, Full House, Four of a Kind, or Destiny.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["three-of-a-kind", "full-house", "four-of-a-kind", "five-of-a-kind"]
+			},
+			"effect": {
+				"addMult": 3
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-blind",
+			"name": "Blind Red Skull",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "+2 Mult if you play the hand without using rerolls this turn.",
+			"trigger": {
+				"kind": "no-rerolls-used"
+			},
+			"effect": {
+				"addMult": 2
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-royal",
+			"name": "Royal Skull",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1.65 Mult when you play Full House, Four of a Kind, or Destiny.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["full-house", "four-of-a-kind", "five-of-a-kind"]
+			},
+			"effect": {
+				"mulMult": 1.65
+			},
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-straight",
+			"name": "March Skull",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1.65 Mult when you play Small Straight or Large Straight.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["small-straight", "large-straight"]
+			},
+			"effect": {
+				"mulMult": 1.65
+			},
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-last-stand",
+			"name": "Last Breath Skull",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1.75 Mult on the final hand remaining in the round.",
+			"trigger": {
+				"kind": "last-hand-of-round"
+			},
+			"effect": {
+				"mulMult": 1.75
+			},
+			"minRound": 4,
+			"maxStacks": 1
+		},
+		{
+			"id": "fury-parity",
+			"name": "Symmetry Skull",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1.32 Mult if at least 4 of 5 dice are even.",
+			"trigger": {
+				"kind": "at-least-4-even"
+			},
+			"effect": {
+				"mulMult": 1.32
+			},
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-odd-blood",
+			"name": "Odd Blood Skull",
+			"family": "fury",
+			"rarity": "rare",
+			"description": "×1.32 Mult if at least 4 of 5 dice are odd.",
+			"trigger": {
+				"kind": "at-least-4-odd"
+			},
+			"effect": {
+				"mulMult": 1.32
+			},
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fury-oracle-blind",
+			"name": "Audacity Skull",
+			"family": "fury",
+			"rarity": "epic",
+			"description": "×1.4 Mult if you play the hand without using rerolls this turn.",
+			"trigger": {
+				"kind": "no-rerolls-used"
+			},
+			"effect": {
+				"mulMult": 1.4
+			},
+			"minRound": 7,
+			"maxStacks": 1
+		},
+		{
+			"id": "fury-six-fire",
+			"name": "Flame Skull",
+			"family": "fury",
+			"rarity": "common",
+			"description": "+1 Mult for every die showing 6 in the roll.",
+			"trigger": {
+				"kind": "per-die-value",
+				"value": 6
+			},
+			"effect": {
+				"perMatchMult": 1
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "eclipse-pact",
+			"name": "Eclipse Skull",
+			"family": "eclipse",
+			"rarity": "common",
+			"description": "+12 Bones and +1 Mult on every hand played.",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"addBones": 12,
+				"addMult": 1
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "eclipse-pair-growth",
+			"name": "Echo Skull",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "+15 Bones and permanently gain +12 Bones whenever you play Pair or Two Pair.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["pair", "two-pair"]
+			},
+			"effect": {
+				"addBones": 15,
+				"scaleAddBones": 12
+			},
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-trio-growth",
+			"name": "Spiral Skull",
+			"family": "eclipse",
+			"rarity": "epic",
+			"description": "+1 Mult and permanently gain +1.2 Mult whenever you play Three of a Kind or higher.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": [
+					"three-of-a-kind",
+					"small-straight",
+					"full-house",
+					"large-straight",
+					"four-of-a-kind",
+					"five-of-a-kind"
+				]
+			},
+			"effect": {
+				"addMult": 1,
+				"scaleAddMult": 1.2
+			},
+			"minRound": 4,
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-blind-growth",
+			"name": "Silence Skull",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "+8 Bones and permanently gain +5 Bones whenever you play without rerolls.",
+			"trigger": {
+				"kind": "no-rerolls-used"
+			},
+			"effect": {
+				"addBones": 8,
+				"scaleAddBones": 5
+			},
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-legion",
+			"name": "Legion Skull",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "+10 Bones for every Skull in your collection.",
+			"trigger": {
+				"kind": "per-owned-skull"
+			},
+			"effect": {
+				"perMatchBones": 10
+			},
+			"minRound": 6,
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-crimson-resonance",
+			"name": "Resonance Skull",
+			"family": "eclipse",
+			"rarity": "epic",
+			"description": "×1.12 Mult multiplied per Fury (Red) Skull you own.",
+			"trigger": {
+				"kind": "per-family-skull",
+				"family": "fury"
+			},
+			"effect": {
+				"perMatchMulMult": 0.12
+			},
+			"minRound": 8,
+			"maxStacks": 1
+		},
+		{
+			"id": "eclipse-tome-pairs",
+			"name": "Tome of Pairs",
+			"family": "eclipse",
+			"rarity": "common",
+			"description": "Upgrades Pair and Two Pair for the entire run (+20 Base, +2 Mult).",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"upgradeHands": {
+					"handIds": ["pair", "two-pair"],
+					"addBones": 20,
+					"addMult": 2
+				}
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "eclipse-tome-high",
+			"name": "Tome of Crowns",
+			"family": "eclipse",
+			"rarity": "rare",
+			"description": "Upgrades Three of a Kind, Full House, Four of a Kind, and Destiny (+32 Base, +2 Mult).",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"upgradeHands": {
+					"handIds": ["three-of-a-kind", "full-house", "four-of-a-kind", "five-of-a-kind"],
+					"addBones": 32,
+					"addMult": 2
+				}
+			},
+			"minRound": 4,
+			"maxStacks": 2
+		},
+		{
+			"id": "fate-wind",
+			"name": "Wind Skull",
+			"family": "fate",
+			"rarity": "common",
+			"description": "+1 Reroll available at the start of every round.",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"passiveRoundRerolls": 1
+			},
+			"maxStacks": 2
+		},
+		{
+			"id": "fate-tempest",
+			"name": "Tempest Skull",
+			"family": "fate",
+			"rarity": "epic",
+			"description": "+2 Rerolls available at the start of every round.",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"passiveRoundRerolls": 2
+			},
+			"minRound": 8,
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-spare-pair",
+			"name": "Return Skull",
+			"family": "fate",
+			"rarity": "rare",
+			"description": "Gain +1 Reroll and ×1.2 Mult when you play Two Pair.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["two-pair"]
+			},
+			"effect": {
+				"grantRerolls": 1,
+				"mulMult": 1.2
+			},
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-spare-straight",
+			"name": "Pathfinder Skull",
+			"family": "fate",
+			"rarity": "rare",
+			"description": "Gain +1 Reroll and +2 Mult when you play Small or Large Straight.",
+			"trigger": {
+				"kind": "hand-in",
+				"handIds": ["small-straight", "large-straight"]
+			},
+			"effect": {
+				"grantRerolls": 1,
+				"addMult": 2
+			},
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-hoard",
+			"name": "Miser Skull",
+			"family": "fate",
+			"rarity": "common",
+			"description": "+5 Bones and +0.15 Mult per unspent Reroll when playing the hand.",
+			"trigger": {
+				"kind": "per-unused-reroll"
+			},
+			"effect": {
+				"perMatchBones": 5,
+				"perMatchMult": 0.15
+			},
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-altar-prism",
+			"name": "Altar Skull",
+			"family": "fate",
+			"rarity": "common",
+			"description": "+10 Bones always and +1 extra Draft Reroll at the Altar after every round.",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"addBones": 10,
+				"passiveDraftRerolls": 1
+			},
+			"maxStacks": 1
+		},
+		{
+			"id": "fate-hourglass",
+			"name": "Hourglass of Fate",
+			"family": "fate",
+			"rarity": "epic",
+			"description": "+1 Hand and +1 extra Reroll in rounds 21 through 25.",
+			"trigger": {
+				"kind": "always"
+			},
+			"effect": {
+				"passiveExtraBossHands": 1
+			},
+			"minRound": 8,
+			"maxStacks": 1
+		}
+	]
+}

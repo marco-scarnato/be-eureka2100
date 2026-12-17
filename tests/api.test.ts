@@ -287,26 +287,28 @@ function createInMemoryRepos() {
 
 	const dailyStore = new Map<string, DailyChallengeRecord>();
 	const dailyRepo: DailyChallengeRepository = {
-		async getOrCreateForDate(dateKey: string) {
+		async getOrCreateForDate(dateKey: string, lang: 'it' | 'en' = 'it') {
 			const challengeNumber = getDailyChallengeNumber(dateKey);
 			return DAILY_GAME_IDS.map((gameId) => {
-				const key = `${dateKey}:${gameId}`;
+				const key = `${dateKey}:${gameId}:${lang}`;
 				let existing = dailyStore.get(key);
 				if (!existing) {
 					existing = {
 						dateKey,
 						gameId,
+						lang,
 						challengeNumber,
 						seed: defaultDailySeed(gameId, dateKey),
-						overrideKey: null
+						overrideKey: null,
+						pinnedItemKeys: null
 					};
 					dailyStore.set(key, existing);
 				}
 				return existing;
 			});
 		},
-		async getOrCreateForGame(dateKey: string, gameId: DailyGameId) {
-			const list = await this.getOrCreateForDate(dateKey);
+		async getOrCreateForGame(dateKey: string, gameId: DailyGameId, lang: 'it' | 'en' = 'it') {
+			const list = await this.getOrCreateForDate(dateKey, lang);
 			return list.find((r) => r.gameId === gameId)!;
 		}
 	};

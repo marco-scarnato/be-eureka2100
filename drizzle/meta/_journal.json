@@ -43,6 +43,13 @@
       "when": 1797287393167,
       "tag": "0005_dazzling_komodo",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797466370230,
+      "tag": "0006_round_metal_master",
+      "breakpoints": true
     }
   ]
 }

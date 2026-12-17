@@ -1,0 +1,1036 @@
+{
+	"puzzles": [
+		{
+			"id": "cm-01",
+			"title": "Chiusura di Donna",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "3q1rk1/5pbp/5Qp1/8/8/2B5/5PPP/6K1 w - - 0 1",
+			"theme": "Matto diretto di Donna",
+			"explanation": "Il Bianco chiude immediatamente la partita con Dxg7#.",
+			"solution": [
+				{
+					"from": "f6",
+					"to": "g7",
+					"sanIt": "Dxg7#"
+				}
+			]
+		},
+		{
+			"id": "cm-02",
+			"title": "Chiusura di Torre",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "8/3Np2R/4k3/2R2N2/8/8/8/K7 w - - 0 1",
+			"theme": "Matto diretto di Torre",
+			"explanation": "Il Bianco chiude immediatamente la partita con Txe7#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "e7",
+					"sanIt": "Txe7#"
+				}
+			]
+		},
+		{
+			"id": "cm-03",
+			"title": "Chiusura di Pedone",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "2r2r1k/2q1p2p/p2pbPp1/1p6/3B2PP/8/PPPQN3/1K1R3R w - - 0 1",
+			"theme": "Matto diretto di Pedone",
+			"explanation": "Il Bianco chiude immediatamente la partita con f7#.",
+			"solution": [
+				{
+					"from": "f6",
+					"to": "f7",
+					"sanIt": "f7#"
+				}
+			]
+		},
+		{
+			"id": "cm-04",
+			"title": "Chiusura di Torre",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "2r2rk1/p1qn1p2/1p2p3/8/4P3/1P3P2/PBP1Q1P1/2K4R w - - 0 1",
+			"theme": "Matto diretto di Torre",
+			"explanation": "Il Bianco chiude immediatamente la partita con Th8#.",
+			"solution": [
+				{
+					"from": "h1",
+					"to": "h8",
+					"sanIt": "Th8#"
+				}
+			]
+		},
+		{
+			"id": "cm-05",
+			"title": "Chiusura di Cavallo",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "6k1/6np/6N1/5N2/8/8/7P/7K w - - 0 1",
+			"theme": "Matto diretto di Cavallo",
+			"explanation": "Il Bianco chiude immediatamente la partita con Ch6#.",
+			"solution": [
+				{
+					"from": "f5",
+					"to": "h6",
+					"sanIt": "Ch6#"
+				}
+			]
+		},
+		{
+			"id": "cm-06",
+			"title": "Chiusura di Torre",
+			"difficulty": "easy",
+			"mateIn": 1,
+			"sideToMove": "w",
+			"fen": "r2r1k2/1p4RR/p1b1pP2/2n5/8/2Np4/PP4PP/6K1 w - - 0 1",
+			"theme": "Matto diretto di Torre",
+			"explanation": "Il Bianco chiude immediatamente la partita con Th8#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "h8",
+					"sanIt": "Th8#"
+				}
+			]
+		},
+		{
+			"id": "cm-07",
+			"title": "Manovra di Cavallo",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "3N4/kpK5/PN6/1P6/8/8/8/8 w - - 0 1",
+			"theme": "Tattica di Cavallo",
+			"explanation": "Il Bianco apre la combinazione con Cc8+ e forza lo scacco matto di Pedone con axb7#.",
+			"solution": [
+				{
+					"from": "b6",
+					"to": "c8",
+					"sanIt": "Cc8+"
+				},
+				{
+					"from": "a7",
+					"to": "a8",
+					"sanIt": "Ra8"
+				},
+				{
+					"from": "a6",
+					"to": "b7",
+					"sanIt": "axb7#"
+				}
+			]
+		},
+		{
+			"id": "cm-08",
+			"title": "Manovra di Cavallo",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "r6R/ppkb2r1/1nqN4/6p1/3Q4/1P3P2/1PP3P1/2KR4 w - - 0 1",
+			"theme": "Tattica di Cavallo",
+			"explanation": "Il Bianco apre la combinazione con Cb5+ e forza lo scacco matto di Donna con Dd6#.",
+			"solution": [
+				{
+					"from": "d6",
+					"to": "b5",
+					"sanIt": "Cb5+"
+				},
+				{
+					"from": "c6",
+					"to": "b5",
+					"sanIt": "Dxb5"
+				},
+				{
+					"from": "d4",
+					"to": "d6",
+					"sanIt": "Dd6#"
+				}
+			]
+		},
+		{
+			"id": "cm-09",
+			"title": "Sacrificio di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "rkbb4/1p3R2/pn1N4/4p1qP/8/2Q5/PPP3P1/7K w - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dxc8+ e forza lo scacco matto di Donna con Dxb7#.",
+			"solution": [
+				{
+					"from": "c3",
+					"to": "c8",
+					"sanIt": "Dxc8+"
+				},
+				{
+					"from": "b8",
+					"to": "a7",
+					"sanIt": "Ra7"
+				},
+				{
+					"from": "c8",
+					"to": "b7",
+					"sanIt": "Dxb7#"
+				}
+			]
+		},
+		{
+			"id": "cm-10",
+			"title": "Manovra di Pedone",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "Q5qk/4K2p/6Pp/8/4B3/8/8/8 w - - 0 1",
+			"theme": "Rete di matto",
+			"explanation": "Il Bianco apre la combinazione con g7+ e forza lo scacco matto di Donna con Da1#.",
+			"solution": [
+				{
+					"from": "g6",
+					"to": "g7",
+					"sanIt": "g7+"
+				},
+				{
+					"from": "h8",
+					"to": "g7",
+					"sanIt": "Rxg7"
+				},
+				{
+					"from": "a8",
+					"to": "a1",
+					"sanIt": "Da1#"
+				}
+			]
+		},
+		{
+			"id": "cm-11",
+			"title": "Sacrificio di Torre",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "2Q5/7R/2p3pp/2Pb1p1k/3PpP1q/4B2P/8/4n1K1 w - - 0 1",
+			"theme": "Sacrificio di Torre",
+			"explanation": "Il Bianco apre la combinazione con Txh6+ e forza lo scacco matto di Donna con Dh8#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "h6",
+					"sanIt": "Txh6+"
+				},
+				{
+					"from": "h5",
+					"to": "h6",
+					"sanIt": "Rxh6"
+				},
+				{
+					"from": "c8",
+					"to": "h8",
+					"sanIt": "Dh8#"
+				}
+			]
+		},
+		{
+			"id": "cm-12",
+			"title": "Manovra di Cavallo",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "8/8/p2pp1Kp/1p1bk3/3R2P1/B3P3/2rN4/8 w - - 0 1",
+			"theme": "Tattica di Cavallo",
+			"explanation": "Il Bianco apre la combinazione con Cf3+ e forza lo scacco matto di Alfiere con Axd6#.",
+			"solution": [
+				{
+					"from": "d2",
+					"to": "f3",
+					"sanIt": "Cf3+"
+				},
+				{
+					"from": "d5",
+					"to": "f3",
+					"sanIt": "Axf3"
+				},
+				{
+					"from": "a3",
+					"to": "d6",
+					"sanIt": "Axd6#"
+				}
+			]
+		},
+		{
+			"id": "cm-13",
+			"title": "Sacrificio di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "r4nk1/p4rbR/3q1p2/2pNp3/2B1P1Q1/P6P/1PP3P1/6K1 w - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dxg7+ e forza lo scacco matto di Cavallo con Cxf6#.",
+			"solution": [
+				{
+					"from": "g4",
+					"to": "g7",
+					"sanIt": "Dxg7+"
+				},
+				{
+					"from": "f7",
+					"to": "g7",
+					"sanIt": "Txg7"
+				},
+				{
+					"from": "d5",
+					"to": "f6",
+					"sanIt": "Cxf6#"
+				}
+			]
+		},
+		{
+			"id": "cm-14",
+			"title": "Sacrificio di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "K7/2N1p1q1/1pP1Qn2/1Pk3N1/2p3n1/P1p1p1B1/2P3b1/3r4 w - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dxe3+ e forza lo scacco matto di Cavallo con Cge6#.",
+			"solution": [
+				{
+					"from": "e6",
+					"to": "e3",
+					"sanIt": "Dxe3+"
+				},
+				{
+					"from": "d1",
+					"to": "d4",
+					"sanIt": "Td4"
+				},
+				{
+					"from": "g5",
+					"to": "e6",
+					"sanIt": "Cge6#"
+				}
+			]
+		},
+		{
+			"id": "cm-15",
+			"title": "Manovra di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "6r1/R7/1np5/2R2Q2/1k5p/pp5r/bp5p/q5nK w - - 0 1",
+			"theme": "Attacco di Donna",
+			"explanation": "Il Bianco apre la combinazione con Df4+ e forza lo scacco matto di Donna con Dxc4#.",
+			"solution": [
+				{
+					"from": "f5",
+					"to": "f4",
+					"sanIt": "Df4+"
+				},
+				{
+					"from": "b6",
+					"to": "c4",
+					"sanIt": "Cc4"
+				},
+				{
+					"from": "f4",
+					"to": "c4",
+					"sanIt": "Dxc4#"
+				}
+			]
+		},
+		{
+			"id": "cm-16",
+			"title": "Sacrificio di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "4bn1k/p3q2p/2p1p2Q/1p2P3/3r4/3B4/PPP4R/2K3R1 w - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dxf8+ e forza lo scacco matto di Torre con Txh7#.",
+			"solution": [
+				{
+					"from": "h6",
+					"to": "f8",
+					"sanIt": "Dxf8+"
+				},
+				{
+					"from": "e7",
+					"to": "f8",
+					"sanIt": "Dxf8"
+				},
+				{
+					"from": "h2",
+					"to": "h7",
+					"sanIt": "Txh7#"
+				}
+			]
+		},
+		{
+			"id": "cm-17",
+			"title": "Manovra di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "8/6bQ/8/2B2Bkb/4K2n/8/q7/8 w - - 0 1",
+			"theme": "Attacco di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dh6+ e forza lo scacco matto di Alfiere con Ae7#.",
+			"solution": [
+				{
+					"from": "h7",
+					"to": "h6",
+					"sanIt": "Dh6+"
+				},
+				{
+					"from": "g7",
+					"to": "h6",
+					"sanIt": "Axh6"
+				},
+				{
+					"from": "c5",
+					"to": "e7",
+					"sanIt": "Ae7#"
+				}
+			]
+		},
+		{
+			"id": "cm-18",
+			"title": "Manovra di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "nr1Nk3/2p1B3/1pp1B3/4nb2/4R3/6q1/8/3Q1K2 w - - 0 1",
+			"theme": "Attacco di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dd7+ e forza lo scacco matto di Alfiere con Af7#.",
+			"solution": [
+				{
+					"from": "d1",
+					"to": "d7",
+					"sanIt": "Dd7+"
+				},
+				{
+					"from": "e5",
+					"to": "d7",
+					"sanIt": "Cxd7"
+				},
+				{
+					"from": "e6",
+					"to": "f7",
+					"sanIt": "Af7#"
+				}
+			]
+		},
+		{
+			"id": "cm-19",
+			"title": "Sacrificio di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "1r3n1k/1qp3p1/6Pp/p3Q2P/2B5/8/PPP2B2/2K5 w - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dxg7+ e forza lo scacco matto di Alfiere con Ad4#.",
+			"solution": [
+				{
+					"from": "e5",
+					"to": "g7",
+					"sanIt": "Dxg7+"
+				},
+				{
+					"from": "h8",
+					"to": "g7",
+					"sanIt": "Rxg7"
+				},
+				{
+					"from": "f2",
+					"to": "d4",
+					"sanIt": "Ad4#"
+				}
+			]
+		},
+		{
+			"id": "cm-20",
+			"title": "Sacrificio di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "w",
+			"fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dxh7+ e forza lo scacco matto di Pedone con hxg6#.",
+			"solution": [
+				{
+					"from": "h6",
+					"to": "h7",
+					"sanIt": "Dxh7+"
+				},
+				{
+					"from": "h8",
+					"to": "h7",
+					"sanIt": "Rxh7"
+				},
+				{
+					"from": "h5",
+					"to": "g6",
+					"sanIt": "hxg6#"
+				}
+			]
+		},
+		{
+			"id": "cm-21",
+			"title": "Manovra di Torre",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "4k2r/p1p2p1p/b1p2qpb/3P4/3r2P1/1BN1B3/PPP3PP/R1Q3KR b k - 0 1",
+			"theme": "Rete di matto",
+			"explanation": "Il Nero apre la combinazione con Td1+ e forza lo scacco matto di Alfiere con Axe3#.",
+			"solution": [
+				{
+					"from": "d4",
+					"to": "d1",
+					"sanIt": "Td1+"
+				},
+				{
+					"from": "c1",
+					"to": "d1",
+					"sanIt": "Dxd1"
+				},
+				{
+					"from": "h6",
+					"to": "e3",
+					"sanIt": "Axe3#"
+				}
+			]
+		},
+		{
+			"id": "cm-22",
+			"title": "Sacrificio di Donna",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "1br1r1k1/p2q1pp1/1p6/4p3/1PPp1n1n/P2PP1NP/1B1Q3K/3R2NR b - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Nero apre la combinazione con Dxh3+ e forza lo scacco matto di Cavallo con Cf3#.",
+			"solution": [
+				{
+					"from": "d7",
+					"to": "h3",
+					"sanIt": "Dxh3+"
+				},
+				{
+					"from": "g1",
+					"to": "h3",
+					"sanIt": "Cxh3"
+				},
+				{
+					"from": "h4",
+					"to": "f3",
+					"sanIt": "Cf3#"
+				}
+			]
+		},
+		{
+			"id": "cm-23",
+			"title": "Sacrificio di Torre",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "6k1/2R2p1p/4b1p1/7q/4P3/1P4Q1/P4PP1/3r1BK1 b - - 0 1",
+			"theme": "Sacrificio di Torre",
+			"explanation": "Il Nero apre la combinazione con Txf1+ e forza lo scacco matto di Donna con Dd1#.",
+			"solution": [
+				{
+					"from": "d1",
+					"to": "f1",
+					"sanIt": "Txf1+"
+				},
+				{
+					"from": "g1",
+					"to": "f1",
+					"sanIt": "Rxf1"
+				},
+				{
+					"from": "h5",
+					"to": "d1",
+					"sanIt": "Dd1#"
+				}
+			]
+		},
+		{
+			"id": "cm-24",
+			"title": "Manovra di Torre",
+			"difficulty": "medium",
+			"mateIn": 2,
+			"sideToMove": "b",
+			"fen": "2r2qk1/p3p1bR/3p4/1b1P2Q1/1p4P1/1N2BP2/Pr6/K6R b - - 0 1",
+			"theme": "Rete di matto",
+			"explanation": "Il Nero apre la combinazione con Tb1+ e forza lo scacco matto di Alfiere con Ad3#.",
+			"solution": [
+				{
+					"from": "b2",
+					"to": "b1",
+					"sanIt": "Tb1+"
+				},
+				{
+					"from": "a1",
+					"to": "b1",
+					"sanIt": "Rxb1"
+				},
+				{
+					"from": "b5",
+					"to": "d3",
+					"sanIt": "Ad3#"
+				}
+			]
+		},
+		{
+			"id": "cm-25",
+			"title": "Manovra di Cavallo",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "4rr2/2p1n1R1/pq1pkp2/1N6/BpppN1P1/b5B1/8/3K3Q w - - 0 1",
+			"theme": "Tattica di Cavallo",
+			"explanation": "Il Bianco apre la combinazione con Cc5+ e forza lo scacco matto di Donna con De4#.",
+			"solution": [
+				{
+					"from": "e4",
+					"to": "c5",
+					"sanIt": "Cc5+"
+				},
+				{
+					"from": "b6",
+					"to": "c5",
+					"sanIt": "Dxc5"
+				},
+				{
+					"from": "b5",
+					"to": "c7",
+					"sanIt": "Cxc7+"
+				},
+				{
+					"from": "c5",
+					"to": "c7",
+					"sanIt": "Dxc7"
+				},
+				{
+					"from": "h1",
+					"to": "e4",
+					"sanIt": "De4#"
+				}
+			]
+		},
+		{
+			"id": "cm-26",
+			"title": "Manovra di Torre",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "6k1/6p1/3Np2p/2P1P3/1p2Q1Pb/1P5P/1qr5/5RK1 w - - 0 1",
+			"theme": "Rete di matto",
+			"explanation": "Il Bianco apre la combinazione con Tf8+ e forza lo scacco matto di Donna con De8#.",
+			"solution": [
+				{
+					"from": "f1",
+					"to": "f8",
+					"sanIt": "Tf8+"
+				},
+				{
+					"from": "g8",
+					"to": "f8",
+					"sanIt": "Rxf8"
+				},
+				{
+					"from": "e4",
+					"to": "a8",
+					"sanIt": "Da8+"
+				},
+				{
+					"from": "f8",
+					"to": "e7",
+					"sanIt": "Re7"
+				},
+				{
+					"from": "a8",
+					"to": "e8",
+					"sanIt": "De8#"
+				}
+			]
+		},
+		{
+			"id": "cm-27",
+			"title": "Manovra di Donna",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "3q1r1k/4N1pp/5pb1/8/R1Q5/8/6PP/7K w - - 0 1",
+			"theme": "Attacco di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dg8+ e forza lo scacco matto di Torre con Th4#.",
+			"solution": [
+				{
+					"from": "c4",
+					"to": "g8",
+					"sanIt": "Dg8+"
+				},
+				{
+					"from": "f8",
+					"to": "g8",
+					"sanIt": "Txg8"
+				},
+				{
+					"from": "e7",
+					"to": "g6",
+					"sanIt": "Cxg6+"
+				},
+				{
+					"from": "h7",
+					"to": "g6",
+					"sanIt": "hxg6"
+				},
+				{
+					"from": "a4",
+					"to": "h4",
+					"sanIt": "Th4#"
+				}
+			]
+		},
+		{
+			"id": "cm-28",
+			"title": "Manovra di Cavallo",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "8/8/2N4R/5pn1/4r1k1/4r3/6K1/5R2 w - - 0 1",
+			"theme": "Tattica di Cavallo",
+			"explanation": "Il Bianco apre la combinazione con Ce5+ e forza lo scacco matto di Torre con Th4#.",
+			"solution": [
+				{
+					"from": "c6",
+					"to": "e5",
+					"sanIt": "Ce5+"
+				},
+				{
+					"from": "e4",
+					"to": "e5",
+					"sanIt": "Txe5"
+				},
+				{
+					"from": "f1",
+					"to": "f4",
+					"sanIt": "Tf4+"
+				},
+				{
+					"from": "g4",
+					"to": "f4",
+					"sanIt": "Rxf4"
+				},
+				{
+					"from": "h6",
+					"to": "h4",
+					"sanIt": "Th4#"
+				}
+			]
+		},
+		{
+			"id": "cm-29",
+			"title": "Manovra di Torre",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "2R5/kp6/Pbp5/5Q2/2rq4/P7/5P2/6K1 w - - 0 1",
+			"theme": "Rete di matto",
+			"explanation": "Il Bianco apre la combinazione con Ta8+ e forza lo scacco matto di Donna con Dxb7#.",
+			"solution": [
+				{
+					"from": "c8",
+					"to": "a8",
+					"sanIt": "Ta8+"
+				},
+				{
+					"from": "a7",
+					"to": "a8",
+					"sanIt": "Rxa8"
+				},
+				{
+					"from": "f5",
+					"to": "c8",
+					"sanIt": "Dc8+"
+				},
+				{
+					"from": "a8",
+					"to": "a7",
+					"sanIt": "Ra7"
+				},
+				{
+					"from": "c8",
+					"to": "b7",
+					"sanIt": "Dxb7#"
+				}
+			]
+		},
+		{
+			"id": "cm-30",
+			"title": "Manovra di Donna",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "2bQ4/1k6/1p6/pN6/6p1/3P1n2/5PK1/4q3 w - - 0 1",
+			"theme": "Attacco di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dc7+ e forza lo scacco matto di Donna con Dc4#.",
+			"solution": [
+				{
+					"from": "d8",
+					"to": "c7",
+					"sanIt": "Dc7+"
+				},
+				{
+					"from": "b7",
+					"to": "a6",
+					"sanIt": "Ra6"
+				},
+				{
+					"from": "c7",
+					"to": "c8",
+					"sanIt": "Dxc8+"
+				},
+				{
+					"from": "a6",
+					"to": "b5",
+					"sanIt": "Rxb5"
+				},
+				{
+					"from": "c8",
+					"to": "c4",
+					"sanIt": "Dc4#"
+				}
+			]
+		},
+		{
+			"id": "cm-31",
+			"title": "Manovra di Torre",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "2r4r/k7/P7/8/q5p1/6p1/1R4P1/1Q3RK1 w - - 0 1",
+			"theme": "Rete di matto",
+			"explanation": "Il Bianco apre la combinazione con Tb7+ e forza lo scacco matto di Donna con Db7#.",
+			"solution": [
+				{
+					"from": "b2",
+					"to": "b7",
+					"sanIt": "Tb7+"
+				},
+				{
+					"from": "a7",
+					"to": "a8",
+					"sanIt": "Ra8"
+				},
+				{
+					"from": "b7",
+					"to": "a7",
+					"sanIt": "Ta7+"
+				},
+				{
+					"from": "a8",
+					"to": "a7",
+					"sanIt": "Rxa7"
+				},
+				{
+					"from": "b1",
+					"to": "b7",
+					"sanIt": "Db7#"
+				}
+			]
+		},
+		{
+			"id": "cm-32",
+			"title": "Manovra di Donna",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "6rk/p6p/2p2P1P/1p1prNQ1/4q3/2P5/P2nNbP1/4R2K w - - 0 1",
+			"theme": "Attacco di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dg7+ e forza lo scacco matto di Cavallo con Ch6#.",
+			"solution": [
+				{
+					"from": "g5",
+					"to": "g7",
+					"sanIt": "Dg7+"
+				},
+				{
+					"from": "g8",
+					"to": "g7",
+					"sanIt": "Txg7"
+				},
+				{
+					"from": "h6",
+					"to": "g7",
+					"sanIt": "hxg7+"
+				},
+				{
+					"from": "h8",
+					"to": "g8",
+					"sanIt": "Rg8"
+				},
+				{
+					"from": "f5",
+					"to": "h6",
+					"sanIt": "Ch6#"
+				}
+			]
+		},
+		{
+			"id": "cm-33",
+			"title": "Manovra di Donna",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "w",
+			"fen": "q6n/6Q1/2p2p2/2Pk1P2/3P3p/4PPb1/2PK4/8 w - - 0 1",
+			"theme": "Attacco di Donna",
+			"explanation": "Il Bianco apre la combinazione con Dg8+ e forza lo scacco matto di Pedone con e4#.",
+			"solution": [
+				{
+					"from": "g7",
+					"to": "g8",
+					"sanIt": "Dg8+"
+				},
+				{
+					"from": "a8",
+					"to": "g8",
+					"sanIt": "Dxg8"
+				},
+				{
+					"from": "d2",
+					"to": "d3",
+					"sanIt": "Rd3"
+				},
+				{
+					"from": "h4",
+					"to": "h3",
+					"sanIt": "h3"
+				},
+				{
+					"from": "e3",
+					"to": "e4",
+					"sanIt": "e4#"
+				}
+			]
+		},
+		{
+			"id": "cm-34",
+			"title": "Sacrificio di Alfiere",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "b",
+			"fen": "r5k1/p3Qpbp/2p3p1/1p6/q3bN2/6PP/PP3P2/K2RR3 b - - 0 1",
+			"theme": "Sacrificio di Alfiere",
+			"explanation": "Il Nero apre la combinazione con Axb2+ e forza lo scacco matto di Donna con Dc3#.",
+			"solution": [
+				{
+					"from": "g7",
+					"to": "b2",
+					"sanIt": "Axb2+"
+				},
+				{
+					"from": "a1",
+					"to": "b2",
+					"sanIt": "Rxb2"
+				},
+				{
+					"from": "a4",
+					"to": "c2",
+					"sanIt": "Dc2+"
+				},
+				{
+					"from": "b2",
+					"to": "a1",
+					"sanIt": "Ra1"
+				},
+				{
+					"from": "c2",
+					"to": "c3",
+					"sanIt": "Dc3#"
+				}
+			]
+		},
+		{
+			"id": "cm-35",
+			"title": "Sacrificio di Donna",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "b",
+			"fen": "5QN1/1p5p/1p1P2p1/2P1pp2/1P2NkP1/1P3n2/r2q2P1/6RK b - - 0 1",
+			"theme": "Sacrificio di Donna",
+			"explanation": "Il Nero apre la combinazione con Dxg2+ e forza lo scacco matto di Torre con Txg1#.",
+			"solution": [
+				{
+					"from": "d2",
+					"to": "g2",
+					"sanIt": "Dxg2+"
+				},
+				{
+					"from": "g1",
+					"to": "g2",
+					"sanIt": "Txg2"
+				},
+				{
+					"from": "a2",
+					"to": "a1",
+					"sanIt": "Ta1+"
+				},
+				{
+					"from": "g2",
+					"to": "g1",
+					"sanIt": "Tg1"
+				},
+				{
+					"from": "a1",
+					"to": "g1",
+					"sanIt": "Txg1#"
+				}
+			]
+		},
+		{
+			"id": "cm-36",
+			"title": "Sacrificio di Torre",
+			"difficulty": "hard",
+			"mateIn": 3,
+			"sideToMove": "b",
+			"fen": "5k2/1q2pp1p/p5p1/1p6/P7/2brN1Pn/1PQ2P1P/2R2K2 b - - 0 1",
+			"theme": "Sacrificio di Torre",
+			"explanation": "Il Nero apre la combinazione con Txe3 e forza lo scacco matto di Donna con Dxf2#.",
+			"solution": [
+				{
+					"from": "d3",
+					"to": "e3",
+					"sanIt": "Txe3"
+				},
+				{
+					"from": "f2",
+					"to": "e3",
+					"sanIt": "fxe3"
+				},
+				{
+					"from": "b7",
+					"to": "f3",
+					"sanIt": "Df3+"
+				},
+				{
+					"from": "c2",
+					"to": "f2",
+					"sanIt": "Df2"
+				},
+				{
+					"from": "f3",
+					"to": "f2",
+					"sanIt": "Dxf2#"
+				}
+			]
+		}
+	]
+}

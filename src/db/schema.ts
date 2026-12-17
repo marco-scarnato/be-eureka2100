@@ -188,13 +188,79 @@ export const dailyChallenges = pgTable(
 		id: uuid('id').defaultRandom().primaryKey(),
 		dateKey: text('date_key').notNull(),
 		gameId: text('game_id').notNull(),
+		lang: text('lang').notNull().default('it'),
 		challengeNumber: integer('challenge_number').notNull(),
 		seed: text('seed').notNull(),
 		overrideKey: text('override_key'),
+		pinnedItemKeys: jsonb('pinned_item_keys').$type<string[] | null>(),
 		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
 		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
 	},
-	(table) => [uniqueIndex('uq_daily_challenges_date_game').on(table.dateKey, table.gameId)]
+	(table) => [
+		uniqueIndex('uq_daily_challenges_date_game_lang').on(table.dateKey, table.gameId, table.lang)
+	]
+);
+
+export const gameContentItems = pgTable(
+	'game_content_items',
+	{
+		id: uuid('id').defaultRandom().primaryKey(),
+		gameId: text('game_id').notNull(),
+		itemType: text('item_type').notNull(),
+		itemKey: text('item_key').notNull(),
+		lang: text('lang').notNull().default('all'),
+		category: text('category'),
+		difficulty: text('difficulty'),
+		payload: jsonb('payload').$type<Record<string, unknown>>().notNull(),
+		isActive: boolean('is_active').notNull().default(true),
+		timesServed: integer('times_served').notNull().default(0),
+		timesCompleted: integer('times_completed').notNull().default(0),
+		timesWon: integer('times_won').notNull().default(0),
+		totalTurns: integer('total_turns').notNull().default(0),
+		totalScore: doublePrecision('total_score').notNull().default(0),
+		extraStats: jsonb('extra_stats').$type<Record<string, unknown>>().notNull().default({}),
+		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+	},
+	(table) => [
+		uniqueIndex('uq_game_content_item').on(table.gameId, table.itemType, table.itemKey, table.lang),
+		index('idx_game_content_least_played').on(
+			table.gameId,
+			table.lang,
+			table.isActive,
+			asc(table.timesServed)
+		),
+		index('idx_game_content_game_type').on(table.gameId, table.itemType, table.lang)
+	]
+);
+
+export const wordleWords = pgTable(
+	'wordle_words',
+	{
+		id: uuid('id').defaultRandom().primaryKey(),
+		lang: text('lang').notNull(),
+		wordLength: integer('word_length').notNull(),
+		word: text('word').notNull(),
+		isSolution: boolean('is_solution').notNull().default(false),
+		isActive: boolean('is_active').notNull().default(true),
+		timesServed: integer('times_served').notNull().default(0),
+		timesCompleted: integer('times_completed').notNull().default(0),
+		timesWon: integer('times_won').notNull().default(0),
+		totalTurns: integer('total_turns').notNull().default(0),
+		extraStats: jsonb('extra_stats').$type<Record<string, unknown>>().notNull().default({}),
+		createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+		updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow()
+	},
+	(table) => [
+		uniqueIndex('uq_wordle_words_lang_len_word').on(table.lang, table.wordLength, table.word),
+		index('idx_wordle_words_solution_least_played').on(
+			table.lang,
+			table.wordLength,
+			table.isSolution,
+			table.isActive,
+			asc(table.timesServed)
+		)
+	]
 );
 
 export const surveyAnswerBuckets = pgTable(

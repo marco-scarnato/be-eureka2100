@@ -1,0 +1,2027 @@
+{
+	"questions": [
+		{
+			"id": "dq-geo-01",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è il fiume più lungo d'Italia per lunghezza del corso?",
+			"options": ["Tevere", "Po", "Adige", "Arno"],
+			"correctIndex": 1,
+			"explanation": "Il Po scorre per circa 652 km dal Monviso fino al mare Adriatico."
+		},
+		{
+			"id": "dq-geo-02",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale Paese ha il maggior numero di fusi orari considerando anche i territori d'oltremare?",
+			"options": ["Russia", "Stati Uniti", "Francia", "Canada"],
+			"correctIndex": 2,
+			"explanation": "La Francia copre 12 fusi orari grazie ai suoi dipartimenti e territori d'oltremare."
+		},
+		{
+			"id": "dq-geo-03",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è la capitale dell'Australia?",
+			"options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+			"correctIndex": 2,
+			"explanation": "Canberra fu scelta nel 1908 come compromesso tra le rivali Sydney e Melbourne."
+		},
+		{
+			"id": "dq-geo-04",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale stretto separa la Spagna dal Marocco?",
+			"options": [
+				"Stretto di Messina",
+				"Stretto di Gibilterra",
+				"Stretto dei Dardanelli",
+				"Stretto di Hormuz"
+			],
+			"correctIndex": 1,
+			"explanation": "Lo Stretto di Gibilterra collega il mar Mediterraneo con l'oceano Atlantico."
+		},
+		{
+			"id": "dq-geo-05",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "In quale continente si trova il deserto di Atacama?",
+			"options": ["Africa", "Asia", "America del Sud", "Oceania"],
+			"correctIndex": 2,
+			"explanation": "Il deserto di Atacama si estende principalmente nel Cile settentrionale."
+		},
+		{
+			"id": "dq-geo-06",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale regione italiana ha il maggior numero di chilometri di costa?",
+			"options": ["Sardegna", "Sicilia", "Puglia", "Calabria"],
+			"correctIndex": 0,
+			"explanation": "La Sardegna supera i 1.800 km di sviluppo costiero includendo le isole minori."
+		},
+		{
+			"id": "dq-geo-07",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è il lago più profondo del mondo?",
+			"options": ["Lago Superiore", "Lago Vittoria", "Lago Bajkal", "Lago Tanganica"],
+			"correctIndex": 2,
+			"explanation": "Il lago Bajkal, in Siberia, raggiunge una profondità massima di oltre 1.640 metri."
+		},
+		{
+			"id": "dq-geo-08",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale di questi Stati europei NON ha sbocco sul mare?",
+			"options": ["Slovenia", "Slovacchia", "Albania", "Montenegro"],
+			"correctIndex": 1,
+			"explanation": "La Slovacchia è uno Stato senza sbocco sul mare nell'Europa centrale."
+		},
+		{
+			"id": "dq-geo-09",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale città è attraversata sia dal Danubio sia dal confine con due Paesi vicini poco distante?",
+			"options": ["Praga", "Bratislava", "Varsavia", "Lubiana"],
+			"correctIndex": 1,
+			"explanation": "Bratislava è attraversata dal Danubio ed è l'unica capitale confinante con due Stati: Austria e Ungheria."
+		},
+		{
+			"id": "dq-geo-10",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è il monte più alto della catena degli Appennini?",
+			"options": ["Monte Vettore", "Monte Velino", "Corno Grande (Gran Sasso)", "Monte Cimone"],
+			"correctIndex": 2,
+			"explanation": "Il Corno Grande nel massiccio del Gran Sasso d'Italia raggiunge i 2.912 metri."
+		},
+		{
+			"id": "dq-geo-11",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale oceano bagna la costa occidentale del Perù?",
+			"options": ["Oceano Atlantico", "Oceano Pacifico", "Oceano Indiano", "Mar dei Caraibi"],
+			"correctIndex": 1,
+			"explanation": "La costa peruviana si affaccia interamente sull'oceano Pacifico."
+		},
+		{
+			"id": "dq-geo-12",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è la capitale del Canada?",
+			"options": ["Toronto", "Montreal", "Vancouver", "Ottawa"],
+			"correctIndex": 3,
+			"explanation": "Ottawa si trova nella provincia dell'Ontario, al confine con il Québec."
+		},
+		{
+			"id": "dq-geo-13",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale isola è la più grande del mar Mediterraneo?",
+			"options": ["Sardegna", "Cipro", "Sicilia", "Corsica"],
+			"correctIndex": 2,
+			"explanation": "Con circa 25.711 km², la Sicilia è l'isola maggiore del Mediterraneo."
+		},
+		{
+			"id": "dq-geo-14",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Tra quali due Stati si trovano le cascate dell'Iguazú?",
+			"options": [
+				"Brasile e Argentina",
+				"Perù e Bolivia",
+				"Colombia e Venezuela",
+				"Cile e Argentina"
+			],
+			"correctIndex": 0,
+			"explanation": "Le cascate dell'Iguazú sorgono lungo il fiume omonimo tra Brasile e Argentina."
+		},
+		{
+			"id": "dq-geo-15",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale Stato africano ha come capitale Nairobi?",
+			"options": ["Tanzania", "Kenya", "Uganda", "Etiopia"],
+			"correctIndex": 1,
+			"explanation": "Nairobi è la capitale e la città più popolosa del Kenya."
+		},
+		{
+			"id": "dq-sto-01",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In che anno fu proclamato il Regno d'Italia?",
+			"options": ["1848", "1861", "1870", "1871"],
+			"correctIndex": 1,
+			"explanation": "Il Regno d'Italia fu proclamato il 17 marzo 1861 con Vittorio Emanuele II re."
+		},
+		{
+			"id": "dq-sto-02",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Chi fu il primo imperatore romano?",
+			"options": ["Giulio Cesare", "Ottaviano Augusto", "Nerone", "Traiano"],
+			"correctIndex": 1,
+			"explanation": "Ottaviano ricevette il titolo di Augusto dal Senato nel 27 a.C., inaugurando il Principato."
+		},
+		{
+			"id": "dq-sto-03",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In quale anno avvenne la caduta del Muro di Berlino?",
+			"options": ["1987", "1989", "1991", "1993"],
+			"correctIndex": 1,
+			"explanation": "La notte del 9 novembre 1989 furono aperti i varchi del Muro di Berlino."
+		},
+		{
+			"id": "dq-sto-04",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale civiltà antica costruì la città di Machu Picchu?",
+			"options": ["Maya", "Aztechi", "Inca", "Olmecchi"],
+			"correctIndex": 2,
+			"explanation": "Machu Picchu fu edificata dagli Inca nel XV secolo sulle Ande peruviane."
+		},
+		{
+			"id": "dq-sto-05",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale documento fu firmato in Inghilterra nel 1215 limitando il potere del re?",
+			"options": ["Bill of Rights", "Magna Carta", "Editto di Nantes", "Pace di Westfalia"],
+			"correctIndex": 1,
+			"explanation": "Re Giovanni Senza Terra concesse la Magna Carta Libertatum nel giugno 1215."
+		},
+		{
+			"id": "dq-sto-06",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In quale giorno e anno si svolse lo sbarco alleato in Normandia (D-Day)?",
+			"options": ["6 giugno 1944", "8 maggio 1945", "10 luglio 1943", "15 agosto 1944"],
+			"correctIndex": 0,
+			"explanation": "L'Operazione Overlord iniziò sulle spiagge della Normandia il 6 giugno 1944."
+		},
+		{
+			"id": "dq-sto-07",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale città fu distrutta dall'eruzione del Vesuvio insieme a Ercolano nel 79 d.C.?",
+			"options": ["Cuma", "Pompei", "Paestum", "Ostia"],
+			"correctIndex": 1,
+			"explanation": "L'eruzione del Vesuvio del 79 d.C. seppellì Pompei, Ercolano, Stabia e Oplontis."
+		},
+		{
+			"id": "dq-sto-08",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Chi guidò la spedizione dei Mille partita da Quarto nel maggio 1860?",
+			"options": [
+				"Camillo Benso di Cavour",
+				"Giuseppe Mazzini",
+				"Giuseppe Garibaldi",
+				"Nino Bixio"
+			],
+			"correctIndex": 2,
+			"explanation": "Giuseppe Garibaldi salpò da Quarto nella notte tra il 5 e il 6 maggio 1860."
+		},
+		{
+			"id": "dq-sto-09",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale fu la prima nazione al mondo a concedere alle donne il diritto di voto a livello nazionale (1893)?",
+			"options": ["Regno Unito", "Nuova Zelanda", "Svezia", "Stati Uniti"],
+			"correctIndex": 1,
+			"explanation": "La Nuova Zelanda approvò il suffragio femminile nazionale il 19 settembre 1893."
+		},
+		{
+			"id": "dq-sto-10",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale trattato del 1957 istituì la Comunità Economica Europea (CEE)?",
+			"options": [
+				"Trattato di Maastricht",
+				"Trattati di Roma",
+				"Trattato di Lisbona",
+				"Accordi di Schengen"
+			],
+			"correctIndex": 1,
+			"explanation": "I Trattati di Roma furono firmati al Campidoglio il 25 marzo 1957 da sei Paesi fondatori."
+		},
+		{
+			"id": "dq-sto-11",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Chi fu il primo uomo a camminare sulla Luna il 20 luglio 1969?",
+			"options": ["Buzz Aldrin", "Jurij Gagarin", "Neil Armstrong", "Michael Collins"],
+			"correctIndex": 2,
+			"explanation": "Neil Armstrong, comandante di Apollo 11, mise piede sulla Luna il 20 luglio 1969."
+		},
+		{
+			"id": "dq-sto-12",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale battaglia navale del 1571 fermò l'espansione ottomana nel Mediterraneo occidentale?",
+			"options": [
+				"Battaglia di Trafalgar",
+				"Battaglia di Lepanto",
+				"Battaglia di Salamina",
+				"Battaglia di Azio"
+			],
+			"correctIndex": 1,
+			"explanation": "La Lega Santa sconfisse la flotta ottomana a Lepanto il 7 ottobre 1571."
+		},
+		{
+			"id": "dq-sto-13",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In che anno si tenne il referendum istituzionale che sancì la nascita della Repubblica Italiana?",
+			"options": ["1945", "1946", "1947", "1948"],
+			"correctIndex": 1,
+			"explanation": "Il referendum tra Monarchia e Repubblica si svolse il 2 e 3 giugno 1946."
+		},
+		{
+			"id": "dq-sto-14",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale navigatore guidò la prima spedizione partita per circumnavigare il globo nel 1519?",
+			"options": ["Vasco da Gama", "Ferdinando Magellano", "Amerigo Vespucci", "Giovanni Caboto"],
+			"correctIndex": 1,
+			"explanation": "Magellano partì da Siviglia nel 1519; dopo la sua morte Juan Sebastián Elcano completò il viaggio nel 1522."
+		},
+		{
+			"id": "dq-sto-15",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale dinastia fiorentina governò a lungo Firenze e poi il Granducato di Toscana?",
+			"options": ["Visconti", "Este", "Medici", "Gonzaga"],
+			"correctIndex": 2,
+			"explanation": "I Medici segnarono la storia politica e culturale di Firenze dal XV al XVIII secolo."
+		},
+		{
+			"id": "dq-mat-01",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanto vale la somma degli angoli interni di un pentagono convesso?",
+			"options": ["360°", "450°", "540°", "720°"],
+			"correctIndex": 2,
+			"explanation": "La formula (n − 2) × 180° con n = 5 dà 3 × 180° = 540°."
+		},
+		{
+			"id": "dq-mat-02",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è l'unico numero primo pari?",
+			"options": ["0", "2", "4", "Non esiste"],
+			"correctIndex": 1,
+			"explanation": "Il 2 è divisibile solo per 1 e per sé stesso; ogni altro numero pari è divisibile per 2."
+		},
+		{
+			"id": "dq-mat-03",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanto fa 15% di 240?",
+			"options": ["32", "34", "36", "38"],
+			"correctIndex": 2,
+			"explanation": "Il 10% di 240 è 24 e il 5% è 12, quindi 24 + 12 = 36."
+		},
+		{
+			"id": "dq-mat-04",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è il valore di 5! (fattoriale di 5)?",
+			"options": ["60", "100", "120", "150"],
+			"correctIndex": 2,
+			"explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120."
+		},
+		{
+			"id": "dq-mat-05",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quale numero completa la successione di Fibonacci: 1, 1, 2, 3, 5, 8, 13, 21, ...?",
+			"options": ["32", "34", "35", "37"],
+			"correctIndex": 1,
+			"explanation": "Ogni termine è la somma dei due precedenti: 13 + 21 = 34."
+		},
+		{
+			"id": "dq-mat-06",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Se un triangolo rettangolo ha cateti di 6 cm e 8 cm, quanto misura l'ipotenusa?",
+			"options": ["9 cm", "10 cm", "12 cm", "14 cm"],
+			"correctIndex": 1,
+			"explanation": "Per il teorema di Pitagora: √(6² + 8²) = √(36 + 64) = √100 = 10 cm."
+		},
+		{
+			"id": "dq-mat-07",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanto vale log₁₀(1000)?",
+			"options": ["2", "3", "4", "10"],
+			"correctIndex": 1,
+			"explanation": "10³ = 1000, quindi il logaritmo in base 10 di 1000 è 3."
+		},
+		{
+			"id": "dq-mat-08",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è il massimo comune divisore (MCD) tra 36 e 48?",
+			"options": ["6", "8", "12", "18"],
+			"correctIndex": 2,
+			"explanation": "36 = 12 × 3 e 48 = 12 × 4: il divisore comune più grande è 12."
+		},
+		{
+			"id": "dq-mat-09",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quale delle seguenti frazioni equivale a 0,375?",
+			"options": ["1/3", "3/8", "2/5", "5/12"],
+			"correctIndex": 1,
+			"explanation": "Dividendo 3 per 8 si ottiene esattamente 0,375."
+		},
+		{
+			"id": "dq-mat-10",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quante facce ha un dodecaedro regolare?",
+			"options": ["8", "10", "12", "20"],
+			"correctIndex": 2,
+			"explanation": "Il dodecaedro regolare è un solido platonico composto da 12 facce pentagonali."
+		},
+		{
+			"id": "dq-mat-11",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è la soluzione dell'equazione 3x − 7 = 14?",
+			"options": ["x = 5", "x = 6", "x = 7", "x = 8"],
+			"correctIndex": 2,
+			"explanation": "3x = 14 + 7 = 21, da cui x = 21 / 3 = 7."
+		},
+		{
+			"id": "dq-mat-12",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Lanciando due dadi classici a 6 facce, qual è il punteggio totale più probabile?",
+			"options": ["6", "7", "8", "9"],
+			"correctIndex": 1,
+			"explanation": "Il 7 si può ottenere con 6 combinazioni diverse su 36 (1+6, 2+5, 3+4, 4+3, 5+2, 6+1)."
+		},
+		{
+			"id": "dq-mat-13",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanto vale 2⁸?",
+			"options": ["128", "256", "512", "1024"],
+			"correctIndex": 1,
+			"explanation": "2⁸ = 256 (pari ai valori possibili di un singolo byte da 8 bit)."
+		},
+		{
+			"id": "dq-mat-14",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Se un oggetto scontato del 20% costa 80 €, qual era il prezzo originale?",
+			"options": ["96 €", "100 €", "104 €", "110 €"],
+			"correctIndex": 1,
+			"explanation": "80 € corrisponde all'80% del prezzo pieno: 80 / 0,80 = 100 €."
+		},
+		{
+			"id": "dq-mat-15",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Chi formulò il famoso \"Ultimo Teorema\" dimostrato poi da Andrew Wiles nel 1994?",
+			"options": ["Leonhard Euler", "Carl Friedrich Gauss", "Pierre de Fermat", "Blaise Pascal"],
+			"correctIndex": 2,
+			"explanation": "L'Ultimo Teorema di Fermat fu annotato da Pierre de Fermat attorno al 1637."
+		},
+		{
+			"id": "dq-sci-01",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Qual è il simbolo chimico dell'oro nella tavola periodica?",
+			"options": ["Ag", "Au", "Or", "Fe"],
+			"correctIndex": 1,
+			"explanation": "Il simbolo Au deriva dal termine latino 'aurum'."
+		},
+		{
+			"id": "dq-sci-02",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale pianeta del Sistema Solare ha il giorno di rotazione più corto (circa 10 ore)?",
+			"options": ["Mercurio", "Marte", "Giove", "Nettuno"],
+			"correctIndex": 2,
+			"explanation": "Nonostante le dimensioni gigantesche, Giove ruota su sé stesso in meno di 10 ore."
+		},
+		{
+			"id": "dq-sci-03",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale organulo cellulare è noto come la \"centrale energetica\" della cellula eucariotica?",
+			"options": ["Ribosoma", "Lisosoma", "Mitocondrio", "Apparato di Golgi"],
+			"correctIndex": 2,
+			"explanation": "I mitocondri producono ATP attraverso la respirazione cellulare."
+		},
+		{
+			"id": "dq-sci-04",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Qual è il gas più abbondante nell'atmosfera terrestre?",
+			"options": ["Ossigeno", "Azoto", "Anidride carbonica", "Argon"],
+			"correctIndex": 1,
+			"explanation": "L'azoto (N₂) costituisce circa il 78% dell'atmosfera terrestre."
+		},
+		{
+			"id": "dq-sci-05",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale unità di misura del Sistema Internazionale misura la frequenza?",
+			"options": ["Joule", "Watt", "Hertz", "Newton"],
+			"correctIndex": 2,
+			"explanation": "1 Hertz (Hz) equivale a un ciclo al secondo."
+		},
+		{
+			"id": "dq-sci-06",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale scienziata vinse due premi Nobel in due discipline scientifiche diverse (Fisica e Chimica)?",
+			"options": ["Rosalind Franklin", "Marie Curie", "Rita Levi-Montalcini", "Lise Meitner"],
+			"correctIndex": 1,
+			"explanation": "Marie Curie vinse il Nobel per la Fisica nel 1903 e quello per la Chimica nel 1911."
+		},
+		{
+			"id": "dq-sci-07",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "A quanti gradi Celsius corrisponde approssimativamente lo zero assoluto (0 Kelvin)?",
+			"options": ["-173,15 °C", "-273,15 °C", "-373,15 °C", "-459,67 °C"],
+			"correctIndex": 1,
+			"explanation": "Lo zero della scala Kelvin corrisponde a esattamente −273,15 °C."
+		},
+		{
+			"id": "dq-sci-08",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Qual è l'osso più lungo del corpo umano?",
+			"options": ["Omero", "Tibia", "Femore", "Radio"],
+			"correctIndex": 2,
+			"explanation": "Il femore è l'osso più lungo e resistente dello scheletro umano."
+		},
+		{
+			"id": "dq-sci-09",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Circa quanto tempo impiega la luce del Sole per raggiungere la Terra?",
+			"options": ["8 secondi", "8 minuti", "45 minuti", "8 ore"],
+			"correctIndex": 1,
+			"explanation": "Alla velocità della luce (~300.000 km/s), i fotoni solari impiegano circa 8 minuti e 20 secondi."
+		},
+		{
+			"id": "dq-sci-10",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale metallo è liquido a temperatura ambiente (20 °C)?",
+			"options": ["Gallio", "Mercurio", "Piombo", "Cesio"],
+			"correctIndex": 1,
+			"explanation": "Il mercurio fonde a −38,8 °C ed è l'unico metallo liquido a 20 °C."
+		},
+		{
+			"id": "dq-sci-11",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale vitamina viene sintetizzata dalla pelle umana grazie all'esposizione ai raggi solari UVB?",
+			"options": ["Vitamina A", "Vitamina C", "Vitamina D", "Vitamina K"],
+			"correctIndex": 2,
+			"explanation": "La luce UVB trasforma un precursore cutaneo in vitamina D3."
+		},
+		{
+			"id": "dq-sci-12",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale particella subatomica ha carica elettrica negativa?",
+			"options": ["Protone", "Neutrone", "Elettrone", "Positrone"],
+			"correctIndex": 2,
+			"explanation": "L'elettrone ha carica elementare negativa, opposta a quella positiva del protone."
+		},
+		{
+			"id": "dq-sci-13",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale scienziato italiano scoprì i quattro satelliti maggiori di Giove nel 1610?",
+			"options": [
+				"Evangelista Torricelli",
+				"Galileo Galilei",
+				"Alessandro Volta",
+				"Giordano Bruno"
+			],
+			"correctIndex": 1,
+			"explanation": "Galileo osservò Io, Europa, Ganimede e Callisto con il suo cannocchiale nel gennaio 1610."
+		},
+		{
+			"id": "dq-sci-14",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Qual è il valore approssimativo del pH dell'acqua pura a 25 °C?",
+			"options": ["0", "5", "7", "14"],
+			"correctIndex": 2,
+			"explanation": "L'acqua pura è neutra con pH pari a 7."
+		},
+		{
+			"id": "dq-sci-15",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale legge della fisica afferma che a ogni azione corrisponde una reazione uguale e contraria?",
+			"options": [
+				"Prima legge di Newton",
+				"Seconda legge di Newton",
+				"Terza legge di Newton",
+				"Legge di Hooke"
+			],
+			"correctIndex": 2,
+			"explanation": "È il terzo principio della dinamica formulato da Isaac Newton nei Principia."
+		},
+		{
+			"id": "dq-pop-01",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "In quale anno uscì al cinema il primo film della saga 'Star Wars' (Una nuova speranza)?",
+			"options": ["1975", "1977", "1979", "1981"],
+			"correctIndex": 1,
+			"explanation": "Il film diretto da George Lucas debuttò nelle sale statunitensi il 25 maggio 1977."
+		},
+		{
+			"id": "dq-pop-02",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Come si chiama la città immaginaria in cui è ambientata la serie 'Stranger Things'?",
+			"options": ["Derry", "Hawkins", "Riverdale", "Sunnydale"],
+			"correctIndex": 1,
+			"explanation": "Le vicende della serie si svolgono nella cittadina di Hawkins, nell'Indiana."
+		},
+		{
+			"id": "dq-pop-03",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale regista ha diretto 'La vita è bella', vincitore di tre premi Oscar?",
+			"options": ["Giuseppe Tornatore", "Roberto Benigni", "Paolo Sorrentino", "Nanni Moretti"],
+			"correctIndex": 1,
+			"explanation": "Roberto Benigni diresse e interpretò il film uscito nel 1997."
+		},
+		{
+			"id": "dq-pop-04",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale casa di sviluppo giapponese ha creato 'The Legend of Zelda'?",
+			"options": ["Capcom", "Sega", "Nintendo", "Square Enix"],
+			"correctIndex": 2,
+			"explanation": "Shigeru Miyamoto e Takashi Tezuka crearono The Legend of Zelda in Nintendo nel 1986."
+		},
+		{
+			"id": "dq-pop-05",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Qual è il nome del gatto blu robotico protagonista di un celebre manga e anime giapponese?",
+			"options": ["Astro Boy", "Doraemon", "Totoro", "Pikachu"],
+			"correctIndex": 1,
+			"explanation": "Doraemon viaggia dal XXII secolo per aiutare Nobita con i suoi ciuski."
+		},
+		{
+			"id": "dq-pop-06",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale serie TV ha reso iconica la frase \"L'inverno sta arrivando\"?",
+			"options": ["The Witcher", "Il Trono di Spade", "Vikings", "House of Cards"],
+			"correctIndex": 1,
+			"explanation": "È il motto della Casata Stark ne 'Il Trono di Spade' (Game of Thrones)."
+		},
+		{
+			"id": "dq-pop-07",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale film dello Studio Ghibli vinse l'Oscar come miglior film d'animazione nel 2003?",
+			"options": [
+				"Il mio vicino Totoro",
+				"Principessa Mononoke",
+				"La città incantata",
+				"Il castello errante di Howl"
+			],
+			"correctIndex": 2,
+			"explanation": "'La città incantata' di Hayao Miyazaki vinse sia l'Orso d'oro sia l'Oscar."
+		},
+		{
+			"id": "dq-pop-08",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Chi interpreta Tony Stark / Iron Man nel Marvel Cinematic Universe?",
+			"options": ["Chris Evans", "Robert Downey Jr.", "Mark Ruffalo", "Benedict Cumberbatch"],
+			"correctIndex": 1,
+			"explanation": "Robert Downey Jr. ha inaugurato il MCU con 'Iron Man' nel 2008."
+		},
+		{
+			"id": "dq-pop-09",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale celebre fumetto italiano ha come protagonista un ispettore di polizia londinese dal fiuto infallibile, amico di Groucho?",
+			"options": ["Tex", "Diabolik", "Dylan Dog", "Martin Mystère"],
+			"correctIndex": 2,
+			"explanation": "Dylan Dog, creato da Tiziano Sclavi nel 1986, vive a Craven Road 7 a Londra con Groucho."
+		},
+		{
+			"id": "dq-pop-10",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale piattaforma di streaming ha prodotto la serie sudcoreana 'Squid Game'?",
+			"options": ["Prime Video", "Disney+", "Netflix", "Apple TV+"],
+			"correctIndex": 2,
+			"explanation": "'Squid Game' è diventata nel 2021 la serie più vista nella storia di Netflix."
+		},
+		{
+			"id": "dq-pop-11",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale film del 2019 diretto da Bong Joon-ho è stato il primo non in lingua inglese a vincere l'Oscar per il miglior film?",
+			"options": ["Roma", "Parasite", "Oldboy", "Drive My Car"],
+			"correctIndex": 1,
+			"explanation": "'Parasite' vinse 4 premi Oscar alla cerimonia del febbraio 2020."
+		},
+		{
+			"id": "dq-pop-12",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "In 'Ritorno al futuro', quale velocità deve raggiungere la DeLorean per viaggiare nel tempo?",
+			"options": ["55 miglia orarie", "88 miglia orarie", "100 miglia orarie", "120 miglia orarie"],
+			"correctIndex": 1,
+			"explanation": "Doc Brown fissa a 88 miglia orarie la soglia per attivare il flusso canalizzatore."
+		},
+		{
+			"id": "dq-pop-13",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale videogioco sandbox creato da Mojang è il più venduto di tutti i tempi?",
+			"options": ["Terraria", "Roblox", "Minecraft", "Grand Theft Auto V"],
+			"correctIndex": 2,
+			"explanation": "Minecraft ha superato le 300 milioni di copie vendute su tutte le piattaforme."
+		},
+		{
+			"id": "dq-pop-14",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale celebre serie animata americana è ambientata nella città di Springfield?",
+			"options": ["I Griffin", "I Simpson", "South Park", "Futurama"],
+			"correctIndex": 1,
+			"explanation": "'I Simpson', creati da Matt Groening, vanno in onda dal 1989."
+		},
+		{
+			"id": "dq-pop-15",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Come si chiama il caffè di New York in cui si ritrovano i protagonisti di 'Friends'?",
+			"options": ["MacLaren's", "Central Perk", "Luke's Diner", "Monk's Café"],
+			"correctIndex": 1,
+			"explanation": "Il Central Perk è il locale simbolo delle dieci stagioni di 'Friends'."
+		},
+		{
+			"id": "dq-spo-01",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quanti giocatori per squadra scendono in campo contemporaneamente in una partita di pallavolo?",
+			"options": ["5", "6", "7", "8"],
+			"correctIndex": 1,
+			"explanation": "Ogni squadra di pallavolo schiera 6 giocatori in campo divisi su due linee."
+		},
+		{
+			"id": "dq-spo-02",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quale tennista italiano ha vinto gli Australian Open nel 2024 e nel 2025?",
+			"options": ["Matteo Berrettini", "Lorenzo Musetti", "Jannik Sinner", "Fabio Fognini"],
+			"correctIndex": 2,
+			"explanation": "Jannik Sinner ha conquistato il titolo a Melbourne sia nel 2024 sia nel 2025."
+		},
+		{
+			"id": "dq-spo-03",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quanti chilometri misura ufficialmente una maratona olimpica?",
+			"options": ["40,000 km", "41,195 km", "42,195 km", "43,500 km"],
+			"correctIndex": 2,
+			"explanation": "La distanza standard della maratona è 42,195 km fin dai Giochi di Londra 1908."
+		},
+		{
+			"id": "dq-spo-04",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quale nazionale ha vinto il maggior numero di Mondiali di calcio maschile?",
+			"options": ["Germania", "Italia", "Argentina", "Brasile"],
+			"correctIndex": 3,
+			"explanation": "Il Brasile guida l'albo d'oro con 5 titoli mondiali (1958, 1962, 1970, 1994, 2002)."
+		},
+		{
+			"id": "dq-spo-05",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Di che colore è la maglia indossata dal leader della classifica generale del Giro d'Italia?",
+			"options": ["Gialla", "Rossa", "Rosa", "Azzurra"],
+			"correctIndex": 2,
+			"explanation": "La Maglia Rosa richiama il colore delle pagine della Gazzetta dello Sport."
+		},
+		{
+			"id": "dq-spo-06",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "In quale sport si assegna il Trofeo Webb Ellis?",
+			"options": ["Cricket", "Rugby a 15", "Polo", "Hockey su prato"],
+			"correctIndex": 1,
+			"explanation": "La Coppa del Mondo di rugby porta il nome di William Webb Ellis."
+		},
+		{
+			"id": "dq-art-01",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Chi ha scritto 'I Promessi Sposi'?",
+			"options": ["Giacomo Leopardi", "Alessandro Manzoni", "Ugo Foscolo", "Giovanni Verga"],
+			"correctIndex": 1,
+			"explanation": "Alessandro Manzoni pubblicò la celebre edizione definitiva ('quarantana') tra il 1840 e il 1842."
+		},
+		{
+			"id": "dq-art-02",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "In quale museo fiorentino è custodita 'La nascita di Venere' di Sandro Botticelli?",
+			"options": [
+				"Galleria Palatina",
+				"Galleria dell'Accademia",
+				"Galleria degli Uffizi",
+				"Museo del Bargello"
+			],
+			"correctIndex": 2,
+			"explanation": "Il capolavoro di Botticelli è esposto agli Uffizi di Firenze."
+		},
+		{
+			"id": "dq-art-03",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Quale scrittore siciliano è l'autore del romanzo 'Il Gattopardo'?",
+			"options": [
+				"Leonardo Sciascia",
+				"Giuseppe Tomasi di Lampedusa",
+				"Luigi Pirandello",
+				"Elio Vittorini"
+			],
+			"correctIndex": 1,
+			"explanation": "Il romanzo fu pubblicato postumo nel 1958 e vinse il Premio Strega."
+		},
+		{
+			"id": "dq-art-04",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Chi ha dipinto 'La notte stellata' nel 1889?",
+			"options": ["Claude Monet", "Vincent van Gogh", "Paul Cézanne", "Edvard Munch"],
+			"correctIndex": 1,
+			"explanation": "Van Gogh dipinse 'La notte stellata' durante il soggiorno a Saint-Rémy-de-Provence."
+		},
+		{
+			"id": "dq-art-05",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Qual è il vero cognome di Italo Svevo, autore de 'La coscienza di Zeno'?",
+			"options": ["Aron Hector Schmitz", "Eugenio Montale", "Umberto Saba", "Carlo Emilio Gadda"],
+			"correctIndex": 0,
+			"explanation": "Aron Hector Schmitz scelse lo pseudonimo Italo Svevo per unire cultura italiana e tedesca."
+		},
+		{
+			"id": "dq-art-06",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Quale artista rinascimentale scolpì la 'Pietà' custodita nella Basilica di San Pietro?",
+			"options": [
+				"Donatello",
+				"Gian Lorenzo Bernini",
+				"Michelangelo Buonarroti",
+				"Benvenuto Cellini"
+			],
+			"correctIndex": 2,
+			"explanation": "Michelangelo scolpì la Pietà Vaticana tra il 1498 e il 1499, appena ventiquattrenne."
+		},
+		{
+			"id": "dq-mus-01",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quante corde ha normalmente un violino classico?",
+			"options": ["4", "5", "6", "8"],
+			"correctIndex": 0,
+			"explanation": "Il violino ha 4 corde accordate per quinte giuste: Sol, Re, La, Mi."
+		},
+		{
+			"id": "dq-mus-02",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale compositore italiano scrisse le quattro stagioni ('Le quattro stagioni')?",
+			"options": ["Giuseppe Verdi", "Antonio Vivaldi", "Gioachino Rossini", "Giacomo Puccini"],
+			"correctIndex": 1,
+			"explanation": "I quattro concerti per violino compongono l'inizio dell'opera 'Il cimento dell'armonia e dell'inventione' (1725)."
+		},
+		{
+			"id": "dq-mus-03",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale band rock britannica pubblicò l'album 'Abbey Road' nel 1969?",
+			"options": ["The Rolling Stones", "Pink Floyd", "The Beatles", "Led Zeppelin"],
+			"correctIndex": 2,
+			"explanation": "'Abbey Road' fu l'ultimo album registrato in studio dai Beatles."
+		},
+		{
+			"id": "dq-mus-04",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Con quale brano i Måneskin hanno vinto il Festival di Sanremo e l'Eurovision Song Contest 2021?",
+			"options": ["Torna a casa", "Zitti e buoni", "Coraline", "Vent'anni"],
+			"correctIndex": 1,
+			"explanation": "'Zitti e buoni' riportò l'Eurovision in Italia dopo 31 anni."
+		},
+		{
+			"id": "dq-mus-05",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Chi ha composto la musica di celebri colonne sonore come 'Nuovo Cinema Paradiso' e 'C'era una volta il West'?",
+			"options": ["Nino Rota", "Ennio Morricone", "Nicola Piovani", "Armando Trovajoli"],
+			"correctIndex": 1,
+			"explanation": "Ennio Morricone ha firmato oltre 400 colonne sonore tra cinema e televisione."
+		},
+		{
+			"id": "dq-mus-06",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale nota musicale si trova esattamente tra Fa e La nella scala di Do maggiore?",
+			"options": ["Mi", "Sol", "Si", "Re"],
+			"correctIndex": 1,
+			"explanation": "La sequenza della scala di Do maggiore è Do, Re, Mi, Fa, Sol, La, Si."
+		},
+		{
+			"id": "dq-cuc-01",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale formaggio è l'ingrediente tradizionale principale del pesto alla genovese insieme al Parmigiano Reggiano?",
+			"options": ["Pecorino Sardo", "Grana Padano", "Gorgonzola", "Ricotta salata"],
+			"correctIndex": 0,
+			"explanation": "Il disciplinare tradizionale ligure prevede Parmigiano Reggiano e Pecorino Sardo (Fiore Sardo)."
+		},
+		{
+			"id": "dq-cuc-02",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Da quale pianta si ricava lo zafferano?",
+			"options": ["Curcuma longa", "Crocus sativus", "Zingiber officinale", "Hibiscus sabdariffa"],
+			"correctIndex": 1,
+			"explanation": "Lo zafferano si ottiene dagli stimmi essiccati del fiore di Crocus sativus."
+		},
+		{
+			"id": "dq-cuc-03",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale città italiana è considerata la patria del ragù alla bolognese e dei tortellini?",
+			"options": ["Modena", "Parma", "Bologna", "Ferrara"],
+			"correctIndex": 2,
+			"explanation": "La ricetta ufficiale del ragù classico bolognese è depositata presso la Camera di Commercio di Bologna."
+		},
+		{
+			"id": "dq-cuc-04",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale taglio di carne stagionata si usa nella ricetta classica della carbonara romana?",
+			"options": ["Prosciutto crudo", "Guanciale", "Speck", "Lardo di Colonnata"],
+			"correctIndex": 1,
+			"explanation": "La carbonara tradizionale prevede guanciale, tuorli d'uovo, Pecorino Romano e pepe nero."
+		},
+		{
+			"id": "dq-cuc-05",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale Paese è il luogo di origine del sushi nella sua forma moderna (nigiri)?",
+			"options": ["Cina", "Corea del Sud", "Giappone", "Thailandia"],
+			"correctIndex": 2,
+			"explanation": "L'Edomae-zushi (nigiri) nacque a Edo, l'odierna Tokyo, all'inizio del XIX secolo."
+		},
+		{
+			"id": "dq-cuc-06",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale ingrediente dà il caratteristico colore rosso alla salsa harissa nordafricana?",
+			"options": ["Pomodoro concentrato", "Peperoncino rosso", "Barbabietola", "Melagrana"],
+			"correctIndex": 1,
+			"explanation": "L'harissa è una pasta piccante a base di peperoncini rossi, aglio, cumino, coriandolo e olio."
+		},
+		{
+			"id": "dq-tec-01",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Cosa significa l'acronimo 'HTTP' sul web?",
+			"options": [
+				"HyperText Transfer Protocol",
+				"High Transmission Text Process",
+				"Host Terminal Transfer Path",
+				"Hybrid Text Transport Protocol"
+			],
+			"correctIndex": 0,
+			"explanation": "HTTP sta per HyperText Transfer Protocol, il protocollo alla base del World Wide Web."
+		},
+		{
+			"id": "dq-tec-02",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Chi è considerato l'inventore del World Wide Web al CERN nel 1989?",
+			"options": ["Vint Cerf", "Tim Berners-Lee", "Alan Turing", "Linus Torvalds"],
+			"correctIndex": 1,
+			"explanation": "Tim Berners-Lee propose il sistema ipertestuale al CERN di Ginevra nel marzo 1989."
+		},
+		{
+			"id": "dq-tec-03",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quanti bit formano un byte standard?",
+			"options": ["4", "8", "16", "32"],
+			"correctIndex": 1,
+			"explanation": "Un byte è composto da 8 bit e può rappresentare 256 valori distinti."
+		},
+		{
+			"id": "dq-tec-04",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale linguaggio di programmazione è stato creato da Guido van Rossum nel 1991?",
+			"options": ["Java", "Ruby", "Python", "PHP"],
+			"correctIndex": 2,
+			"explanation": "Python prende il nome dal gruppo comico britannico Monty Python."
+		},
+		{
+			"id": "dq-tec-05",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale componente del computer gestisce principalmente il calcolo grafico parallelo e le reti neurali?",
+			"options": ["SSD", "GPU", "BIOS", "PSU"],
+			"correctIndex": 1,
+			"explanation": "La GPU (Graphics Processing Unit) è progettata per elaborazioni altamente parallele."
+		},
+		{
+			"id": "dq-tec-06",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale azienda ingegneristica italiana lanciò nel 1965 la 'Programma 101', considerata tra i primi personal computer?",
+			"options": ["Fiat", "Olivetti", "Pirelli", "Marelli"],
+			"correctIndex": 1,
+			"explanation": "La Olivetti Programma 101 fu progettata dal team di Pier Giorgio Perotto."
+		},
+		{
+			"id": "dq-nat-01",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Qual è il mammifero terrestre più veloce sulle brevi distanze?",
+			"options": ["Leopardo", "Antilocapra", "Ghepardo", "Gazzella di Thomson"],
+			"correctIndex": 2,
+			"explanation": "Il ghepardo può superare i 100–110 km/h durante uno scatto."
+		},
+		{
+			"id": "dq-nat-02",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quanti cuori possiede un polpo?",
+			"options": ["1", "2", "3", "4"],
+			"correctIndex": 2,
+			"explanation": "Il polpo ha tre cuori: due branchiali per ossigenare il sangue e uno sistemico per il corpo."
+		},
+		{
+			"id": "dq-nat-03",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quale animale è l'unico mammifero capace di volo attivo sostenuto?",
+			"options": ["Scoiattolo volante", "Pipistrello", "Lemure volante", "Petauro dello zucchero"],
+			"correctIndex": 1,
+			"explanation": "I chirotteri (pipistrelli) sono gli unici mammiferi capaci di volare attivamente; gli altri planano soltanto."
+		},
+		{
+			"id": "dq-nat-04",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Qual è l'animale più grande mai vissuto sulla Terra di cui si abbia conoscenza?",
+			"options": ["Diplodoco", "Squalo balena", "Balenottera azzurra", "Megalodonte"],
+			"correctIndex": 2,
+			"explanation": "La balenottera azzurra può superare i 30 metri di lunghezza e le 150 tonnellate di peso."
+		},
+		{
+			"id": "dq-nat-05",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quale processo permette alle piante verdi di produrre zuccheri da luce solare, acqua e CO₂?",
+			"options": ["Chemiosintesi", "Fotosintesi clorofilliana", "Traspirazione", "Fermentazione"],
+			"correctIndex": 1,
+			"explanation": "La fotosintesi clorofilliana libera ossigeno e trasforma l'energia solare in energia chimica."
+		},
+		{
+			"id": "dq-nat-06",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Di che colore è in realtà il sangue dei limuli (granchi a ferro di cavallo)?",
+			"options": ["Rosso", "Blu", "Verde", "Incolore"],
+			"correctIndex": 1,
+			"explanation": "Il sangue dei limuli usa emocianina a base di rame invece dell'emoglobina, risultando blu."
+		},
+		{
+			"id": "dq-geo-16",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è la capitale della Svizzera (città federale)?",
+			"options": ["Zurigo", "Ginevra", "Berna", "Basilea"],
+			"correctIndex": 2,
+			"explanation": "Berna è la sede del governo e del parlamento federale svizzero."
+		},
+		{
+			"id": "dq-geo-17",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale fiume attraversa la città di Londra?",
+			"options": ["Severn", "Tamigi", "Mersey", "Tyne"],
+			"correctIndex": 1,
+			"explanation": "Il Tamigi attraversa Londra da ovest verso est fino al Mare del Nord."
+		},
+		{
+			"id": "dq-geo-18",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale Paese sudamericano parla ufficialmente il portoghese?",
+			"options": ["Argentina", "Colombia", "Brasile", "Uruguay"],
+			"correctIndex": 2,
+			"explanation": "Il Brasile è il più grande Paese lusofono del mondo."
+		},
+		{
+			"id": "dq-geo-19",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "In quale regione italiana si trova il Parco Nazionale del Pollino?",
+			"options": [
+				"Puglia e Molise",
+				"Basilicata e Calabria",
+				"Campania e Lazio",
+				"Abruzzo e Marche"
+			],
+			"correctIndex": 1,
+			"explanation": "Il massiccio del Pollino si estende a cavallo tra Basilicata e Calabria."
+		},
+		{
+			"id": "dq-geo-20",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è il Paese più piccolo del mondo per superficie?",
+			"options": ["Principato di Monaco", "San Marino", "Città del Vaticano", "Nauru"],
+			"correctIndex": 2,
+			"explanation": "La Città del Vaticano copre appena 0,49 chilometri quadrati."
+		},
+		{
+			"id": "dq-geo-21",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale mare bagna le coste orientali dell'Italia?",
+			"options": ["Mar Tirreno", "Mar Ligure", "Mar Adriatico", "Mar di Sardegna"],
+			"correctIndex": 2,
+			"explanation": "Il Mar Adriatico separa la penisola italiana dalla penisola balcanica."
+		},
+		{
+			"id": "dq-geo-22",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale monte è la vetta più alta del continente africano?",
+			"options": ["Monte Kenya", "Kilimangiaro", "Atlante", "Ruwenzori"],
+			"correctIndex": 1,
+			"explanation": "Il Kilimangiaro, in Tanzania, raggiunge i 5.895 metri di altitudine."
+		},
+		{
+			"id": "dq-geo-23",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Qual è la capitale della Corea del Sud?",
+			"options": ["Busan", "Incheon", "Seul", "Daegu"],
+			"correctIndex": 2,
+			"explanation": "Seul si trova nel nord-ovest della Corea del Sud, lungo il fiume Han."
+		},
+		{
+			"id": "dq-geo-24",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale canale artificiale collega il Mar Mediterraneo con il Mar Rosso?",
+			"options": ["Canale di Panama", "Canale di Corinto", "Canale di Suez", "Canale di Kiel"],
+			"correctIndex": 2,
+			"explanation": "Inaugurato nel 1869, il Canale di Suez attraversa l'istmo egiziano omonimo."
+		},
+		{
+			"id": "dq-geo-25",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale Stato europeo è noto come la 'Terra dei mille laghi'?",
+			"options": ["Norvegia", "Svezia", "Finlandia", "Estonia"],
+			"correctIndex": 2,
+			"explanation": "La Finlandia conta oltre 180.000 laghi sul proprio territorio."
+		},
+		{
+			"id": "dq-geo-26",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale isola giapponese è la più grande per estensione?",
+			"options": ["Hokkaido", "Kyushu", "Honshu", "Shikoku"],
+			"correctIndex": 2,
+			"explanation": "Honshu ospita Tokyo, Kyoto e Osaka ed è l'isola principale del Giappone."
+		},
+		{
+			"id": "dq-geo-27",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "In quale provincia italiana si trova la città di Matera?",
+			"options": ["Potenza", "Matera", "Taranto", "Bari"],
+			"correctIndex": 1,
+			"explanation": "Matera è capoluogo dell'omonima provincia nella regione Basilicata."
+		},
+		{
+			"id": "dq-geo-28",
+			"topic": "geografia",
+			"topicLabel": "Geografia",
+			"question": "Quale città statunitense è soprannominata 'The Windy City'?",
+			"options": ["New York", "Boston", "Chicago", "Seattle"],
+			"correctIndex": 2,
+			"explanation": "Chicago è storicamente soprannominata 'The Windy City' sulle rive del lago Michigan."
+		},
+		{
+			"id": "dq-sto-16",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In che anno Cristoforo Colombo approdò per la prima volta nelle Americhe?",
+			"options": ["1488", "1492", "1498", "1502"],
+			"correctIndex": 1,
+			"explanation": "La spedizione di Colombo raggiunse l'isola di San Salvador il 12 ottobre 1492."
+		},
+		{
+			"id": "dq-sto-17",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale impero costruì la celebre via commerciale nota come Via della Seta sotto la dinastia Han?",
+			"options": ["Impero Persiano", "Impero Cinese", "Impero Maurya", "Impero Ottomano"],
+			"correctIndex": 1,
+			"explanation": "La dinastia cinese Han aprì stabilmente le rotte carovaniere verso l'Asia centrale e l'Occidente."
+		},
+		{
+			"id": "dq-sto-18",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale sovrano francese era noto come il 'Re Sole'?",
+			"options": ["Luigi XIII", "Luigi XIV", "Luigi XV", "Luigi XVI"],
+			"correctIndex": 1,
+			"explanation": "Luigi XIV di Borbone regnò per oltre 72 anni, costruendo la reggia di Versailles."
+		},
+		{
+			"id": "dq-sto-19",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In quale anno iniziò la Prima Guerra Mondiale?",
+			"options": ["1912", "1914", "1915", "1917"],
+			"correctIndex": 1,
+			"explanation": "Il conflitto scoppiò nel luglio 1914 dopo l'attentato di Sarajevo; l'Italia entrò nel maggio 1915."
+		},
+		{
+			"id": "dq-sto-20",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale reperto egizio permise a Jean-François Champollion di decifrare i geroglifici?",
+			"options": [
+				"Maschera di Tutankhamon",
+				"Stele di Rosetta",
+				"Papiro di Torino",
+				"Obelisco di Luxor"
+			],
+			"correctIndex": 1,
+			"explanation": "La Stele di Rosetta riporta lo stesso decreto in geroglifico, demotico e greco antico."
+		},
+		{
+			"id": "dq-sto-21",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Chi fu il primo presidente degli Stati Uniti d'America?",
+			"options": ["Thomas Jefferson", "John Adams", "George Washington", "Benjamin Franklin"],
+			"correctIndex": 2,
+			"explanation": "George Washington entrò in carica come primo presidente USA nel 1789."
+		},
+		{
+			"id": "dq-sto-22",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In che anno fu presa Porta Pia segnando la fine dello Stato Pontificio e l'annessione di Roma?",
+			"options": ["1861", "1866", "1870", "1878"],
+			"correctIndex": 2,
+			"explanation": "La breccia di Porta Pia avvenne il 20 settembre 1870."
+		},
+		{
+			"id": "dq-sto-23",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale invenzione introdotta in Europa da Johannes Gutenberg intorno al 1450 rivoluzionò la cultura?",
+			"options": [
+				"Il telescopio",
+				"La stampa a caratteri mobili",
+				"La macchina a vapore",
+				"La bussola magnetica"
+			],
+			"correctIndex": 1,
+			"explanation": "La stampa a caratteri mobili di Gutenberg rese i libri accessibili su scala europea."
+		},
+		{
+			"id": "dq-sto-24",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale città ospitò l'Esposizione Universale del 1889 per cui fu costruita la Torre Eiffel?",
+			"options": ["Londra", "Vienna", "Parigi", "Bruxelles"],
+			"correctIndex": 2,
+			"explanation": "La Torre Eiffel fu l'arco d'ingresso dell'Exposition Universelle di Parigi del 1889."
+		},
+		{
+			"id": "dq-sto-25",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Chi guidò l'India verso l'indipendenza nel 1947 attraverso la disobbedienza civile non violenta?",
+			"options": ["Subhas Chandra Bose", "Mahatma Gandhi", "Rabindranath Tagore", "Bhagat Singh"],
+			"correctIndex": 1,
+			"explanation": "Mohandas Karamchand Gandhi guidò il movimento indipendentista con la non violenza (satyagraha)."
+		},
+		{
+			"id": "dq-sto-26",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale popolo antico fondò Cartagine sulle coste dell'attuale Tunisia?",
+			"options": ["Greci", "Fenici", "Etruschi", "Assiri"],
+			"correctIndex": 1,
+			"explanation": "Cartagine fu fondata dai coloni fenici provenienti da Tiro attorno all'814 a.C."
+		},
+		{
+			"id": "dq-sto-27",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "In quale giorno entrò in vigore la Costituzione della Repubblica Italiana?",
+			"options": ["2 giugno 1946", "22 dicembre 1947", "1 gennaio 1948", "25 aprile 1945"],
+			"correctIndex": 2,
+			"explanation": "Approvata dall'Assemblea Costituente nel dicembre 1947, entrò in vigore il 1° gennaio 1948."
+		},
+		{
+			"id": "dq-sto-28",
+			"topic": "storia",
+			"topicLabel": "Storia",
+			"question": "Quale celebre condottiero macedone conquistò l'Impero Persiano fino all'Indo nel IV secolo a.C.?",
+			"options": ["Filippo II", "Alessandro Magno", "Pirro", "Leonida"],
+			"correctIndex": 1,
+			"explanation": "Alessandro III di Macedonia creò in poco più di dieci anni uno dei più vasti imperi dell'antichità."
+		},
+		{
+			"id": "dq-mat-16",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanto vale approssimativamente il rapporto aureo φ (phi)?",
+			"options": ["1,414", "1,618", "2,718", "3,141"],
+			"correctIndex": 1,
+			"explanation": "Il rapporto aureo è (1 + √5) / 2 ≈ 1,61803."
+		},
+		{
+			"id": "dq-mat-17",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è il risultato di (12 + 8) × 3 − 10?",
+			"options": ["40", "50", "60", "70"],
+			"correctIndex": 1,
+			"explanation": "20 × 3 = 60, meno 10 fa 50."
+		},
+		{
+			"id": "dq-mat-18",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanti gradi misura ogni angolo interno di un triangolo equilatero?",
+			"options": ["45°", "60°", "75°", "90°"],
+			"correctIndex": 1,
+			"explanation": "La somma degli angoli di un triangolo è 180°, divisa per 3 fa 60°."
+		},
+		{
+			"id": "dq-mat-19",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è la radice quadrata di 169?",
+			"options": ["11", "12", "13", "14"],
+			"correctIndex": 2,
+			"explanation": "13 × 13 = 169."
+		},
+		{
+			"id": "dq-mat-20",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è il minimo comune multiplo (mcm) tra 6 e 8?",
+			"options": ["12", "16", "24", "48"],
+			"correctIndex": 2,
+			"explanation": "I multipli di 8 sono 8, 16, 24... e 24 è il primo divisibile anche per 6."
+		},
+		{
+			"id": "dq-mat-21",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quale cifra rappresenta il numero romano 'L'?",
+			"options": ["10", "50", "100", "500"],
+			"correctIndex": 1,
+			"explanation": "Nel sistema romano I=1, V=5, X=10, L=50, C=100, D=500, M=1000."
+		},
+		{
+			"id": "dq-mat-22",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Se un'auto viaggia a velocità costante di 90 km/h, quanti chilometri percorre in 40 minuti?",
+			"options": ["45 km", "50 km", "60 km", "75 km"],
+			"correctIndex": 2,
+			"explanation": "40 minuti equivalgono a 2/3 di ora: 90 × 2/3 = 60 km."
+		},
+		{
+			"id": "dq-mat-23",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è l'area di un cerchio di raggio r = 3 cm (in termini di π)?",
+			"options": ["3π cm²", "6π cm²", "9π cm²", "12π cm²"],
+			"correctIndex": 2,
+			"explanation": "Area del cerchio = π × r² = π × 3² = 9π cm²."
+		},
+		{
+			"id": "dq-mat-24",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quale dei seguenti numeri è divisibile sia per 3 sia per 4?",
+			"options": ["18", "28", "36", "42"],
+			"correctIndex": 2,
+			"explanation": "36 / 3 = 12 e 36 / 4 = 9."
+		},
+		{
+			"id": "dq-mat-25",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanti lati ha un ettagono?",
+			"options": ["6", "7", "8", "9"],
+			"correctIndex": 1,
+			"explanation": "Dal greco heptá ('sette'), l'ettagono è un poligono con 7 lati."
+		},
+		{
+			"id": "dq-mat-26",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Quanto vale 7⁰ (7 elevato alla potenza 0)?",
+			"options": ["0", "1", "7", "Non definito"],
+			"correctIndex": 1,
+			"explanation": "Qualsiasi numero diverso da zero elevato a 0 vale sempre 1."
+		},
+		{
+			"id": "dq-mat-27",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è la mediana dell'insieme ordinato {3, 7, 9, 14, 21}?",
+			"options": ["7", "9", "10,8", "14"],
+			"correctIndex": 1,
+			"explanation": "Con 5 elementi ordinati, la mediana è il valore centrale al 3° posto: 9."
+		},
+		{
+			"id": "dq-mat-28",
+			"topic": "matematica",
+			"topicLabel": "Matematica",
+			"question": "Qual è il numero primo immediatamente successivo a 23?",
+			"options": ["25", "27", "29", "31"],
+			"correctIndex": 2,
+			"explanation": "25 = 5×5 e 27 = 3×9; il primo successivo a 23 è 29."
+		},
+		{
+			"id": "dq-sci-16",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale formula chimica corrisponde al comune sale da cucina?",
+			"options": ["KCl", "NaCl", "CaCO₃", "NaHCO₃"],
+			"correctIndex": 1,
+			"explanation": "Il cloruro di sodio (NaCl) è composto da sodio e cloro."
+		},
+		{
+			"id": "dq-sci-17",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale scienziato formulò la teoria della relatività generale nel 1915?",
+			"options": ["Niels Bohr", "Albert Einstein", "Max Planck", "Werner Heisenberg"],
+			"correctIndex": 1,
+			"explanation": "Albert Einstein presentò le equazioni di campo della relatività generale nel novembre 1915."
+		},
+		{
+			"id": "dq-sci-18",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale pianeta del Sistema Solare è noto per il suo esteso sistema di anelli visibili anche con piccoli telescopi?",
+			"options": ["Marte", "Saturno", "Venere", "Mercurio"],
+			"correctIndex": 1,
+			"explanation": "Gli anelli di Saturno sono composti principalmente da ghiaccio d'acqua e polvere."
+		},
+		{
+			"id": "dq-sci-19",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Qual è l'elemento chimico con numero atomico 1?",
+			"options": ["Elio", "Idrogeno", "Litio", "Carbonio"],
+			"correctIndex": 1,
+			"explanation": "L'idrogeno (H) ha un solo protone nel nucleo ed è l'elemento più abbondante nell'universo."
+		},
+		{
+			"id": "dq-sci-20",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale tipo di onda elettromagnetica ha la lunghezza d'onda maggiore?",
+			"options": ["Raggi gamma", "Luce visibile", "Raggi X", "Onde radio"],
+			"correctIndex": 3,
+			"explanation": "Le onde radio occupano l'estremo dello spettro elettromagnetico con frequenze più basse e lunghezze maggiori."
+		},
+		{
+			"id": "dq-sci-21",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Come si chiama il passaggio diretto di una sostanza dallo stato solido allo stato gassoso?",
+			"options": ["Condensazione", "Sublimazione", "Evaporazione", "Fusione"],
+			"correctIndex": 1,
+			"explanation": "La sublimazione avviene senza passare per la fase liquida, come nel ghiaccio secco."
+		},
+		{
+			"id": "dq-sci-22",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale organo del corpo umano produce l'insulina?",
+			"options": ["Fegato", "Rene", "Pancreas", "Milza"],
+			"correctIndex": 2,
+			"explanation": "Le cellule beta delle isole di Langerhans nel pancreas secernono insulina."
+		},
+		{
+			"id": "dq-sci-23",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale unità di misura elettrica esprime la resistenza di un conduttore?",
+			"options": ["Volt", "Ampere", "Ohm", "Coulomb"],
+			"correctIndex": 2,
+			"explanation": "L'ohm (Ω) prende il nome dal fisico tedesco Georg Simon Ohm."
+		},
+		{
+			"id": "dq-sci-24",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quanti cromosomi possiede normalmente una cellula somatica umana diploide?",
+			"options": ["23", "44", "46", "48"],
+			"correctIndex": 2,
+			"explanation": "Il genoma somatico umano contiene 23 coppie di cromosomi, per un totale di 46."
+		},
+		{
+			"id": "dq-sci-25",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale biologo britannico pubblicò 'L'origine delle specie' nel 1859?",
+			"options": ["Gregor Mendel", "Charles Darwin", "Louis Pasteur", "Alexander Fleming"],
+			"correctIndex": 1,
+			"explanation": "Charles Darwin espose la teoria dell'evoluzione per selezione naturale."
+		},
+		{
+			"id": "dq-sci-26",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale gruppo sanguigno è definito 'donatore universale' di globuli rossi?",
+			"options": ["AB+", "O− (Zero negativo)", "A+", "B−"],
+			"correctIndex": 1,
+			"explanation": "I globuli rossi O− sono privi degli antigeni A, B e Rh."
+		},
+		{
+			"id": "dq-sci-27",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Quale gas è principalmente responsabile dell'effetto serra antropogenico a lungo termine?",
+			"options": ["Elio", "Anidride carbonica (CO₂)", "Neon", "Idrogeno"],
+			"correctIndex": 1,
+			"explanation": "La CO₂ emessa da combustibili fossili e deforestazione è il principale forzante climatico."
+		},
+		{
+			"id": "dq-sci-28",
+			"topic": "scienza",
+			"topicLabel": "Scienza",
+			"question": "Qual è il minerale più duro nella scala di Mohs (valore 10)?",
+			"options": ["Quarzo", "Topazio", "Corindone", "Diamante"],
+			"correctIndex": 3,
+			"explanation": "Il diamante occupa il grado massimo (10) nella scala di durezza di Mohs."
+		},
+		{
+			"id": "dq-pop-16",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale serie TV ha per protagonista il professore di chimica Walter White?",
+			"options": ["Better Call Saul", "Breaking Bad", "Dexter", "Ozark"],
+			"correctIndex": 1,
+			"explanation": "Bryan Cranston interpreta Walter White nelle cinque stagioni di Breaking Bad."
+		},
+		{
+			"id": "dq-pop-17",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Come si chiama l'istituto scolastico frequentato da Harry Potter?",
+			"options": ["Beauxbatons", "Durmstrang", "Hogwarts", "Ilvermorny"],
+			"correctIndex": 2,
+			"explanation": "La Scuola di Magia e Stregoneria di Hogwarts si trova in Scozia nei romanzi di J.K. Rowling."
+		},
+		{
+			"id": "dq-pop-18",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale celebre saga cinematografica è ambientata sul pianeta Pandora?",
+			"options": ["Dune", "Avatar", "Interstellar", "Guardians of the Galaxy"],
+			"correctIndex": 1,
+			"explanation": "La saga di Avatar di James Cameron segue il popolo dei Na'vi su Pandora."
+		},
+		{
+			"id": "dq-pop-19",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale personaggio dei videogiochi è un idraulico italo-americano creato da Shigeru Miyamoto?",
+			"options": ["Sonic", "Mario", "Crash Bandicoot", "Mega Man"],
+			"correctIndex": 1,
+			"explanation": "Mario apparve per la prima volta in Donkey Kong nel 1981 (allora chiamato Jumpman)."
+		},
+		{
+			"id": "dq-pop-20",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale film Pixar del 2009 racconta la storia dell'anziano Carl Fredricksen che vola con migliaia di palloncini?",
+			"options": ["WALL-E", "Up", "Coco", "Soul"],
+			"correctIndex": 1,
+			"explanation": "'Up' vinse due premi Oscar, tra cui miglior film d'animazione."
+		},
+		{
+			"id": "dq-pop-21",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale attore interpreta Jack Sparrow nella saga 'Pirati dei Caraibi'?",
+			"options": ["Orlando Bloom", "Johnny Depp", "Geoffrey Rush", "Javier Bardem"],
+			"correctIndex": 1,
+			"explanation": "Johnny Depp debuttò come Capitan Jack Sparrow ne 'La maledizione della prima luna' (2003)."
+		},
+		{
+			"id": "dq-pop-22",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale manga di Eiichiro Oda racconta la ricerca del tesoro leggendario da parte di Monkey D. Luffy?",
+			"options": ["Naruto", "Bleach", "One Piece", "Dragon Ball"],
+			"correctIndex": 2,
+			"explanation": "One Piece è serializzato su Weekly Shōnen Jump dal 1997."
+		},
+		{
+			"id": "dq-pop-23",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale film del 1994 diretto da Quentin Tarantino vinse la Palma d'oro a Cannes?",
+			"options": ["Le iene", "Pulp Fiction", "Jackie Brown", "Kill Bill"],
+			"correctIndex": 1,
+			"explanation": "'Pulp Fiction' vinse anche l'Oscar per la migliore sceneggiatura originale."
+		},
+		{
+			"id": "dq-pop-24",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Come si chiama il droide dorato protocollare di Star Wars compagno inseparabile di R2-D2?",
+			"options": ["BB-8", "C-3PO", "K-2SO", "IG-11"],
+			"correctIndex": 1,
+			"explanation": "C-3PO afferma di conoscere oltre sei milioni di forme di comunicazione."
+		},
+		{
+			"id": "dq-pop-25",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale serie animata italiana del fumettista Zerocalcare è uscita su Netflix nel 2021?",
+			"options": [
+				"Questo mondo non mi renderà cattivo",
+				"Strappare lungo i bordi",
+				"Adrian",
+				"La profezia dell'armadillo"
+			],
+			"correctIndex": 1,
+			"explanation": "'Strappare lungo i bordi' debuttò nel novembre 2021, seguita nel 2023 da 'Questo mondo non mi renderà cattivo'."
+		},
+		{
+			"id": "dq-pop-26",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "In quale gioco da tavolo famoso si acquistano vie e stazioni cercando di mandare in bancarotta gli avversari?",
+			"options": ["Risiko!", "Monopoly", "Cluedo", "Catan"],
+			"correctIndex": 1,
+			"explanation": "Monopoly è tra i giochi da tavolo commerciali più diffusi al mondo dal 1935."
+		},
+		{
+			"id": "dq-pop-27",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale regista italiano ha vinto l'Oscar al miglior film internazionale con 'La grande bellezza'?",
+			"options": ["Matteo Garrone", "Paolo Sorrentino", "Luca Guadagnino", "Giuseppe Tornatore"],
+			"correctIndex": 1,
+			"explanation": "Il film di Paolo Sorrentino vinse l'Oscar nel 2014."
+		},
+		{
+			"id": "dq-pop-28",
+			"topic": "cultura-pop",
+			"topicLabel": "Cultura Pop",
+			"question": "Quale celebre spia britannica è identificata dal codice '007'?",
+			"options": ["Ethan Hunt", "Jason Bourne", "James Bond", "Johnny English"],
+			"correctIndex": 2,
+			"explanation": "James Bond fu creato dallo scrittore Ian Fleming nel 1953."
+		},
+		{
+			"id": "dq-spo-07",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "In quale città si sono svolti i Giochi Olimpici estivi del 2024?",
+			"options": ["Londra", "Los Angeles", "Parigi", "Tokyo"],
+			"correctIndex": 2,
+			"explanation": "Parigi ha ospitato le Olimpiadi nel 2024 a cento anni esatti dall'edizione del 1924."
+		},
+		{
+			"id": "dq-spo-08",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quanti punti vale un tiro libero segnato nel basket?",
+			"options": ["1 punto", "2 punti", "3 punti", "Dipende dal fallo"],
+			"correctIndex": 0,
+			"explanation": "Ogni tiro libero realizzato assegna 1 punto."
+		},
+		{
+			"id": "dq-spo-09",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quale circuito automobilistico italiano ospita storicamente il Gran Premio d'Italia di Formula 1?",
+			"options": ["Imola", "Mugello", "Monza", "Vallelunga"],
+			"correctIndex": 2,
+			"explanation": "L'Autodromo Nazionale di Monza ospita il GP d'Italia quasi ininterrottamente dal 1950."
+		},
+		{
+			"id": "dq-spo-10",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quale nuotatrice italiana è soprannominata la 'Divina' ed è campionessa olimpica nei 200 m stile libero?",
+			"options": [
+				"Simona Quadarella",
+				"Federica Pellegrini",
+				"Benedetta Pilato",
+				"Alessia Filippi"
+			],
+			"correctIndex": 1,
+			"explanation": "Federica Pellegrini conquistò l'oro olimpico a Pechino 2008 e partecipò a cinque finali olimpiche consecutive nella stessa gara."
+		},
+		{
+			"id": "dq-spo-11",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quante buche compongono un giro standard di un campo da golf regolamentare?",
+			"options": ["9", "12", "18", "24"],
+			"correctIndex": 2,
+			"explanation": "Un percorso regolamentare di golf si compone di 18 buche."
+		},
+		{
+			"id": "dq-spo-12",
+			"topic": "sport",
+			"topicLabel": "Sport",
+			"question": "Quale nazionale vinse il Campionato Europeo di calcio UEFA Euro 2020 (disputato nel 2021)?",
+			"options": ["Inghilterra", "Spagna", "Italia", "Francia"],
+			"correctIndex": 2,
+			"explanation": "L'Italia batté l'Inghilterra ai calci di rigore nella finale di Wembley l'11 luglio 2021."
+		},
+		{
+			"id": "dq-art-07",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Chi è l'autore della 'Divina Commedia'?",
+			"options": [
+				"Francesco Petrarca",
+				"Giovanni Boccaccio",
+				"Dante Alighieri",
+				"Ludovico Ariosto"
+			],
+			"correctIndex": 2,
+			"explanation": "Dante Alighieri scrisse il poema diviso in Inferno, Purgatorio e Paradiso."
+		},
+		{
+			"id": "dq-art-08",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Quale pittore olandese dipinse la 'Ragazza con l'orecchino di perla'?",
+			"options": ["Rembrandt", "Johannes Vermeer", "Frans Hals", "Piet Mondrian"],
+			"correctIndex": 1,
+			"explanation": "L'opera di Vermeer del 1665 circa è conservata al museo Mauritshuis dell'Aia."
+		},
+		{
+			"id": "dq-art-09",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Quale scrittore inglese creò il personaggio del detective Sherlock Holmes?",
+			"options": ["Agatha Christie", "Arthur Conan Doyle", "Charles Dickens", "Oscar Wilde"],
+			"correctIndex": 1,
+			"explanation": "Sherlock Holmes esordì nel romanzo 'Uno studio in rosso' nel 1887."
+		},
+		{
+			"id": "dq-art-10",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Quale poeta recanatese scrisse la celebre poesia 'L'infinito'?",
+			"options": ["Giosuè Carducci", "Giovanni Pascoli", "Giacomo Leopardi", "Gabriele D'Annunzio"],
+			"correctIndex": 2,
+			"explanation": "'L'infinito' fa parte dei Piccoli Idilli composti da Giacomo Leopardi nel 1819."
+		},
+		{
+			"id": "dq-art-11",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Quale celebre dipinto di Pablo Picasso del 1937 denuncia il bombardamento di una città basca?",
+			"options": [
+				"Les Demoiselles d'Avignon",
+				"Guernica",
+				"Il vecchio chitarrista",
+				"I tre musici"
+			],
+			"correctIndex": 1,
+			"explanation": "Guernica è esposta al Museo Reina Sofía di Madrid."
+		},
+		{
+			"id": "dq-art-12",
+			"topic": "arte-letteratura",
+			"topicLabel": "Arte & Letteratura",
+			"question": "Chi ha scritto il romanzo distopico '1984'?",
+			"options": ["Aldous Huxley", "Ray Bradbury", "George Orwell", "H.G. Wells"],
+			"correctIndex": 2,
+			"explanation": "Pubblicato nel 1949, '1984' introdusse concetti come il Grande Fratello e la Neolingua."
+		},
+		{
+			"id": "dq-mus-07",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale strumento musicale suonava principalmente Jimi Hendrix?",
+			"options": ["Batteria", "Basso elettrico", "Chitarra elettrica", "Sassofono"],
+			"correctIndex": 2,
+			"explanation": "Jimi Hendrix è universalmente riconosciuto tra i chitarristi più influenti della storia del rock."
+		},
+		{
+			"id": "dq-mus-08",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale cantautore italiano ha scritto e cantato 'La canzone del sole' e 'Emozioni'?",
+			"options": ["Lucio Dalla", "Lucio Battisti", "Fabrizio De André", "Francesco De Gregori"],
+			"correctIndex": 1,
+			"explanation": "Molti dei brani di Lucio Battisti nacquero dal sodalizio artistico con il paroliere Mogol."
+		},
+		{
+			"id": "dq-mus-09",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale opera lirica di Giuseppe Verdi contiene il celebre coro del 'Va, pensiero'?",
+			"options": ["La traviata", "Aida", "Nabucco", "Rigoletto"],
+			"correctIndex": 2,
+			"explanation": "'Nabucco' debuttò al Teatro alla Scala di Milano nel 1842."
+		},
+		{
+			"id": "dq-mus-10",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quanti tasti ha un pianoforte moderno standard da concerto?",
+			"options": ["76", "84", "88", "96"],
+			"correctIndex": 2,
+			"explanation": "Un pianoforte standard ha 88 tasti: 52 bianchi e 36 neri."
+		},
+		{
+			"id": "dq-mus-11",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale cantante britannica pubblicò gli album '21' e '25'?",
+			"options": ["Amy Winehouse", "Adele", "Dua Lipa", "Florence Welch"],
+			"correctIndex": 1,
+			"explanation": "Adele ha intitolato i suoi primi quattro album in studio in base alla propria età: 19, 21, 25 e 30."
+		},
+		{
+			"id": "dq-mus-12",
+			"topic": "musica",
+			"topicLabel": "Musica",
+			"question": "Quale famoso festival musicale italiano si tiene ogni anno al Teatro Ariston?",
+			"options": [
+				"Festivalbar",
+				"Festival di Sanremo",
+				"Concerto del Primo Maggio",
+				"Pistoia Blues"
+			],
+			"correctIndex": 1,
+			"explanation": "Il Festival della Canzone Italiana di Sanremo si svolge dal 1951 (all'Ariston dal 1977)."
+		},
+		{
+			"id": "dq-cuc-07",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale liquore aromatizzato al caffè o vino Marsala si usa tradizionalmente nel tiramisù classico?",
+			"options": [
+				"Limoncello",
+				"Caffè espresso (spesso con Marsala o senza alcol)",
+				"Amaretto di Saronno obbligatorio",
+				"Sambuca"
+			],
+			"correctIndex": 1,
+			"explanation": "La ricetta classica del tiramisù prevede savoiardi inzuppati nel caffè, mascarpone, uova e zucchero."
+		},
+		{
+			"id": "dq-cuc-08",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale ingrediente è la base principale dell'hummus mediorientale?",
+			"options": ["Lenticchie rosse", "Ceci", "Fave secche", "Piselli"],
+			"correctIndex": 1,
+			"explanation": "L'hummus si prepara frullando ceci lessi, salsa tahina (sesamo), limone, olio e aglio."
+		},
+		{
+			"id": "dq-cuc-09",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale pizza napoletana tradizionale prende il nome dalla regina d'Italia nel 1889?",
+			"options": ["Marinara", "Capricciosa", "Margherita", "Diavola"],
+			"correctIndex": 2,
+			"explanation": "La leggenda narra che Raffaele Esposito dedicò la pizza con pomodoro, mozzarella e basilico a Margherita di Savoia."
+		},
+		{
+			"id": "dq-cuc-10",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Da quale frutto si ricava il guacamole messicano?",
+			"options": ["Mango", "Avocado", "Papaya", "Lime"],
+			"correctIndex": 1,
+			"explanation": "Il guacamole è una salsa a base di polpa di avocado schiacciata, lime, sale e spesso pomodoro e coriandolo."
+		},
+		{
+			"id": "dq-cuc-11",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale formaggio erborinato DOP viene prodotto principalmente tra Lombardia e Piemonte?",
+			"options": ["Taleggio", "Gorgonzola", "Asiago", "Fontina"],
+			"correctIndex": 1,
+			"explanation": "Il Gorgonzola DOP prende il nome dall'omonima cittadina alle porte di Milano."
+		},
+		{
+			"id": "dq-cuc-12",
+			"topic": "cucina",
+			"topicLabel": "Cucina & Gastronomia",
+			"question": "Quale metodo di cottura consiste nel cuocere gli alimenti sigillati sottovuoto in acqua a temperatura controllata?",
+			"options": ["Flambé", "Sous-vide", "Bain-marie", "Sauté"],
+			"correctIndex": 1,
+			"explanation": "La tecnica sous-vide permette cotture precise a bassa temperatura preservando umidità e succhi."
+		},
+		{
+			"id": "dq-tec-07",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale formato di file è stato progettato appositamente per grafica vettoriale scalabile sul web?",
+			"options": ["PNG", "JPEG", "SVG", "WebP"],
+			"correctIndex": 2,
+			"explanation": "SVG (Scalable Vector Graphics) descrive forme geometriche tramite XML mantenendo nitidezza a qualsiasi zoom."
+		},
+		{
+			"id": "dq-tec-08",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Cosa indica il protocollo 'HTTPS' rispetto a 'HTTP'?",
+			"options": [
+				"Velocità raddoppiata",
+				"Comunicazione cifrata tramite TLS/SSL",
+				"Trasferimento esclusivo di file video",
+				"Connessione solo su rete locale"
+			],
+			"correctIndex": 1,
+			"explanation": "La 'S' finale indica la cifratura TLS che protegge integrità e riservatezza dei dati scambiati."
+		},
+		{
+			"id": "dq-tec-09",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale sistema operativo open source ha come mascotte il pinguino Tux?",
+			"options": ["FreeBSD", "Linux", "Solaris", "Haiku"],
+			"correctIndex": 1,
+			"explanation": "Tux fu scelto da Linus Torvalds nel 1996 come mascotte del kernel Linux."
+		},
+		{
+			"id": "dq-tec-10",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale codice di stato HTTP indica che una risorsa richiesta non è stata trovata?",
+			"options": ["200", "301", "404", "500"],
+			"correctIndex": 2,
+			"explanation": "404 Not Found segnala che il server non ha trovato la risorsa all'URL richiesto."
+		},
+		{
+			"id": "dq-tec-11",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale tecnologia wireless a corto raggio prende il nome da un re vichingo danese del X secolo?",
+			"options": ["Wi-Fi", "NFC", "Bluetooth", "Zigbee"],
+			"correctIndex": 2,
+			"explanation": "Bluetooth omaggia re Harald Blåtand ('Dente Azzurro'), che unificò le tribù danesi."
+		},
+		{
+			"id": "dq-tec-12",
+			"topic": "tecnologia",
+			"topicLabel": "Tecnologia",
+			"question": "Quale memoria del computer perde tutti i dati quando viene spenta l'alimentazione?",
+			"options": ["SSD NVMe", "RAM", "ROM Flash", "Scheda SD"],
+			"correctIndex": 1,
+			"explanation": "La RAM (Random Access Memory) è una memoria volatile ad accesso rapido."
+		},
+		{
+			"id": "dq-nat-07",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quale uccello migratore compie ogni anno il viaggio più lungo del mondo tra Artide e Antartide?",
+			"options": ["Albatros urlatore", "Sterna artica", "Cicogna bianca", "Falco pellegrino"],
+			"correctIndex": 1,
+			"explanation": "La sterna artica percorre fino a 70.000–90.000 km l'anno tra i due poli."
+		},
+		{
+			"id": "dq-nat-08",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quale albero gigantesco della California detiene il record per il maggior volume di legno singolo?",
+			"options": ["Pino loricato", "Baobab africano", "Sequoia gigante", "Eucalipto regnante"],
+			"correctIndex": 2,
+			"explanation": "La sequoia gigante 'General Sherman' supera gli 83 metri d'altezza e i 1.480 m³ di volume."
+		},
+		{
+			"id": "dq-nat-09",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quale organo permette ai pesci ossei di regolare il proprio galleggiamento in profondità?",
+			"options": ["Linea laterale", "Vescica natatoria", "Opercolo", "Pinna caudale"],
+			"correctIndex": 1,
+			"explanation": "Regolando la quantità di gas nella vescica natatoria, il pesce mantiene la quota senza sforzo."
+		},
+		{
+			"id": "dq-nat-10",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Come comunicano alle compagne la direzione e la distanza dei fiori le api mellifere?",
+			"options": [
+				"Canto ultrasonico",
+				"Danza dell'addome (danza a otto)",
+				"Scie luminose",
+				"Battito delle antenne al buio"
+			],
+			"correctIndex": 1,
+			"explanation": "Karl von Frisch vinse il Nobel nel 1973 decifrando la danza a otto delle api esploratici."
+		},
+		{
+			"id": "dq-nat-11",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quale animale australiano depone le uova pur essendo un mammifero?",
+			"options": ["Canguro rosso", "Koala", "Ornitorinco", "Vombato"],
+			"correctIndex": 2,
+			"explanation": "L'ornitorinco e le echidne appartengono all'ordine dei monotremi, gli unici mammiferi ovipari."
+		},
+		{
+			"id": "dq-nat-12",
+			"topic": "natura",
+			"topicLabel": "Natura & Animali",
+			"question": "Quale gas assorbono principalmente le foreste durante la fotosintesi diurna?",
+			"options": ["Metano", "Azoto", "Anidride carbonica", "Ozono"],
+			"correctIndex": 2,
+			"explanation": "Durante la fotosintesi le piante assorbono CO₂ atmosferica e rilasciano ossigeno."
+		}
+	]
+}

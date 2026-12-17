@@ -27,6 +27,7 @@ import { surveyRepository, type SurveyRepository } from './repositories/surveyRe
 import { userRepository, type UserRepository } from './repositories/userRepository.js';
 import { createAdminRouter } from './routes/admin.js';
 import { createDailyRouter } from './routes/daily.js';
+import { createGameDataRouter } from './routes/gameData.js';
 import { createGamesRouter } from './routes/games.js';
 import { createHealthRouter } from './routes/health.js';
 import { createInternalRouter } from './routes/internal.js';
@@ -35,6 +36,10 @@ import { createSurveyRouter } from './routes/survey.js';
 import { createUnsubscribeRouter } from './routes/unsubscribe.js';
 import { createUsersRouter } from './routes/users.js';
 import { createAdminService, type AdminService } from './services/adminService.js';
+import {
+	gameContentService as defaultGameContentService,
+	type GameContentService
+} from './services/gameContentService.js';
 import { leaderboardService, type LeaderboardService } from './services/leaderboardService.js';
 import { userService, type UserService } from './services/userService.js';
 
@@ -56,6 +61,7 @@ export interface AppDependencies {
 	userService?: UserService;
 	adminService?: AdminService;
 	leaderboardService?: LeaderboardService;
+	gameContentService?: GameContentService;
 }
 
 export function createApp(deps: AppDependencies = {}): Hono {
@@ -86,6 +92,7 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	const resolvedDailyChallengeRepo = deps.dailyChallengeRepository ?? dailyChallengeRepository;
 	const resolvedSurveyRepo = deps.surveyRepository ?? surveyRepository;
 	const resolvedUserService = deps.userService ?? userService;
+	const resolvedGameContentService = deps.gameContentService ?? defaultGameContentService;
 	const resolvedUnsubscribeSecret =
 		deps.unsubscribeSecret ?? env?.BETTER_AUTH_SECRET ?? 'dev-unsubscribe-secret-fallback';
 	const resolvedAdminService =
@@ -147,6 +154,13 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	);
 
 	app.route(
+		'/api/v1/game-data',
+		createGameDataRouter({
+			gameContentService: resolvedGameContentService
+		})
+	);
+
+	app.route(
 		'/api/v1/survey',
 		createSurveyRouter({
 			surveyRepository: resolvedSurveyRepo,
@@ -168,6 +182,7 @@ export function createApp(deps: AppDependencies = {}): Hono {
 		createAdminRouter({
 			userService: resolvedUserService,
 			adminService: resolvedAdminService,
+			gameContentService: resolvedGameContentService,
 			requireAdmin,
 			requireSuperAdmin
 		})

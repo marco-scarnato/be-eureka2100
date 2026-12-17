@@ -1,0 +1,2400 @@
+{
+	"spectra": [
+		{
+			"id": "temp-cibo",
+			"leftLabel": "Ghiacciato",
+			"rightLabel": "Bollente",
+			"category": "Cibo & Bevande",
+			"items": [
+				{
+					"name": "Cubetto di ghiaccio",
+					"value": 0,
+					"aliases": ["ghiaccio", "ghiacciolo"],
+					"note": "Sotto zero, puro freddo."
+				},
+				{
+					"name": "Granita al limone",
+					"value": 1,
+					"aliases": ["granita"],
+					"note": "Appena sopra lo zero."
+				},
+				{
+					"name": "Gelato artigianale",
+					"value": 1,
+					"aliases": ["gelato", "sorbetto"],
+					"note": "Conservato ben al di sotto dello zero di servizio."
+				},
+				{
+					"name": "Birra alla spina",
+					"value": 2,
+					"aliases": ["birra fredda", "birra"],
+					"note": "Servita ben fredda intorno ai 4 gradi."
+				},
+				{
+					"name": "Acqua di frigorifero",
+					"value": 2,
+					"aliases": ["acqua fredda"],
+					"note": "Fresca da frigo."
+				},
+				{
+					"name": "Insalata caprese",
+					"value": 3,
+					"aliases": ["caprese", "insalata"],
+					"note": "Piatto fresco di stagione."
+				},
+				{
+					"name": "Frutta a temperatura ambiente",
+					"value": 4,
+					"aliases": ["mela", "banana"],
+					"note": "Leggermente fresca."
+				},
+				{
+					"name": "Acqua tiepida",
+					"value": 5,
+					"aliases": ["acqua ambiente", "pane"],
+					"note": "Proprio a metà tra freddo e caldo."
+				},
+				{
+					"name": "Cornetto appena sfornato",
+					"value": 6,
+					"aliases": ["cornetto", "brioche"],
+					"note": "Caldo e piacevole al morso."
+				},
+				{
+					"name": "Pizza margherita",
+					"value": 7,
+					"aliases": ["pizza"],
+					"note": "Calda dal forno, ma subito mangiabile."
+				},
+				{
+					"name": "Pasta al pomodoro",
+					"value": 7,
+					"aliases": ["spaghetti", "pasta"],
+					"note": "Servita calda e fumante."
+				},
+				{
+					"name": "Cappuccino",
+					"value": 8,
+					"aliases": ["latte caldo"],
+					"note": "Schiuma calda attorno ai 65 gradi."
+				},
+				{
+					"name": "Caffè espresso",
+					"value": 9,
+					"aliases": ["espresso", "caffe", "caffè"],
+					"note": "Molto caldo appena estratto."
+				},
+				{
+					"name": "Tè appena infuso",
+					"value": 9,
+					"aliases": ["te", "tè", "tisana"],
+					"note": "Quasi a punto di ebollizione."
+				},
+				{
+					"name": "Brodo in ebollizione",
+					"value": 10,
+					"aliases": ["acqua bollente", "zuppa bollente", "brodo"],
+					"note": "100 gradi pieni!"
+				}
+			]
+		},
+		{
+			"id": "velocita-animali",
+			"leftLabel": "Lentissimo",
+			"rightLabel": "Velocissimo",
+			"category": "Animali",
+			"items": [
+				{ "name": "Lumaca", "value": 0, "aliases": ["chiocciola"], "note": "Circa 0,05 km/h." },
+				{ "name": "Bradipo", "value": 1, "aliases": [], "note": "Il re della calma sugli alberi." },
+				{
+					"name": "Tartaruga",
+					"value": 2,
+					"aliases": ["testuggine"],
+					"note": "Lenta ma costante."
+				},
+				{ "name": "Riccio", "value": 3, "aliases": [], "note": "Piccoli passi nel sottobosco." },
+				{
+					"name": "Anatra",
+					"value": 4,
+					"aliases": ["papera"],
+					"note": "Tranquilla sull'acqua, agile in volo."
+				},
+				{
+					"name": "Cane da passeggio",
+					"value": 5,
+					"aliases": ["cane"],
+					"note": "Corsa moderata intorno ai 30 km/h."
+				},
+				{ "name": "Volpe", "value": 6, "aliases": [], "note": "Scattante fino a 45 km/h." },
+				{
+					"name": "Cavallo al galoppo",
+					"value": 7,
+					"aliases": ["cavallo"],
+					"note": "Raggiunge 60–70 km/h."
+				},
+				{
+					"name": "Lepre",
+					"value": 7,
+					"aliases": ["coniglio"],
+					"note": "Scatti rapidi oltre 65 km/h."
+				},
+				{
+					"name": "Gazzella",
+					"value": 8,
+					"aliases": ["antelope"],
+					"note": "Fino a 80–90 km/h nella savana."
+				},
+				{
+					"name": "Ghepardo",
+					"value": 9,
+					"aliases": [],
+					"note": "Oltre 110 km/h sulla terraferma."
+				},
+				{
+					"name": "Aquila reale in picchiata",
+					"value": 9,
+					"aliases": ["aquila"],
+					"note": "Picchiata velocissima dai cieli."
+				},
+				{
+					"name": "Falco pellegrino",
+					"value": 10,
+					"aliases": ["falco"],
+					"note": "Oltre 300 km/h in picchiata."
+				}
+			]
+		},
+		{
+			"id": "prezzo-oggetti",
+			"leftLabel": "Economico",
+			"rightLabel": "Di lusso",
+			"category": "Oggetti & Spese",
+			"items": [
+				{
+					"name": "Matita",
+					"value": 0,
+					"aliases": ["graffetta", "stuzzicadenti"],
+					"note": "Costa pochi centesimi."
+				},
+				{
+					"name": "Caffè al banco",
+					"value": 1,
+					"aliases": ["caffe", "caffè", "gomma da masticare"],
+					"note": "Circa 1 euro e venti."
+				},
+				{
+					"name": "Biglietto del bus",
+					"value": 2,
+					"aliases": ["quotidiano", "giornale"],
+					"note": "Spesa minima quotidiana."
+				},
+				{
+					"name": "Libro tascabile",
+					"value": 3,
+					"aliases": ["libro", "pizza"],
+					"note": "Intorno ai 10–15 euro."
+				},
+				{
+					"name": "Zaino da scuola",
+					"value": 4,
+					"aliases": ["zaino", "camicia"],
+					"note": "Fascia media accessibile."
+				},
+				{
+					"name": "Scarpe da ginnastica",
+					"value": 5,
+					"aliases": ["sneaker", "scarpe"],
+					"note": "Prezzo intermedio intorno ai 90 euro."
+				},
+				{
+					"name": "Bicicletta da città",
+					"value": 6,
+					"aliases": ["bicicletta", "bici"],
+					"note": "Acquisto ponderato da qualche centinaio di euro."
+				},
+				{
+					"name": "Smartphone top di gamma",
+					"value": 7,
+					"aliases": ["smartphone", "telefono", "computer"],
+					"note": "Oltre mille euro."
+				},
+				{
+					"name": "Scooter elettrico",
+					"value": 8,
+					"aliases": ["moto", "vespa"],
+					"note": "Diverse migliaia di euro."
+				},
+				{
+					"name": "Orologio di alta orologeria",
+					"value": 9,
+					"aliases": ["rolex", "orologio di lusso"],
+					"note": "Bene di lusso da collezione."
+				},
+				{
+					"name": "Auto sportiva di lusso",
+					"value": 9,
+					"aliases": ["ferrari", "supercar"],
+					"note": "Centinaia di migliaia di euro."
+				},
+				{
+					"name": "Yacht privato",
+					"value": 10,
+					"aliases": ["yacht", "jet privato"],
+					"note": "Lusso estremo multimilionario."
+				}
+			]
+		},
+		{
+			"id": "dimensione-oggetti",
+			"leftLabel": "Minuscolo",
+			"rightLabel": "Enorme",
+			"category": "Misure",
+			"items": [
+				{
+					"name": "Granello di sabbia",
+					"value": 0,
+					"aliases": ["formica", "polvere"],
+					"note": "Appena visibile a occhio nudo."
+				},
+				{
+					"name": "Chicco di riso",
+					"value": 1,
+					"aliases": ["riso", "bottone"],
+					"note": "Pochi millimetri."
+				},
+				{
+					"name": "Moneta da 1 euro",
+					"value": 2,
+					"aliases": ["moneta", "chiave"],
+					"note": "Sta comodamente tra due dita."
+				},
+				{
+					"name": "Tazzina da caffè",
+					"value": 3,
+					"aliases": ["tazzina", "mela"],
+					"note": "Sta in una mano."
+				},
+				{
+					"name": "Pallone da calcio",
+					"value": 4,
+					"aliases": ["pallone", "zaino"],
+					"note": "Circa 22 centimetri."
+				},
+				{
+					"name": "Bicicletta",
+					"value": 5,
+					"aliases": ["sedia", "tavolo"],
+					"note": "Dimensione umana quotidiana."
+				},
+				{
+					"name": "Automobile",
+					"value": 6,
+					"aliases": ["auto", "macchina"],
+					"note": "Circa 4 metri di lunghezza."
+				},
+				{
+					"name": "Autobus urbano",
+					"value": 7,
+					"aliases": ["autobus", "camion"],
+					"note": "Circa 12 metri."
+				},
+				{
+					"name": "Balenottera azzurra",
+					"value": 8,
+					"aliases": ["balena", "aereo"],
+					"note": "Oltre 25–30 metri."
+				},
+				{
+					"name": "Grattacielo",
+					"value": 9,
+					"aliases": ["torre", "stadio"],
+					"note": "Centinaia di metri."
+				},
+				{
+					"name": "Montagna",
+					"value": 10,
+					"aliases": ["monte bianco", "pianeta"],
+					"note": "Scala geografica colossale."
+				}
+			]
+		},
+		{
+			"id": "rumore-suoni",
+			"leftLabel": "Silenzioso",
+			"rightLabel": "Assordante",
+			"category": "Suoni",
+			"items": [
+				{
+					"name": "Neve che cade",
+					"value": 0,
+					"aliases": ["neve", "biblioteca vuota"],
+					"note": "Silenzio ovattato."
+				},
+				{
+					"name": "Sussurro",
+					"value": 1,
+					"aliases": ["bisbiglio", "respiro"],
+					"note": "Appena udibile a poca distanza."
+				},
+				{
+					"name": "Ticchettio dell'orologio",
+					"value": 2,
+					"aliases": ["orologio", "fruscio di foglie"],
+					"note": "Suono lieve e costante."
+				},
+				{
+					"name": "Pioggia leggera",
+					"value": 3,
+					"aliases": ["pioggia", "frigorifero"],
+					"note": "Sottofondo rilassante."
+				},
+				{
+					"name": "Conversazione tranquilla",
+					"value": 4,
+					"aliases": ["dialogo", "ufficio"],
+					"note": "Circa 55 decibel."
+				},
+				{
+					"name": "Televisore ad alto volume",
+					"value": 5,
+					"aliases": ["tv", "aspirapolvere"],
+					"note": "Medio-forte in una stanza."
+				},
+				{
+					"name": "Traffico cittadino",
+					"value": 6,
+					"aliases": ["traffico", "clacson"],
+					"note": "Rumore urbano intenso."
+				},
+				{
+					"name": "Treno in stazione",
+					"value": 7,
+					"aliases": ["treno", "asciugacapelli"],
+					"note": "Difficile parlare vicino."
+				},
+				{
+					"name": "Sirena dell'ambulanza",
+					"value": 8,
+					"aliases": ["sirena", "motosega"],
+					"note": "Molto forte e penetrante."
+				},
+				{
+					"name": "Concerto rock sotto il palco",
+					"value": 9,
+					"aliases": ["concerto", "tuono"],
+					"note": "Oltre 110 decibel."
+				},
+				{
+					"name": "Aereo al decollo",
+					"value": 10,
+					"aliases": ["aereo", "razzo"],
+					"note": "Vicino alla soglia del dolore acustico."
+				}
+			]
+		},
+		{
+			"id": "peso-cose",
+			"leftLabel": "Leggerissimo",
+			"rightLabel": "Pesantissimo",
+			"category": "Misure",
+			"items": [
+				{
+					"name": "Piuma",
+					"value": 0,
+					"aliases": ["foglio di carta", "petalo"],
+					"note": "Meno di un grammo."
+				},
+				{ "name": "Matita", "value": 1, "aliases": ["chiave", "moneta"], "note": "Pochi grammi." },
+				{
+					"name": "Smartphone",
+					"value": 2,
+					"aliases": ["mela", "telefono"],
+					"note": "Circa 200 grammi."
+				},
+				{
+					"name": "Bottiglia d'acqua da 1 litro",
+					"value": 3,
+					"aliases": ["bottiglia", "libro"],
+					"note": "Un chilogrammo."
+				},
+				{
+					"name": "Gatto adulto",
+					"value": 4,
+					"aliases": ["gatto", "zaino pieno"],
+					"note": "Circa 4–5 kg."
+				},
+				{
+					"name": "Valigia da stiva",
+					"value": 5,
+					"aliases": ["valigia", "bicicletta"],
+					"note": "Sui 15–20 kg."
+				},
+				{
+					"name": "Lavatrice",
+					"value": 6,
+					"aliases": ["frigorifero", "divano"],
+					"note": "Circa 70 kg."
+				},
+				{
+					"name": "Pianoforte a coda",
+					"value": 7,
+					"aliases": ["pianoforte", "moto"],
+					"note": "Intorno ai 300–400 kg."
+				},
+				{
+					"name": "Automobile",
+					"value": 8,
+					"aliases": ["macchina", "auto"],
+					"note": "Circa 1,5 tonnellate."
+				},
+				{
+					"name": "Elefante africano",
+					"value": 9,
+					"aliases": ["elefante", "camion"],
+					"note": "Oltre 5 tonnellate."
+				},
+				{
+					"name": "Nave da crociera",
+					"value": 10,
+					"aliases": ["nave", "balena"],
+					"note": "Decine di migliaia di tonnellate."
+				}
+			]
+		},
+		{
+			"id": "dolce-amaro",
+			"leftLabel": "Amaro",
+			"rightLabel": "Dolcissimo",
+			"category": "Cibo & Bevande",
+			"items": [
+				{
+					"name": "Caffè amaro ristretto",
+					"value": 0,
+					"aliases": ["caffe amaro", "radicchio", "cicoria"],
+					"note": "Amaro puro e deciso."
+				},
+				{
+					"name": "Cioccolato fondente 90%",
+					"value": 1,
+					"aliases": ["fondente", "rucola"],
+					"note": "Cacao quasi puro."
+				},
+				{
+					"name": "Pompelmo",
+					"value": 2,
+					"aliases": ["carciofo", "birra ipa"],
+					"note": "Nota amarognola netta."
+				},
+				{
+					"name": "Cioccolato fondente 70%",
+					"value": 3,
+					"aliases": ["cioccolato fondente"],
+					"note": "Equilibrio amarognolo."
+				},
+				{
+					"name": "Mandorla",
+					"value": 4,
+					"aliases": ["noce", "latte"],
+					"note": "Quasi neutro, delicato."
+				},
+				{
+					"name": "Mela verde",
+					"value": 5,
+					"aliases": ["mela", "yogurt"],
+					"note": "Equilibrio tra fresco e dolce."
+				},
+				{
+					"name": "Arancia dolce",
+					"value": 6,
+					"aliases": ["arancia", "fragola"],
+					"note": "Dolcezza naturale moderata."
+				},
+				{
+					"name": "Cornetto alla crema",
+					"value": 7,
+					"aliases": ["cornetto", "gelato"],
+					"note": "Pasticceria dolce."
+				},
+				{
+					"name": "Tiramisù",
+					"value": 8,
+					"aliases": ["torta", "cannolo"],
+					"note": "Dessert ricco e zuccherino."
+				},
+				{
+					"name": "Miele millefiori",
+					"value": 9,
+					"aliases": ["miele", "marmellata"],
+					"note": "Concentrato naturale di zuccheri."
+				},
+				{
+					"name": "Zucchero filato",
+					"value": 10,
+					"aliases": ["zucchero", "caramella"],
+					"note": "Dolcezza pura al 100%."
+				}
+			]
+		},
+		{
+			"id": "antico-futuristico",
+			"leftLabel": "Antichissimo",
+			"rightLabel": "Futuristico",
+			"category": "Storia & Tech",
+			"items": [
+				{
+					"name": "Pittura rupestre",
+					"value": 0,
+					"aliases": ["clava", "pietra scheggiata"],
+					"note": "Preistoria remota."
+				},
+				{
+					"name": "Piramidi d'Egitto",
+					"value": 1,
+					"aliases": ["piramide", "geroglifici"],
+					"note": "Oltre 4.500 anni fa."
+				},
+				{
+					"name": "Colosseo",
+					"value": 2,
+					"aliases": ["anfiteatro", "pergamena"],
+					"note": "Antica Roma."
+				},
+				{
+					"name": "Castello medievale",
+					"value": 3,
+					"aliases": ["castello", "armatura"],
+					"note": "Medioevo."
+				},
+				{
+					"name": "Stampa a caratteri mobili",
+					"value": 4,
+					"aliases": ["bussola", "caravella"],
+					"note": "Rinascimento."
+				},
+				{
+					"name": "Macchina a vapore",
+					"value": 5,
+					"aliases": ["treno a vapore", "telegrafo"],
+					"note": "Ottocento industriale."
+				},
+				{
+					"name": "Telefono fisso a disco",
+					"value": 6,
+					"aliases": ["radio", "vinile"],
+					"note": "Novecento classico."
+				},
+				{
+					"name": "Personal computer",
+					"value": 7,
+					"aliases": ["internet", "cd"],
+					"note": "Fine Novecento / anni 2000."
+				},
+				{
+					"name": "Smartphone pieghevole",
+					"value": 8,
+					"aliases": ["smartphone", "drone"],
+					"note": "Tecnologia contemporanea avanzata."
+				},
+				{
+					"name": "Auto a guida autonoma",
+					"value": 9,
+					"aliases": ["robot", "intelligenza artificiale"],
+					"note": "Frontiera attuale."
+				},
+				{
+					"name": "Astronave interstellare",
+					"value": 10,
+					"aliases": ["teletrasporto", "colonia su marte"],
+					"note": "Fantascienza pura."
+				}
+			]
+		},
+		{
+			"id": "pericoloso",
+			"leftLabel": "Innocuo",
+			"rightLabel": "Pericolosissimo",
+			"category": "Natura & Avventura",
+			"items": [
+				{
+					"name": "Cuscino di piume",
+					"value": 0,
+					"aliases": ["cuscino", "peluche"],
+					"note": "Zero rischi."
+				},
+				{
+					"name": "Farfalla",
+					"value": 1,
+					"aliases": ["coccinella", "pesce rosso"],
+					"note": "Totalmente pacifica."
+				},
+				{
+					"name": "Gatto domestico",
+					"value": 2,
+					"aliases": ["gatto", "criceto"],
+					"note": "Al massimo un graffio."
+				},
+				{
+					"name": "Ortica",
+					"value": 3,
+					"aliases": ["ape", "vespa"],
+					"note": "Fastidiosa ma raramente grave."
+				},
+				{
+					"name": "Coltello da cucina",
+					"value": 4,
+					"aliases": ["coltello", "scala"],
+					"note": "Richiede attenzione."
+				},
+				{
+					"name": "Cinghiale",
+					"value": 5,
+					"aliases": ["medusa", "vipera"],
+					"note": "Può diventare rischioso se provocato."
+				},
+				{
+					"name": "Sci fuori pista",
+					"value": 6,
+					"aliases": ["arrampicata", "paracadutismo"],
+					"note": "Attività ad alto rischio."
+				},
+				{
+					"name": "Squalo bianco",
+					"value": 7,
+					"aliases": ["squalo", "orso"],
+					"note": "Grande predatore."
+				},
+				{
+					"name": "Tempesta in alto mare",
+					"value": 8,
+					"aliases": ["uragano", "valanga"],
+					"note": "Forza naturale estrema."
+				},
+				{
+					"name": "Vulcano in eruzione",
+					"value": 9,
+					"aliases": ["vulcano", "lava"],
+					"note": "Pericolo letale immediato."
+				},
+				{
+					"name": "Asteroide in rotta di collisione",
+					"value": 10,
+					"aliases": ["asteroide", "buco nero"],
+					"note": "Minaccia planetaria."
+				}
+			]
+		},
+		{
+			"id": "tempo-durata",
+			"leftLabel": "Istantaneo",
+			"rightLabel": "Eterno",
+			"category": "Tempo",
+			"items": [
+				{
+					"name": "Battito di ciglia",
+					"value": 0,
+					"aliases": ["lampo", "scintilla"],
+					"note": "Frazione di secondo."
+				},
+				{
+					"name": "Sbadiglio",
+					"value": 1,
+					"aliases": ["starnuto", "respiro"],
+					"note": "Qualche secondo."
+				},
+				{
+					"name": "Caffè al banco",
+					"value": 2,
+					"aliases": ["canzone", "doccia"],
+					"note": "Pochi minuti."
+				},
+				{
+					"name": "Partita di calcio",
+					"value": 3,
+					"aliases": ["film", "pranzo"],
+					"note": "Circa 90–120 minuti."
+				},
+				{
+					"name": "Giornata lavorativa",
+					"value": 4,
+					"aliases": ["viaggio in treno", "giornata"],
+					"note": "Mezza giornata o poco più."
+				},
+				{
+					"name": "Weekend fuori porta",
+					"value": 5,
+					"aliases": ["fine settimana", "vacanza"],
+					"note": "Qualche giorno."
+				},
+				{
+					"name": "Estate scolastica",
+					"value": 6,
+					"aliases": ["stagione", "trimestre"],
+					"note": "Circa 3 mesi."
+				},
+				{
+					"name": "Ciclo olimpico",
+					"value": 7,
+					"aliases": ["laurea", "olimpiadi"],
+					"note": "4 anni."
+				},
+				{ "name": "Vita umana", "value": 8, "aliases": ["secolo"], "note": "Circa 80–100 anni." },
+				{
+					"name": "Storia di una civiltà",
+					"value": 9,
+					"aliases": ["millennio", "era"],
+					"note": "Migliaia di anni."
+				},
+				{
+					"name": "Vita di una stella",
+					"value": 10,
+					"aliases": ["universo", "eternità"],
+					"note": "Miliardi di anni."
+				}
+			]
+		},
+		{
+			"id": "luminosita",
+			"leftLabel": "Buio totale",
+			"rightLabel": "Accecante",
+			"category": "Natura & Luce",
+			"items": [
+				{
+					"name": "Grotta sotterranea",
+					"value": 0,
+					"aliases": ["grotta", "cantina buia"],
+					"note": "Assenza totale di luce."
+				},
+				{
+					"name": "Notte senza luna",
+					"value": 1,
+					"aliases": ["notte", "cielo stellato"],
+					"note": "Solo tenue luce stellare."
+				},
+				{
+					"name": "Candela accesa",
+					"value": 2,
+					"aliases": ["candela", "lumino"],
+					"note": "Luce calda e soffusa."
+				},
+				{
+					"name": "Luna piena",
+					"value": 3,
+					"aliases": ["luna", "abat-jour"],
+					"note": "Illumina dolcemente la notte."
+				},
+				{
+					"name": "Lampioncino stradale",
+					"value": 4,
+					"aliases": ["lampione", "schermo telefono"],
+					"note": "Luce artificiale moderata."
+				},
+				{
+					"name": "Ufficio illuminato",
+					"value": 5,
+					"aliases": ["lampadario", "stanza"],
+					"note": "Illuminazione standard."
+				},
+				{
+					"name": "Giornata nuvolosa",
+					"value": 6,
+					"aliases": ["cielo coperto", "alba"],
+					"note": "Luce diffusa diurna."
+				},
+				{
+					"name": "Faro abbagliante",
+					"value": 7,
+					"aliases": ["faro auto", "torcia"],
+					"note": "Fascio diretto fastidioso."
+				},
+				{
+					"name": "Mattina d'estate al mare",
+					"value": 8,
+					"aliases": ["spiaggia", "neve al sole"],
+					"note": "Molto luminosa, servono occhiali."
+				},
+				{
+					"name": "Flash fotografico negli occhi",
+					"value": 9,
+					"aliases": ["flash", "saldatrice"],
+					"note": "Abbagliamento improvviso."
+				},
+				{
+					"name": "Sole allo zenit",
+					"value": 10,
+					"aliases": ["sole", "supernova"],
+					"note": "Impossibile guardarlo direttamente."
+				}
+			]
+		},
+		{
+			"id": "durezza",
+			"leftLabel": "Morbidissimo",
+			"rightLabel": "Indistruttibile",
+			"category": "Materiali",
+			"items": [
+				{
+					"name": "Nuvola di cotone",
+					"value": 0,
+					"aliases": ["cotone", "panna montata"],
+					"note": "Soffice al massimo."
+				},
+				{
+					"name": "Spugna da bagno",
+					"value": 1,
+					"aliases": ["spugna", "cuscino"],
+					"note": "Si comprime con un dito."
+				},
+				{
+					"name": "Burro a temperatura ambiente",
+					"value": 2,
+					"aliases": ["burro", "pane fresco"],
+					"note": "Cede subito al tatto."
+				},
+				{
+					"name": "Gomma da cancellare",
+					"value": 3,
+					"aliases": ["gomma", "formaggio"],
+					"note": "Flessibile ma compatta."
+				},
+				{
+					"name": "Plastica rigida",
+					"value": 4,
+					"aliases": ["plastica", "cuoio"],
+					"note": "Mantiene la forma."
+				},
+				{
+					"name": "Legno di pino",
+					"value": 5,
+					"aliases": ["legno", "tavolo"],
+					"note": "Solido ma lavorabile."
+				},
+				{
+					"name": "Marmo",
+					"value": 6,
+					"aliases": ["pietra", "mattone"],
+					"note": "Pietra compatta."
+				},
+				{
+					"name": "Vetro temperato",
+					"value": 7,
+					"aliases": ["vetro", "ceramica"],
+					"note": "Molto duro ma fragile agli urti netti."
+				},
+				{
+					"name": "Acciaio",
+					"value": 8,
+					"aliases": ["ferro", "titanio"],
+					"note": "Lega metallica resistentissima."
+				},
+				{
+					"name": "Granito",
+					"value": 9,
+					"aliases": ["quarzo", "tungsteno"],
+					"note": "Tra le rocce e metalli più duri."
+				},
+				{
+					"name": "Diamante",
+					"value": 10,
+					"aliases": [],
+					"note": "Massimo della scala di Mohs (10/10)."
+				}
+			]
+		},
+		{
+			"id": "piccante",
+			"leftLabel": "Delicato",
+			"rightLabel": "Infuocato",
+			"category": "Cibo & Bevande",
+			"items": [
+				{
+					"name": "Latte fresco",
+					"value": 0,
+					"aliases": ["latte", "riso in bianco"],
+					"note": "Zero piccantezza."
+				},
+				{
+					"name": "Mozzarella",
+					"value": 1,
+					"aliases": ["ricotta", "patate lesse"],
+					"note": "Gusto dolce e lattiginoso."
+				},
+				{
+					"name": "Basilico",
+					"value": 2,
+					"aliases": ["origano", "prezzemolo"],
+					"note": "Solo aromatico."
+				},
+				{
+					"name": "Pepe nero",
+					"value": 3,
+					"aliases": ["pepe", "zenzero"],
+					"note": "Pizzicore lieve."
+				},
+				{
+					"name": "Rucola selvatica",
+					"value": 4,
+					"aliases": ["rucola", "senape dolce"],
+					"note": "Nota vivace."
+				},
+				{
+					"name": "Salame piccante",
+					"value": 5,
+					"aliases": ["diavola", "arrabbiata"],
+					"note": "Piccantezza media da pizzeria."
+				},
+				{
+					"name": "Nduja calabrese",
+					"value": 6,
+					"aliases": ["nduja", "'nduja", "wasabi"],
+					"note": "Decisa e avvolgente."
+				},
+				{
+					"name": "Peperoncino di Cayenna",
+					"value": 7,
+					"aliases": ["peperoncino", "tabasco"],
+					"note": "Scalda subito il palato."
+				},
+				{
+					"name": "Peperoncino Habanero",
+					"value": 8,
+					"aliases": ["habanero", "curry piccante"],
+					"note": "Molto intenso."
+				},
+				{
+					"name": "Salsa al Ghost Pepper",
+					"value": 9,
+					"aliases": ["ghost pepper"],
+					"note": "Estremo per esperti."
+				},
+				{
+					"name": "Carolina Reaper",
+					"value": 10,
+					"aliases": ["capsaicina pura"],
+					"note": "Tra i peperoncini più piccanti al mondo."
+				}
+			]
+		},
+		{
+			"id": "affollato",
+			"leftLabel": "Deserto",
+			"rightLabel": "Gremito",
+			"category": "Luoghi",
+			"items": [
+				{
+					"name": "Deserto del Sahara",
+					"value": 0,
+					"aliases": ["deserto", "polo sud"],
+					"note": "Chilometri senza nessuno."
+				},
+				{
+					"name": "Sentiero alpino all'alba",
+					"value": 1,
+					"aliases": ["bosco", "montagna"],
+					"note": "Solo natura attorno."
+				},
+				{
+					"name": "Biblioteca di paese",
+					"value": 2,
+					"aliases": ["biblioteca", "museo"],
+					"note": "Poche persone in silenzio."
+				},
+				{
+					"name": "Bar di quartiere la mattina",
+					"value": 3,
+					"aliases": ["bar", "panetteria"],
+					"note": "Via vai tranquillo."
+				},
+				{
+					"name": "Ufficio aperto",
+					"value": 4,
+					"aliases": ["ufficio", "classe"],
+					"note": "Gruppo ordinato di persone."
+				},
+				{
+					"name": "Supermercato il sabato",
+					"value": 5,
+					"aliases": ["supermercato", "centro commerciale"],
+					"note": "Coda moderata alle casse."
+				},
+				{
+					"name": "Spiaggia ad agosto",
+					"value": 6,
+					"aliases": ["spiaggia", "mercato"],
+					"note": "Ombrelloni vicini."
+				},
+				{
+					"name": "Stazione centrale nell'ora di punta",
+					"value": 7,
+					"aliases": ["stazione", "aeroporto"],
+					"note": "Flusso continuo di viaggiatori."
+				},
+				{
+					"name": "Metropolitana alle 8:30",
+					"value": 8,
+					"aliases": ["metro", "metropolitana"],
+					"note": "Vagoni pieni."
+				},
+				{
+					"name": "Concerto sold out",
+					"value": 9,
+					"aliases": ["concerto", "discoteca"],
+					"note": "Migliaia di persone spalla a spalla."
+				},
+				{
+					"name": "Stadio durante la finale",
+					"value": 10,
+					"aliases": ["stadio", "piazza capodanno"],
+					"note": "Capienza massima esaurita."
+				}
+			]
+		},
+		{
+			"id": "rarita",
+			"leftLabel": "Comunissimo",
+			"rightLabel": "Introvabile",
+			"category": "Mondo",
+			"items": [
+				{
+					"name": "Sasso sul sentiero",
+					"value": 0,
+					"aliases": ["sasso", "aria", "filo d'erba"],
+					"note": "Ovunque sul pianeta."
+				},
+				{
+					"name": "Piccione in piazza",
+					"value": 1,
+					"aliases": ["piccione", "moneta"],
+					"note": "Presente in ogni città."
+				},
+				{
+					"name": "Bicicletta",
+					"value": 2,
+					"aliases": ["ombrello", "tazzina"],
+					"note": "In quasi tutte le case."
+				},
+				{
+					"name": "Pianoforte",
+					"value": 3,
+					"aliases": ["chitarra", "cane di razza"],
+					"note": "Non in tutte le case, ma noto."
+				},
+				{ "name": "Quadrifoglio", "value": 4, "aliases": [], "note": "Uno su diecimila trifogli." },
+				{
+					"name": "Aurora boreale",
+					"value": 5,
+					"aliases": ["eclissi"],
+					"note": "Richiede latitudini e condizioni precise."
+				},
+				{
+					"name": "Tartufo bianco d'Alba",
+					"value": 6,
+					"aliases": ["tartufo", "perla naturale"],
+					"note": "Molto ricercato."
+				},
+				{
+					"name": "Panda gigante in natura",
+					"value": 7,
+					"aliases": ["panda", "diamante grezzo"],
+					"note": "Pochissimi esemplari."
+				},
+				{
+					"name": "Meteorite raccolto intatto",
+					"value": 8,
+					"aliases": ["meteorite", "dipinto di leonardo"],
+					"note": "Pezzi contati nei musei."
+				},
+				{
+					"name": "Fossile completo di T-Rex",
+					"value": 9,
+					"aliases": ["fossile", "oro nativo"],
+					"note": "Rarità scientifica mondiale."
+				},
+				{
+					"name": "Roccia lunare portata sulla Terra",
+					"value": 10,
+					"aliases": ["roccia lunare", "antimateria"],
+					"note": "Pochissimi grammi custoditi."
+				}
+			]
+		},
+		{
+			"id": "salutare",
+			"leftLabel": "Poco sano",
+			"rightLabel": "Salutare",
+			"category": "Cibo & Benessere",
+			"items": [
+				{
+					"name": "Bibita iper-zuccherata con snack fritti",
+					"value": 0,
+					"aliases": ["fritto", "bibita gassata", "merendina"],
+					"note": "Troppi zuccheri e grassi."
+				},
+				{
+					"name": "Patatine fritte",
+					"value": 1,
+					"aliases": ["patatine", "ciambella"],
+					"note": "Sfizio occasionale."
+				},
+				{
+					"name": "Hamburger da fast food",
+					"value": 2,
+					"aliases": ["hamburger", "cheeseburger"],
+					"note": "Molto calorico."
+				},
+				{
+					"name": "Pizza ai quattro formaggi",
+					"value": 3,
+					"aliases": ["torta", "gelato"],
+					"note": "Ricca ma appagante."
+				},
+				{
+					"name": "Pasta alla carbonara",
+					"value": 4,
+					"aliases": ["carbonara", "lasagna"],
+					"note": "Energia alta, da dosare."
+				},
+				{
+					"name": "Panino integrale con tacchino",
+					"value": 5,
+					"aliases": ["panino", "toast"],
+					"note": "Bilanciato."
+				},
+				{
+					"name": "Pasta al pomodoro fresco",
+					"value": 6,
+					"aliases": ["pasta al pomodoro", "risotto"],
+					"note": "Dieta mediterranea classica."
+				},
+				{
+					"name": "Salmone alla griglia",
+					"value": 7,
+					"aliases": ["salmone", "pesce"],
+					"note": "Ricco di Omega 3."
+				},
+				{
+					"name": "Macedonia di frutta fresca",
+					"value": 8,
+					"aliases": ["frutta", "mela", "kiwi"],
+					"note": "Vitamine e fibre."
+				},
+				{
+					"name": "Insalata mista con olio EVO",
+					"value": 9,
+					"aliases": ["insalata", "verdure"],
+					"note": "Leggera e nutriente."
+				},
+				{
+					"name": "Acqua minerale naturale e movimento",
+					"value": 10,
+					"aliases": ["acqua", "spinaci", "broccoli"],
+					"note": "Base del benessere."
+				}
+			]
+		},
+		{
+			"id": "complessita",
+			"leftLabel": "Semplicissimo",
+			"rightLabel": "Complessissimo",
+			"category": "Attività",
+			"items": [
+				{
+					"name": "Respirare",
+					"value": 0,
+					"aliases": ["bere acqua", "camminare"],
+					"note": "Istintivo."
+				},
+				{
+					"name": "Allacciarsi le scarpe",
+					"value": 1,
+					"aliases": ["fare il nodo", "aprire una porta"],
+					"note": "Gesto automatico."
+				},
+				{
+					"name": "Preparare un tè",
+					"value": 2,
+					"aliases": ["fare un toast", "friggere un uovo"],
+					"note": "Due minuti in cucina."
+				},
+				{
+					"name": "Andare in bicicletta",
+					"value": 3,
+					"aliases": ["bicicletta", "nuotare"],
+					"note": "Serve un po' di pratica iniziale."
+				},
+				{
+					"name": "Giocare a Tris",
+					"value": 4,
+					"aliases": ["tris", "dama"],
+					"note": "Regole immediate."
+				},
+				{
+					"name": "Cucinare una torta",
+					"value": 5,
+					"aliases": ["torta", "risotto"],
+					"note": "Richiede dosi e tempi precisi."
+				},
+				{
+					"name": "Risolvere il cubo di Rubik",
+					"value": 6,
+					"aliases": ["cubo di rubik", "sudoku"],
+					"note": "Algoritmi e memoria."
+				},
+				{
+					"name": "Suonare il pianoforte",
+					"value": 7,
+					"aliases": ["pianoforte", "scacchi"],
+					"note": "Anni di esercizio."
+				},
+				{
+					"name": "Guidare un aereo di linea",
+					"value": 8,
+					"aliases": ["pilotare aereo", "chirurgia"],
+					"note": "Addestramento rigoroso."
+				},
+				{
+					"name": "Progettare un razzo spaziale",
+					"value": 9,
+					"aliases": ["razzo", "ingegneria aerospaziale"],
+					"note": "Migliaia di variabili."
+				},
+				{
+					"name": "Fisica quantistica teorica",
+					"value": 10,
+					"aliases": ["meccanica quantistica"],
+					"note": "Massima astrazione matematica."
+				}
+			]
+		},
+		{
+			"id": "formalita",
+			"leftLabel": "Informale",
+			"rightLabel": "Cerimoniale",
+			"category": "Stile & Società",
+			"items": [
+				{
+					"name": "Pigiama sul divano",
+					"value": 0,
+					"aliases": ["pigiama", "ciabatte"],
+					"note": "Relax totale in casa."
+				},
+				{
+					"name": "Costume da bagno",
+					"value": 1,
+					"aliases": ["infradito", "tuta"],
+					"note": "Solo spiaggia o casa."
+				},
+				{
+					"name": "Maglietta e jeans",
+					"value": 2,
+					"aliases": ["jeans", "felpa", "sneaker"],
+					"note": "Casual quotidiano."
+				},
+				{
+					"name": "Polo e pantaloni chino",
+					"value": 3,
+					"aliases": ["polo", "maglione"],
+					"note": "Casual curato."
+				},
+				{
+					"name": "Camicia senza cravatta",
+					"value": 4,
+					"aliases": ["camicia", "giacca sportiva"],
+					"note": "Smart casual da ufficio."
+				},
+				{
+					"name": "Cena al ristorante elegante",
+					"value": 5,
+					"aliases": ["blazer", "mocassini"],
+					"note": "Decoroso e curato."
+				},
+				{
+					"name": "Abito da ufficio con cravatta",
+					"value": 6,
+					"aliases": ["giacca e cravatta", "completo"],
+					"note": "Formale lavorativo."
+				},
+				{
+					"name": "Laurea universitaria",
+					"value": 7,
+					"aliases": ["discorsi ufficiali", "laurea"],
+					"note": "Occasione solenne."
+				},
+				{
+					"name": "Matrimonio elegante",
+					"value": 8,
+					"aliases": ["matrimonio", "abito da sera"],
+					"note": "Etichetta di cerimonia."
+				},
+				{
+					"name": "Gala con smoking",
+					"value": 9,
+					"aliases": ["smoking", "prima alla scala"],
+					"note": "Black tie."
+				},
+				{
+					"name": "Incoronazione reale",
+					"value": 10,
+					"aliases": ["cerimonia di stato", "frac"],
+					"note": "Protocollo storico massimo."
+				}
+			]
+		},
+		{
+			"id": "altezza",
+			"leftLabel": "Rasoterra",
+			"rightLabel": "Altissimo",
+			"category": "Spazio",
+			"items": [
+				{
+					"name": "Formica sull'asfalto",
+					"value": 0,
+					"aliases": ["formica", "tappeto"],
+					"note": "A livello del suolo."
+				},
+				{
+					"name": "Sgabello basso",
+					"value": 1,
+					"aliases": ["sgabello", "gradino"],
+					"note": "Mezzo metro."
+				},
+				{
+					"name": "Tavolo da pranzo",
+					"value": 2,
+					"aliases": ["tavolo", "sedia"],
+					"note": "Circa 80 cm."
+				},
+				{
+					"name": "Canestro da basket",
+					"value": 3,
+					"aliases": ["canestro", "porta"],
+					"note": "3 metri e 05."
+				},
+				{
+					"name": "Giraffa",
+					"value": 4,
+					"aliases": ["autobus a due piani"],
+					"note": "Circa 5,5 metri."
+				},
+				{
+					"name": "Palazzo di 5 piani",
+					"value": 5,
+					"aliases": ["condominio", "quercia"],
+					"note": "Circa 18 metri."
+				},
+				{ "name": "Torre di Pisa", "value": 6, "aliases": ["torre pendente"], "note": "56 metri." },
+				{
+					"name": "Grattacielo moderno",
+					"value": 7,
+					"aliases": ["grattacielo", "torre eiffel"],
+					"note": "Oltre 250–300 metri."
+				},
+				{
+					"name": "Monte Bianco",
+					"value": 8,
+					"aliases": ["montagna", "everest"],
+					"note": "4.800–8.800 metri."
+				},
+				{
+					"name": "Crociera di un aereo di linea",
+					"value": 9,
+					"aliases": ["aereo", "nuvole alte"],
+					"note": "10–11 km di quota."
+				},
+				{
+					"name": "Stazione Spaziale Internazionale",
+					"value": 10,
+					"aliases": ["orbita", "spazio", "luna"],
+					"note": "400 km sopra la Terra."
+				}
+			]
+		},
+		{
+			"id": "resistenza-acqua",
+			"leftLabel": "Asciuttissimo",
+			"rightLabel": "Inzuppato",
+			"category": "Natura",
+			"items": [
+				{
+					"name": "Sabbia del deserto",
+					"value": 0,
+					"aliases": ["deserto", "farina"],
+					"note": "Zero umidità."
+				},
+				{
+					"name": "Biscotto secco",
+					"value": 1,
+					"aliases": ["cracker", "biscotto"],
+					"note": "Croccante e asciutto."
+				},
+				{
+					"name": "Legno stagionato",
+					"value": 2,
+					"aliases": ["carta", "cartone"],
+					"note": "Asciutto al tatto."
+				},
+				{
+					"name": "Mela croccante",
+					"value": 3,
+					"aliases": ["mela", "pane fresco"],
+					"note": "Contiene succo ma non bagna fuori."
+				},
+				{
+					"name": "Prato con rugiada",
+					"value": 4,
+					"aliases": ["rugiada", "nebbia"],
+					"note": "Leggermente umido."
+				},
+				{
+					"name": "Asciugamano dopo la doccia",
+					"value": 5,
+					"aliases": ["asciugamano", "spugna"],
+					"note": "Umido."
+				},
+				{
+					"name": "Anguria tagliata",
+					"value": 6,
+					"aliases": ["anguria", "arancia"],
+					"note": "Piena d'acqua."
+				},
+				{
+					"name": "Strada sotto un acquazzone",
+					"value": 7,
+					"aliases": ["pioggia", "pozzanghera"],
+					"note": "Bagnata ovunque."
+				},
+				{
+					"name": "Piscina",
+					"value": 8,
+					"aliases": ["vasca da bagno", "lago"],
+					"note": "Acqua profonda."
+				},
+				{
+					"name": "Cascata",
+					"value": 9,
+					"aliases": ["fiume in piena", "onda"],
+					"note": "Getto d'acqua incessante."
+				},
+				{
+					"name": "Fondo dell'oceano",
+					"value": 10,
+					"aliases": ["oceano", "mare"],
+					"note": "Solo acqua tutt'intorno."
+				}
+			]
+		},
+		{
+			"id": "velocita-trasporti",
+			"leftLabel": "A passo d'uomo",
+			"rightLabel": "Supersonico",
+			"category": "Trasporti",
+			"items": [
+				{
+					"name": "Passeggiata tranquilla",
+					"value": 0,
+					"aliases": ["camminare", "passeggiata"],
+					"note": "Circa 4 km/h."
+				},
+				{
+					"name": "Monopattino elettrico",
+					"value": 1,
+					"aliases": ["monopattino", "pattini"],
+					"note": "Circa 20 km/h."
+				},
+				{
+					"name": "Bicicletta da corsa",
+					"value": 2,
+					"aliases": ["bicicletta", "bici"],
+					"note": "30–40 km/h."
+				},
+				{
+					"name": "Tram cittadino",
+					"value": 3,
+					"aliases": ["tram", "autobus"],
+					"note": "Velocità urbana."
+				},
+				{
+					"name": "Automobile in tangenziale",
+					"value": 4,
+					"aliases": ["auto", "macchina"],
+					"note": "90 km/h."
+				},
+				{
+					"name": "Auto in autostrada",
+					"value": 5,
+					"aliases": ["autostrada", "moto"],
+					"note": "130 km/h."
+				},
+				{
+					"name": "Treno Frecciarossa",
+					"value": 6,
+					"aliases": ["frecciarossa", "treno alta velocita"],
+					"note": "300 km/h."
+				},
+				{
+					"name": "Auto di Formula 1",
+					"value": 7,
+					"aliases": ["formula 1", "f1"],
+					"note": "Oltre 340 km/h."
+				},
+				{
+					"name": "Aereo di linea",
+					"value": 8,
+					"aliases": ["aereo", "boeing"],
+					"note": "Circa 900 km/h."
+				},
+				{
+					"name": "Jet supersonico Concorde",
+					"value": 9,
+					"aliases": ["caccia", "concorde"],
+					"note": "Oltre 2.000 km/h."
+				},
+				{
+					"name": "Razzo spaziale in orbita",
+					"value": 10,
+					"aliases": ["razzo", "shuttle"],
+					"note": "28.000 km/h."
+				}
+			]
+		},
+		{
+			"id": "emozione-calma",
+			"leftLabel": "Rilassante",
+			"rightLabel": "Adrenalinico",
+			"category": "Attività",
+			"items": [
+				{
+					"name": "Sonnellino sull'amaca",
+					"value": 0,
+					"aliases": ["amaca", "sonnellino", "dormire"],
+					"note": "Calma assoluta."
+				},
+				{
+					"name": "Bagno caldo",
+					"value": 1,
+					"aliases": ["spa", "tisana"],
+					"note": "Distensione completa."
+				},
+				{
+					"name": "Leggere un romanzo",
+					"value": 2,
+					"aliases": ["leggere", "passeggiata"],
+					"note": "Ritmo placido."
+				},
+				{
+					"name": "Giardinaggio",
+					"value": 3,
+					"aliases": ["cucinare", "dipingere"],
+					"note": "Attività serena."
+				},
+				{
+					"name": "Nuotata in piscina",
+					"value": 4,
+					"aliases": ["nuoto", "yoga"],
+					"note": "Energia controllata."
+				},
+				{
+					"name": "Partita a bowling",
+					"value": 5,
+					"aliases": ["bowling", "biliardo"],
+					"note": "Divertimento moderato."
+				},
+				{
+					"name": "Partita a calcetto",
+					"value": 6,
+					"aliases": ["calcetto", "tennis"],
+					"note": "Agonismo vivace."
+				},
+				{
+					"name": "Discesa sugli sci",
+					"value": 7,
+					"aliases": ["sci", "kart"],
+					"note": "Velocità e riflessi."
+				},
+				{
+					"name": "Montagne russe",
+					"value": 8,
+					"aliases": ["ottovolante", "rafting"],
+					"note": "Cuore a mille."
+				},
+				{
+					"name": "Bungee jumping",
+					"value": 9,
+					"aliases": ["paracadutismo"],
+					"note": "Scarica di adrenalina pura."
+				},
+				{
+					"name": "Lancio dal paracadute ad alta quota",
+					"value": 10,
+					"aliases": ["base jumping"],
+					"note": "Picco emotivo massimo."
+				}
+			]
+		},
+		{
+			"id": "popolarita-sport",
+			"leftLabel": "Di nicchia",
+			"rightLabel": "Planetario",
+			"category": "Sport",
+			"items": [
+				{
+					"name": "Curling",
+					"value": 0,
+					"aliases": ["bocce su ghiaccio", "korfball"],
+					"note": "Seguito quasi solo alle Olimpiadi invernali."
+				},
+				{
+					"name": "Squash",
+					"value": 1,
+					"aliases": ["lacrosse", "cricket"],
+					"note": "Molto praticato in specifici paesi."
+				},
+				{
+					"name": "Scherma",
+					"value": 2,
+					"aliases": ["tiro con l'arco"],
+					"note": "Tradizione olimpica ma platea ristretta."
+				},
+				{
+					"name": "Rugby",
+					"value": 3,
+					"aliases": ["pallanuoto"],
+					"note": "Appassionati fedelissimi."
+				},
+				{
+					"name": "Nuoto",
+					"value": 4,
+					"aliases": ["atletica"],
+					"note": "Praticato ovunque, seguito nei grandi eventi."
+				},
+				{
+					"name": "Pallavolo",
+					"value": 5,
+					"aliases": ["volley", "ciclismo"],
+					"note": "Molto amata in Italia."
+				},
+				{
+					"name": "Formula 1",
+					"value": 6,
+					"aliases": ["motogp", "golf"],
+					"note": "Grande seguito televisivo globale."
+				},
+				{
+					"name": "Tennis",
+					"value": 7,
+					"aliases": ["padel"],
+					"note": "Stelle mondiali e tornei seguitissimi."
+				},
+				{
+					"name": "Basket NBA",
+					"value": 8,
+					"aliases": ["basket", "pallacanestro"],
+					"note": "Fenomeno culturale globale."
+				},
+				{
+					"name": "Olimpiadi estive",
+					"value": 9,
+					"aliases": ["olimpiadi"],
+					"note": "Seguite da miliardi di persone."
+				},
+				{
+					"name": "Calcio",
+					"value": 10,
+					"aliases": ["pallone", "mondiali"],
+					"note": "Lo sport più seguito al mondo."
+				}
+			]
+		},
+		{
+			"id": "tecnologia-peso",
+			"leftLabel": "Analogico",
+			"rightLabel": "Digitale",
+			"category": "Storia & Tech",
+			"items": [
+				{
+					"name": "Clessidra a sabbia",
+					"value": 0,
+					"aliases": ["clessidra", "abaco"],
+					"note": "Zero elettricità."
+				},
+				{
+					"name": "Macchina da scrivere meccanica",
+					"value": 1,
+					"aliases": ["macchina da scrivere", "penna stilografica"],
+					"note": "Tutto leve e molle."
+				},
+				{
+					"name": "Vinile su giradischi",
+					"value": 2,
+					"aliases": ["vinile", "giradischi"],
+					"note": "Audio analogico puro."
+				},
+				{
+					"name": "Fotocamera a rullino",
+					"value": 3,
+					"aliases": ["pellicola", "orologio meccanico"],
+					"note": "Chimica e ottica."
+				},
+				{
+					"name": "Radio FM",
+					"value": 4,
+					"aliases": ["radio", "cassetta"],
+					"note": "Onde elettromagnetiche tradizionali."
+				},
+				{
+					"name": "Orologio al quarzo analogico",
+					"value": 5,
+					"aliases": ["orologio", "tv a tubo catodico"],
+					"note": "Elettronica di transizione."
+				},
+				{
+					"name": "Lettore CD",
+					"value": 6,
+					"aliases": ["cd", "dvd"],
+					"note": "Supporto fisico digitale."
+				},
+				{
+					"name": "Console portatile",
+					"value": 7,
+					"aliases": ["console", "ebook"],
+					"note": "Elaborazione digitale dedicata."
+				},
+				{
+					"name": "Laptop connesso al Wi-Fi",
+					"value": 8,
+					"aliases": ["computer", "laptop", "pc"],
+					"note": "Ecosistema digitale pieno."
+				},
+				{
+					"name": "Smartphone con app cloud",
+					"value": 9,
+					"aliases": ["smartphone", "tablet"],
+					"note": "Sempre connesso in rete."
+				},
+				{
+					"name": "Intelligenza artificiale in cloud",
+					"value": 10,
+					"aliases": ["cloud", "ai", "metaverso"],
+					"note": "100% software e dati."
+				}
+			]
+		},
+		{
+			"id": "eta-umana",
+			"leftLabel": "Neonato",
+			"rightLabel": "Centenario",
+			"category": "Società",
+			"items": [
+				{
+					"name": "Culla",
+					"value": 0,
+					"aliases": ["biberon", "ciuccio"],
+					"note": "Primi mesi di vita."
+				},
+				{
+					"name": "Asilo nido",
+					"value": 1,
+					"aliases": ["passeggino", "pannolino"],
+					"note": "1–3 anni."
+				},
+				{
+					"name": "Scuola elementare",
+					"value": 2,
+					"aliases": ["zaino elementari", "denti da latte"],
+					"note": "6–10 anni."
+				},
+				{
+					"name": "Scuola media",
+					"value": 3,
+					"aliases": ["adolescente", "liceo"],
+					"note": "11–16 anni."
+				},
+				{
+					"name": "Patente di guida",
+					"value": 4,
+					"aliases": ["maturità", "università"],
+					"note": "18–22 anni."
+				},
+				{
+					"name": "Primo lavoro stabile",
+					"value": 5,
+					"aliases": ["carriera", "mutuo"],
+					"note": "25–35 anni."
+				},
+				{
+					"name": "Mezza età",
+					"value": 6,
+					"aliases": ["quarantenne", "cinquantenne"],
+					"note": "45–55 anni."
+				},
+				{
+					"name": "Pensione",
+					"value": 7,
+					"aliases": ["pensionato", "nonno"],
+					"note": "65–70 anni."
+				},
+				{ "name": "Ottantenne attivo", "value": 8, "aliases": ["ottantenne"], "note": "80 anni." },
+				{ "name": "Novantenne saggio", "value": 9, "aliases": ["novantenne"], "note": "90+ anni." },
+				{
+					"name": "Compleanno dei 100 anni",
+					"value": 10,
+					"aliases": ["centenario"],
+					"note": "Un secolo intero."
+				}
+			]
+		},
+		{
+			"id": "fragilita",
+			"leftLabel": "Infrangibile",
+			"rightLabel": "Fragilissimo",
+			"category": "Oggetti",
+			"items": [
+				{
+					"name": "Incudine di ferro",
+					"value": 0,
+					"aliases": ["incudine", "acciaio"],
+					"note": "Praticamente eterna."
+				},
+				{
+					"name": "Pentola in ghisa",
+					"value": 1,
+					"aliases": ["pentola", "martello"],
+					"note": "Resiste a tutto."
+				},
+				{
+					"name": "Tavolo di quercia",
+					"value": 2,
+					"aliases": ["legno", "zaino"],
+					"note": "Dura decenni."
+				},
+				{
+					"name": "Scarpa da trekking",
+					"value": 3,
+					"aliases": ["scarpone", "borsa di pelle"],
+					"note": "Progettata per gli urti."
+				},
+				{
+					"name": "Orologio sportivo",
+					"value": 4,
+					"aliases": ["tastiera", "libro"],
+					"note": "Resistente ma non invincibile."
+				},
+				{
+					"name": "Tazza di ceramica",
+					"value": 5,
+					"aliases": ["tazza", "piatto"],
+					"note": "Se cade sul pavimento si scheggia."
+				},
+				{
+					"name": "Smartphone senza cover",
+					"value": 6,
+					"aliases": ["smartphone", "schermo"],
+					"note": "Vetro a rischio crepa."
+				},
+				{
+					"name": "Calice di cristallo",
+					"value": 7,
+					"aliases": ["calice", "bicchiere"],
+					"note": "Sottile e delicato."
+				},
+				{
+					"name": "Uovo crudo",
+					"value": 8,
+					"aliases": ["uovo", "guscio"],
+					"note": "Basta una piccola pressione."
+				},
+				{
+					"name": "Castello di carte",
+					"value": 9,
+					"aliases": ["castello di carte", "meringa"],
+					"note": "Crolla con un soffio."
+				},
+				{
+					"name": "Bolla di sapone",
+					"value": 10,
+					"aliases": ["bolla", "fiocco di neve"],
+					"note": "Scoppia al minimo contatto."
+				}
+			]
+		},
+		{
+			"id": "distanza-viaggi",
+			"leftLabel": "Sotto casa",
+			"rightLabel": "Dall'altra parte del mondo",
+			"category": "Viaggi (da Italia)",
+			"items": [
+				{
+					"name": "Panificio all'angolo",
+					"value": 0,
+					"aliases": ["panificio", "bar", "cortile"],
+					"note": "Pochi metri a piedi."
+				},
+				{
+					"name": "Centro città",
+					"value": 1,
+					"aliases": ["piazza", "parco"],
+					"note": "Qualche chilometro."
+				},
+				{
+					"name": "Città vicina",
+					"value": 2,
+					"aliases": ["lago", "mare vicino"],
+					"note": "50 km in auto."
+				},
+				{
+					"name": "Milano–Roma",
+					"value": 3,
+					"aliases": ["roma", "milano", "firenze"],
+					"note": "Circa 500–600 km."
+				},
+				{
+					"name": "Parigi",
+					"value": 4,
+					"aliases": ["svizzera", "austria", "barcellona"],
+					"note": "Circa 1.000 km."
+				},
+				{
+					"name": "Londra",
+					"value": 5,
+					"aliases": ["berlino", "atene", "madrid"],
+					"note": "Circa 1.500–2.000 km."
+				},
+				{
+					"name": "Cairo",
+					"value": 6,
+					"aliases": ["egitto", "islanda"],
+					"note": "Circa 2.500–3.000 km."
+				},
+				{ "name": "New York", "value": 7, "aliases": ["dubai", "usa"], "note": "Circa 6.800 km." },
+				{
+					"name": "Tokyo",
+					"value": 8,
+					"aliases": ["giappone", "brasile"],
+					"note": "Circa 9.800 km."
+				},
+				{
+					"name": "Buenos Aires",
+					"value": 9,
+					"aliases": ["argentina", "california"],
+					"note": "Oltre 11.000 km."
+				},
+				{
+					"name": "Sydney",
+					"value": 10,
+					"aliases": ["australia", "nuova zelanda"],
+					"note": "Oltre 16.500 km, agli antipodi."
+				}
+			]
+		},
+		{
+			"id": "caffeine",
+			"leftLabel": "Senza caffeina",
+			"rightLabel": "Carica massima",
+			"category": "Cibo & Bevande",
+			"items": [
+				{
+					"name": "Camomilla",
+					"value": 0,
+					"aliases": ["acqua", "latte caldo", "tisana"],
+					"note": "Zero caffeina, rilassante."
+				},
+				{
+					"name": "Orzo in tazza",
+					"value": 1,
+					"aliases": ["caffe d'orzo", "caffè decaffeinato"],
+					"note": "Sapore di caffè, praticamente zero caffeina."
+				},
+				{
+					"name": "Cioccolata calda",
+					"value": 2,
+					"aliases": ["cioccolato", "cacao"],
+					"note": "Tracce di teobromina."
+				},
+				{
+					"name": "Tè verde leggero",
+					"value": 3,
+					"aliases": ["te verde", "tè verde"],
+					"note": "Poca teina."
+				},
+				{
+					"name": "Cola classica",
+					"value": 4,
+					"aliases": ["coca cola", "cola"],
+					"note": "Circa 30–35 mg per lattina."
+				},
+				{
+					"name": "Tè nero",
+					"value": 5,
+					"aliases": ["te nero", "tè nero"],
+					"note": "Circa 45–50 mg."
+				},
+				{
+					"name": "Cappuccino del bar",
+					"value": 6,
+					"aliases": ["cappuccino"],
+					"note": "Una dose di espresso con latte."
+				},
+				{
+					"name": "Caffè espresso",
+					"value": 7,
+					"aliases": ["espresso", "caffe", "caffè"],
+					"note": "Circa 65–80 mg concentrati."
+				},
+				{
+					"name": "Caffè moka tazza grande",
+					"value": 8,
+					"aliases": ["moka", "americano"],
+					"note": "90–120 mg per tazza."
+				},
+				{
+					"name": "Cold brew doppio",
+					"value": 9,
+					"aliases": ["cold brew", "energy drink grande"],
+					"note": "Oltre 150 mg."
+				},
+				{
+					"name": "Doppio espresso ristretto",
+					"value": 10,
+					"aliases": ["doppio espresso", "triplo caffe"],
+					"note": "Sveglia garantita!"
+				}
+			]
+		},
+		{
+			"id": "umidita-clima",
+			"leftLabel": "Arido",
+			"rightLabel": "Tropicale",
+			"category": "Natura",
+			"items": [
+				{
+					"name": "Deserto di Atacama",
+					"value": 0,
+					"aliases": ["sahara", "deserto"],
+					"note": "Tra i luoghi più secchi al mondo."
+				},
+				{
+					"name": "Canyon roccioso",
+					"value": 1,
+					"aliases": ["steppa", "roccia"],
+					"note": "Aria secchissima."
+				},
+				{
+					"name": "Alta montagna invernale",
+					"value": 2,
+					"aliases": ["alpi", "ghiacciaio"],
+					"note": "Aria fredda e secca."
+				},
+				{
+					"name": "Pianura ventosa",
+					"value": 3,
+					"aliases": ["collina secca"],
+					"note": "Clima asciutto."
+				},
+				{
+					"name": "Campagna toscana d'estate",
+					"value": 4,
+					"aliases": ["toscana", "roma"],
+					"note": "Caldo mediterraneo asciutto."
+				},
+				{
+					"name": "Primavera mite",
+					"value": 5,
+					"aliases": ["primavera"],
+					"note": "Umidità equilibrata."
+				},
+				{
+					"name": "Pianura Padana a luglio",
+					"value": 6,
+					"aliases": ["milano", "bologna"],
+					"note": "Afa estiva percepibile."
+				},
+				{
+					"name": "Città costiera dopo la pioggia",
+					"value": 7,
+					"aliases": ["venezia", "napoli"],
+					"note": "Aria umida."
+				},
+				{
+					"name": "Serra botanica",
+					"value": 8,
+					"aliases": ["serra"],
+					"note": "Caldo umido artificiale."
+				},
+				{
+					"name": "Mangrovie tropicali",
+					"value": 9,
+					"aliases": ["palude", "giungla"],
+					"note": "Umidità altissima."
+				},
+				{
+					"name": "Foresta amazzonica",
+					"value": 10,
+					"aliases": ["amazzonia", "foresta pluviale"],
+					"note": "Quasi 100% di umidità."
+				}
+			]
+		},
+		{
+			"id": "velocita-cucina",
+			"leftLabel": "Pronto subito",
+			"rightLabel": "Ore di cottura",
+			"category": "Cibo & Bevande",
+			"items": [
+				{
+					"name": "Banana sbucciata",
+					"value": 0,
+					"aliases": ["mela", "yogurt", "insalata"],
+					"note": "Zero cottura."
+				},
+				{
+					"name": "Panino veloce",
+					"value": 1,
+					"aliases": ["panino", "bruschetta"],
+					"note": "2 minuti."
+				},
+				{
+					"name": "Uovo al tegamino",
+					"value": 2,
+					"aliases": ["uovo", "frittata"],
+					"note": "5 minuti."
+				},
+				{
+					"name": "Spaghetti aglio e olio",
+					"value": 3,
+					"aliases": ["spaghetti", "pasta"],
+					"note": "12 minuti."
+				},
+				{
+					"name": "Risotto ai funghi",
+					"value": 4,
+					"aliases": ["risotto"],
+					"note": "Circa 25 minuti."
+				},
+				{
+					"name": "Torta fatta in casa",
+					"value": 5,
+					"aliases": ["torta", "ciambellone"],
+					"note": "45 minuti in forno."
+				},
+				{
+					"name": "Lasagna al forno",
+					"value": 6,
+					"aliases": ["lasagna", "pollo arrosto"],
+					"note": "Un'ora abbondante."
+				},
+				{
+					"name": "Arrosto di vitello",
+					"value": 7,
+					"aliases": ["arrosto", "spezzatino"],
+					"note": "Circa 2 ore."
+				},
+				{
+					"name": "Ragù alla bolognese",
+					"value": 8,
+					"aliases": ["ragu", "ragù", "brodo"],
+					"note": "Almeno 3–4 ore di sobbollire."
+				},
+				{
+					"name": "Brasato al Barolo",
+					"value": 9,
+					"aliases": ["brasato", "pulled pork"],
+					"note": "Mezza giornata tra marinatura e cottura."
+				},
+				{
+					"name": "Lievitazione di un panettone artigianale",
+					"value": 10,
+					"aliases": ["panettone", "lievito madre"],
+					"note": "Oltre 24–36 ore di lavorazione."
+				}
+			]
+		},
+		{
+			"id": "visibilita-cielo",
+			"leftLabel": "Microscopico",
+			"rightLabel": "Visibile dallo spazio",
+			"category": "Scienza",
+			"items": [
+				{
+					"name": "Atomo di idrogeno",
+					"value": 0,
+					"aliases": ["atomo", "elettrone"],
+					"note": "Scala subatomica."
+				},
+				{
+					"name": "Batterio",
+					"value": 1,
+					"aliases": ["virus", "cellula"],
+					"note": "Visibile solo al microscopio."
+				},
+				{
+					"name": "Granello di polline",
+					"value": 2,
+					"aliases": ["polline", "acaro"],
+					"note": "Decine di micrometri."
+				},
+				{
+					"name": "Capello umano",
+					"value": 3,
+					"aliases": ["capello", "formica"],
+					"note": "Appena percettibile a occhio nudo."
+				},
+				{
+					"name": "Moneta",
+					"value": 4,
+					"aliases": ["chiave", "tazzina"],
+					"note": "Oggetto da tavolo."
+				},
+				{ "name": "Automobile", "value": 5, "aliases": ["auto", "casa"], "note": "Qualche metro." },
+				{
+					"name": "Stadio di calcio",
+					"value": 6,
+					"aliases": ["stadio", "nave"],
+					"note": "Visibile da un aereo."
+				},
+				{
+					"name": "Grande città",
+					"value": 7,
+					"aliases": ["roma", "milano", "metropoli"],
+					"note": "Luci visibili dall'orbita."
+				},
+				{
+					"name": "Catena delle Alpi",
+					"value": 8,
+					"aliases": ["alpi", "italia"],
+					"note": "Riconoscibile dalle foto satellitari."
+				},
+				{
+					"name": "Oceano Atlantico",
+					"value": 9,
+					"aliases": ["oceano", "africa"],
+					"note": "Copre metà globo."
+				},
+				{
+					"name": "Pianeta Terra",
+					"value": 10,
+					"aliases": ["terra", "sole", "luna"],
+					"note": "Corpo celeste intero."
+				}
+			]
+		},
+		{
+			"id": "silenzio-festa",
+			"leftLabel": "Solitario",
+			"rightLabel": "Di gruppo",
+			"category": "Tempo Libero",
+			"items": [
+				{
+					"name": "Sudoku su carta",
+					"value": 0,
+					"aliases": ["sudoku", "solitario"],
+					"note": "Sfida 100% personale."
+				},
+				{
+					"name": "Corsa con le cuffie",
+					"value": 1,
+					"aliases": ["corsa", "leggere"],
+					"note": "Ritmo individuale."
+				},
+				{
+					"name": "Partita a scacchi",
+					"value": 2,
+					"aliases": ["scacchi", "tennis singolo"],
+					"note": "Duello uno contro uno."
+				},
+				{
+					"name": "Partita a padel",
+					"value": 3,
+					"aliases": ["padel", "briscola"],
+					"note": "In quattro (2 contro 2)."
+				},
+				{
+					"name": "Gioco da tavolo in famiglia",
+					"value": 4,
+					"aliases": ["monopoli", "tombola"],
+					"note": "4–6 giocatori attorno al tavolo."
+				},
+				{
+					"name": "Cena tra amici",
+					"value": 5,
+					"aliases": ["cena", "pizzata"],
+					"note": "Tavolata allegra."
+				},
+				{
+					"name": "Partita a calcetto",
+					"value": 6,
+					"aliases": ["calcetto", "escape room"],
+					"note": "10 persone in campo."
+				},
+				{
+					"name": "Partita di calcio a 11",
+					"value": 7,
+					"aliases": ["calcio", "pallavolo"],
+					"note": "Squadre numerose."
+				},
+				{
+					"name": "Festa di compleanno",
+					"value": 8,
+					"aliases": ["festa", "concerto"],
+					"note": "Decine di invitati."
+				},
+				{
+					"name": "Matrimonio",
+					"value": 9,
+					"aliases": ["sfilata", "carnevale"],
+					"note": "Oltre cento ospiti."
+				},
+				{
+					"name": "Capodanno in piazza",
+					"value": 10,
+					"aliases": ["festival", "stadio pieno"],
+					"note": "Folla collettiva."
+				}
+			]
+		},
+		{
+			"id": "velocita-internet",
+			"leftLabel": "Lento (passato)",
+			"rightLabel": "Istantaneo",
+			"category": "Tecnologia",
+			"items": [
+				{
+					"name": "Lettera per posta ordinaria",
+					"value": 0,
+					"aliases": ["lettera", "piccione viaggiatore"],
+					"note": "Giorni di attesa."
+				},
+				{
+					"name": "Telegrafo Morse",
+					"value": 1,
+					"aliases": ["telegrafo"],
+					"note": "Poche parole al minuto."
+				},
+				{ "name": "Fax", "value": 2, "aliases": ["modem 56k"], "note": "Una pagina al minuto." },
+				{
+					"name": "ADSL primi anni 2000",
+					"value": 4,
+					"aliases": ["adsl"],
+					"note": "Qualche megabit al secondo."
+				},
+				{
+					"name": "3G su smartphone",
+					"value": 5,
+					"aliases": ["3g"],
+					"note": "Navigazione base mobile."
+				},
+				{ "name": "4G LTE", "value": 7, "aliases": ["4g", "wifi"], "note": "Streaming HD fluido." },
+				{
+					"name": "Fibra ottica FTTH",
+					"value": 9,
+					"aliases": ["fibra", "5g"],
+					"note": "Gigabit al secondo in casa."
+				},
+				{
+					"name": "Rete locale 10 Gigabit",
+					"value": 10,
+					"aliases": ["fibra 10 giga"],
+					"note": "Trasferimenti quasi istantanei."
+				}
+			]
+		}
+	]
+}

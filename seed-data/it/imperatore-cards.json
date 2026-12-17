@@ -1,0 +1,4406 @@
+{
+	"cards": [
+		{
+			"id": "carta_001",
+			"personaggio": "Ministra del Tesoro",
+			"personaggiAlternativi": ["Governatore della Banca Centrale", "Tesoriere Imperiale"],
+			"ruolo": "economia",
+			"testo": "I mercati chiedono un taglio alle tasse sulle imprese per rilanciare gli investimenti.",
+			"accettaLabel": "Taglia le tasse",
+			"rifiutaLabel": "Mantieni l'aliquota",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": -8,
+				"salute": -6,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 8,
+				"salute": 5,
+				"pace": -2
+			},
+			"tag": ["economia", "fisco"],
+			"peso": 1
+		},
+		{
+			"id": "carta_002",
+			"personaggio": "Direttore delle Zecche",
+			"personaggiAlternativi": ["Ministra del Tesoro"],
+			"ruolo": "economia",
+			"testo": "Possiamo stampare nuovi crediti terrestri per finanziare subito le opere pubbliche.",
+			"accettaLabel": "Stampa crediti",
+			"rifiutaLabel": "Tieni i conti rigidi",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 12,
+				"salute": 4,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -12,
+				"salute": 0,
+				"pace": 0
+			},
+			"tag": ["economia", "inflazione"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_001",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "inflazione_alta"
+			}
+		},
+		{
+			"id": "carta_003",
+			"personaggio": "Presidente del Consorzio Minerario",
+			"ruolo": "economia",
+			"testo": "Vogliamo aprire nuove miniere a cielo aperto nel bacino amazzonico.",
+			"accettaLabel": "Autorizza gli scavi",
+			"rifiutaLabel": "Proteggi la foresta",
+			"accetta": {
+				"ricchezza": 18,
+				"felicita": -10,
+				"salute": -12,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 9,
+				"salute": 9,
+				"pace": -4
+			},
+			"tag": ["economia", "clima"],
+			"peso": 1
+		},
+		{
+			"id": "carta_004",
+			"personaggio": "Sindacato dei Porti Orbitali",
+			"ruolo": "popolo",
+			"testo": "I lavoratori chiedono il salario minimo globale garantito per tutte le fasce.",
+			"accettaLabel": "Approva il salario",
+			"rifiutaLabel": "Respingi la richiesta",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 16,
+				"salute": 4,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -14,
+				"salute": 0,
+				"pace": -6
+			},
+			"tag": ["economia", "lavoro"],
+			"peso": 1,
+			"catenaRifiuta": {
+				"cardId": "catena_002",
+				"delayMin": 2,
+				"delayMax": 5,
+				"flag": "sciopero_porti"
+			}
+		},
+		{
+			"id": "carta_005",
+			"personaggio": "Banchiere di Ginevra",
+			"personaggiAlternativi": ["Presidente della Borsa Globale"],
+			"ruolo": "economia",
+			"testo": "Un fondo sovrano offre un prestito enorme in cambio del controllo sulle ferrovie.",
+			"accettaLabel": "Accetta il prestito",
+			"rifiutaLabel": "Rifiuta la cessione",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -6,
+				"salute": 0,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 5,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["economia", "infrastrutture"],
+			"peso": 1
+		},
+		{
+			"id": "carta_006",
+			"personaggio": "Commissario al Commercio",
+			"ruolo": "economia",
+			"testo": "Imporre dazi doganali proteggerebbe le fabbriche locali ma farebbe salire i prezzi.",
+			"accettaLabel": "Imponi i dazi",
+			"rifiutaLabel": "Libero scambio",
+			"accetta": {
+				"ricchezza": 8,
+				"felicita": -6,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 6,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["economia", "diplomazia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_007",
+			"personaggio": "Capo dell'Agenzia Fiscale",
+			"ruolo": "giustizia",
+			"testo": "Proponiamo un'amnistia sui capitali nascosti nei paradisi orbitali per fare cassa.",
+			"accettaLabel": "Concedi il condono",
+			"rifiutaLabel": "Sequestra i conti",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -14,
+				"salute": 0,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 13,
+				"salute": 0,
+				"pace": -6
+			},
+			"tag": ["economia", "giustizia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_008",
+			"personaggio": "Mercante d'Oriente",
+			"personaggiAlternativi": ["Inviata della Lega Asiatica"],
+			"ruolo": "economia",
+			"testo": "Una rotta marittima artica si è aperta: investiamo in una flotta rompighiaccio?",
+			"accettaLabel": "Finanzia la flotta",
+			"rifiutaLabel": "Lascia ai privati",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": 0,
+				"salute": -8,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 7,
+				"pace": 6
+			},
+			"tag": ["economia", "clima"],
+			"peso": 1
+		},
+		{
+			"id": "carta_009",
+			"personaggio": "Direttrice delle Pensioni",
+			"ruolo": "economia",
+			"testo": "La popolazione invecchia: alziamo l'età pensionabile di cinque anni?",
+			"accettaLabel": "Alza l'età",
+			"rifiutaLabel": "Copri col debito",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": -16,
+				"salute": -4,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -14,
+				"felicita": 15,
+				"salute": 4,
+				"pace": 0
+			},
+			"tag": ["economia", "societa"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 4
+			}
+		},
+		{
+			"id": "carta_010",
+			"personaggio": "Magnate delle Criptovalute",
+			"ruolo": "economia",
+			"testo": "Adottiamo una valuta digitale decentralizzata come moneta legale imperiale?",
+			"accettaLabel": "Adotta la valuta",
+			"rifiutaLabel": "Resta sul credito",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 10,
+				"salute": 0,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": -8,
+				"salute": 0,
+				"pace": 4
+			},
+			"tag": ["economia", "tecnologia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_011",
+			"personaggio": "Presidente della Camera Agraria",
+			"ruolo": "popolo",
+			"testo": "Sovvenzioniamo i piccoli agricoltori colpiti dalla siccità?",
+			"accettaLabel": "Erga sussidi",
+			"rifiutaLabel": "Apri ai colossi",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 11,
+				"salute": 6,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -12,
+				"salute": -4,
+				"pace": -2
+			},
+			"tag": ["economia", "cibo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_012",
+			"personaggio": "Ingegnere Logistico",
+			"ruolo": "economia",
+			"testo": "Automatizzare tutti i magazzini globali raddoppierà i profitti ma taglierà milioni di posti.",
+			"accettaLabel": "Automatizza tutto",
+			"rifiutaLabel": "Tutela l'impiego",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -14,
+				"salute": 0,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 13,
+				"salute": 0,
+				"pace": 4
+			},
+			"tag": ["economia", "lavoro"],
+			"peso": 1
+		},
+		{
+			"id": "carta_013",
+			"personaggio": "Ispettrice Antitrust",
+			"ruolo": "giustizia",
+			"testo": "Tre megacorporazioni controllano l'acqua potabile. Le spezzettiamo per decreto?",
+			"accettaLabel": "Smembra i monopoli",
+			"rifiutaLabel": "Collabora con loro",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 10,
+				"salute": 8,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": -10,
+				"salute": -8,
+				"pace": 4
+			},
+			"tag": ["economia", "giustizia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_014",
+			"personaggio": "Ministra del Turismo",
+			"ruolo": "economia",
+			"testo": "Trasformiamo le antiche città storiche in distretti turistici a ingresso riservato?",
+			"accettaLabel": "Apri i distretti",
+			"rifiutaLabel": "Lascia accesso libero",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 11,
+				"salute": 0,
+				"pace": 0
+			},
+			"tag": ["economia", "cultura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_015",
+			"personaggio": "Governatore del Sud",
+			"ruolo": "economia",
+			"testo": "Le province equatoriali chiedono la cancellazione del debito estero per ripartire.",
+			"accettaLabel": "Cancella il debito",
+			"rifiutaLabel": "Esigi i rimborsi",
+			"accetta": {
+				"ricchezza": -16,
+				"felicita": 8,
+				"salute": 4,
+				"pace": 10
+			},
+			"rifiuta": {
+				"ricchezza": 15,
+				"felicita": -6,
+				"salute": -4,
+				"pace": -10
+			},
+			"tag": ["economia", "diplomazia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_016",
+			"personaggio": "Amministratore Portuale",
+			"ruolo": "economia",
+			"testo": "Un accordo segreto con i contrabbandieri porterebbe merci rare a basso prezzo.",
+			"accettaLabel": "Chiudi un occhio",
+			"rifiutaLabel": "Affonda le navi",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": 5,
+				"salute": -6,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 5,
+				"pace": 10
+			},
+			"tag": ["economia", "crimine"],
+			"peso": 1
+		},
+		{
+			"id": "carta_017",
+			"personaggio": "Direttrice della Ricerca Applicata",
+			"ruolo": "scienza",
+			"testo": "Vendiamo i brevetti pubblici dell'energia pulita al miglior offerente privato?",
+			"accettaLabel": "Vendi i brevetti",
+			"rifiutaLabel": "Mantienili pubblici",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -8,
+				"salute": -8,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 7,
+				"salute": 8,
+				"pace": -2
+			},
+			"tag": ["economia", "scienza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_018",
+			"personaggio": "Consigliere Economico",
+			"ruolo": "economia",
+			"testo": "Riduciamo i sussidi al trasporto ferroviario per costruire nuovi aeroporti supersonici?",
+			"accettaLabel": "Punta sugli aerei",
+			"rifiutaLabel": "Salva i treni",
+			"accetta": {
+				"ricchezza": 10,
+				"felicita": -6,
+				"salute": -10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 6,
+				"salute": 7,
+				"pace": 0
+			},
+			"tag": ["economia", "trasporti"],
+			"peso": 1
+		},
+		{
+			"id": "carta_019",
+			"personaggio": "Capo delle Corporazioni",
+			"ruolo": "economia",
+			"testo": "Permettiamo la settimana lavorativa di 6 giorni durante la fase di ricostruzione?",
+			"accettaLabel": "Estendi l'orario",
+			"rifiutaLabel": "Difendi il riposo",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -14,
+				"salute": -10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 13,
+				"salute": 7,
+				"pace": -2
+			},
+			"tag": ["economia", "lavoro"],
+			"peso": 1
+		},
+		{
+			"id": "carta_020",
+			"personaggio": "Ministra del Tesoro",
+			"ruolo": "economia",
+			"testo": "Introduciamo una tassa sui grandi patrimoni orbitali per finanziare scuole e cliniche?",
+			"accettaLabel": "Tassa i patrimoni",
+			"rifiutaLabel": "Evita fughe di capitali",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 12,
+				"salute": 8,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": -12,
+				"salute": -4,
+				"pace": 6
+			},
+			"tag": ["economia", "welfare"],
+			"peso": 1
+		},
+		{
+			"id": "carta_021",
+			"personaggio": "Comandante della Stazione Orbitale",
+			"personaggiAlternativi": ["Direttrice dell'Agenzia Spaziale"],
+			"ruolo": "spazio",
+			"testo": "Costruiamo un ascensore spaziale equatoriale? Il costo sarà immenso ma il commercio decollerà.",
+			"accettaLabel": "Avvia il cantiere",
+			"rifiutaLabel": "Rimanda il progetto",
+			"accetta": {
+				"ricchezza": -16,
+				"felicita": 8,
+				"salute": 0,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -6
+			},
+			"tag": ["spazio", "economia"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 5
+			},
+			"catenaAccetta": {
+				"cardId": "catena_003",
+				"delayMin": 4,
+				"delayMax": 7,
+				"flag": "ascensore_orbitale"
+			}
+		},
+		{
+			"id": "carta_022",
+			"personaggio": "Colono di Titano",
+			"ruolo": "spazio",
+			"testo": "Le colonie esterne chiedono un seggio permanente nel Consiglio Imperiale della Terra.",
+			"accettaLabel": "Concedi il seggio",
+			"rifiutaLabel": "Mantieni il primato",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": -8,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": 7,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["spazio", "diplomazia"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 7
+			}
+		},
+		{
+			"id": "carta_023",
+			"personaggio": "Astronoma Capo",
+			"ruolo": "scienza",
+			"testo": "Un asteroide ricco di platino sfiorerà l'orbita lunare: tentiamo la cattura forzata?",
+			"accettaLabel": "Cattura l'asteroide",
+			"rifiutaLabel": "Osserva da lontano",
+			"accetta": {
+				"ricchezza": 18,
+				"felicita": 4,
+				"salute": -10,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 7,
+				"pace": 8
+			},
+			"tag": ["spazio", "risorse"],
+			"peso": 1
+		},
+		{
+			"id": "carta_024",
+			"personaggio": "Capo della Sicurezza Orbitale",
+			"ruolo": "militare",
+			"testo": "Installiamo satelliti laser di difesa intorno alla Terra contro eventuali minacce?",
+			"accettaLabel": "Schiera i satelliti",
+			"rifiutaLabel": "Vieta le armi in orbita",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -6,
+				"salute": 0,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": 6,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["spazio", "militare"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_004",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "scudo_orbitale"
+			}
+		},
+		{
+			"id": "carta_025",
+			"personaggio": "Delegata della Base Lunare",
+			"ruolo": "spazio",
+			"testo": "Un guasto ai filtri d'ossigeno minaccia la Base Mare Tranquillitatis: inviamo soccorsi d'emergenza?",
+			"accettaLabel": "Invia i soccorsi",
+			"rifiutaLabel": "Evacua e chiudi",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 13,
+				"salute": 6,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -14,
+				"salute": -4,
+				"pace": -6
+			},
+			"tag": ["spazio", "emergenza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_026",
+			"personaggio": "Imprenditore Aerospaziale",
+			"ruolo": "spazio",
+			"testo": "Vuole vendere biglietti per voli turistici suborbitali bruciando grandi quantità di carburante.",
+			"accettaLabel": "Approva i voli",
+			"rifiutaLabel": "Imponi limiti ecologici",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": 6,
+				"salute": -12,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 9,
+				"pace": 4
+			},
+			"tag": ["spazio", "clima"],
+			"peso": 1
+		},
+		{
+			"id": "carta_027",
+			"personaggio": "Ingegnera di Terraforming",
+			"ruolo": "spazio",
+			"testo": "Progetto ambizioso: dirottare comete ghiacciate verso Marte per creare oceani marziani.",
+			"accettaLabel": "Avvia il dirottamento",
+			"rifiutaLabel": "Conserva le risorse",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 10,
+				"salute": -4,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -8,
+				"salute": 4,
+				"pace": -8
+			},
+			"tag": ["spazio", "scienza"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 9
+			}
+		},
+		{
+			"id": "carta_028",
+			"personaggio": "Comandante della Flotta Mercante",
+			"ruolo": "spazio",
+			"testo": "Pirati spaziali assaltano i convogli di elio-3. Paghiamo un riscatto o armiamo le navi?",
+			"accettaLabel": "Arma i convogli",
+			"rifiutaLabel": "Negozia un tributo",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 5,
+				"salute": 0,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -14,
+				"felicita": -6,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["spazio", "sicurezza"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 5
+			}
+		},
+		{
+			"id": "carta_029",
+			"personaggio": "Direttrice del SETI",
+			"ruolo": "scienza",
+			"testo": "Abbiamo captato un segnale radio artificiale da Proxima b. Trasmettiamo una risposta ufficiale?",
+			"accettaLabel": "Rispondi al segnale",
+			"rifiutaLabel": "Mantieni il silenzio",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 12,
+				"salute": 0,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -10,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["spazio", "mistero"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 11
+			},
+			"catenaAccetta": {
+				"cardId": "catena_005",
+				"delayMin": 4,
+				"delayMax": 8,
+				"flag": "primo_contatto"
+			}
+		},
+		{
+			"id": "carta_030",
+			"personaggio": "Ministra delle Colonie",
+			"ruolo": "spazio",
+			"testo": "La Luna chiede l'autonomia fiscale per finanziare i propri impianti idroponici.",
+			"accettaLabel": "Concedi autonomia",
+			"rifiutaLabel": "Esigi le tasse",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 4,
+				"salute": 4,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -4,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["spazio", "economia"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 6
+			}
+		},
+		{
+			"id": "carta_031",
+			"personaggio": "Architetto Orbitale",
+			"ruolo": "spazio",
+			"testo": "Possiamo costruire un anello di specchi solari per illuminare le notti polari e produrre energia.",
+			"accettaLabel": "Approva gli specchi",
+			"rifiutaLabel": "Boccia l'idea",
+			"accetta": {
+				"ricchezza": 10,
+				"felicita": -6,
+				"salute": -10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 5,
+				"salute": 7,
+				"pace": -2
+			},
+			"tag": ["spazio", "energia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_032",
+			"personaggio": "Medica Spaziale",
+			"ruolo": "sanita",
+			"testo": "Un equipaggio rientrato da Europa manifesta una mutazione batterica sconosciuta. Quarantena totale?",
+			"accettaLabel": "Quarantena in orbita",
+			"rifiutaLabel": "Riportali a casa",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": -10,
+				"salute": 15,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": 5,
+				"felicita": 9,
+				"salute": -16,
+				"pace": 0
+			},
+			"tag": ["spazio", "sanita"],
+			"peso": 1,
+			"catenaRifiuta": {
+				"cardId": "catena_006",
+				"delayMin": 2,
+				"delayMax": 5,
+				"flag": "spora_europa"
+			}
+		},
+		{
+			"id": "carta_033",
+			"personaggio": "Pilota Collaudatore",
+			"ruolo": "spazio",
+			"testo": "Il motore a fusione compatta è pronto al 70%. Lanciamo il test pubblico davanti al mondo?",
+			"accettaLabel": "Lancia in diretta",
+			"rifiutaLabel": "Testa in segreto",
+			"accetta": {
+				"ricchezza": 8,
+				"felicita": 10,
+				"salute": -10,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": -6,
+				"salute": 7,
+				"pace": 4
+			},
+			"tag": ["spazio", "scienza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_034",
+			"personaggio": "Ambasciatore di Marte",
+			"ruolo": "diplomazia",
+			"testo": "Marte propone uno scambio: tecnologia idrica terrestre in cambio di metalli rari.",
+			"accettaLabel": "Firma lo scambio",
+			"rifiutaLabel": "Tieni i brevetti",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -4,
+				"salute": -6,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 4,
+				"salute": 5,
+				"pace": -8
+			},
+			"tag": ["spazio", "diplomazia"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 4
+			}
+		},
+		{
+			"id": "carta_035",
+			"personaggio": "Direttrice dei Rifiuti Orbitali",
+			"ruolo": "spazio",
+			"testo": "I detriti spaziali rischiano di distruggere le telecomunicazioni. Finanziamo la pulizia?",
+			"accettaLabel": "Ripulisci l'orbita",
+			"rifiutaLabel": "Rischia ancora",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 9,
+				"salute": 4,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -6
+			},
+			"tag": ["spazio", "infrastrutture"],
+			"peso": 1
+		},
+		{
+			"id": "carta_036",
+			"personaggio": "Sacerdotessa della Nuova Alba",
+			"ruolo": "popolo",
+			"testo": "Chiede di inviare una sonda-reliquiario verso lo spazio profondo con i fondi imperiali.",
+			"accettaLabel": "Finanzia la sonda",
+			"rifiutaLabel": "Declina la spesa",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 12,
+				"salute": 0,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -4
+			},
+			"tag": ["spazio", "cultura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_037",
+			"personaggio": "Capo Sindacato Marziano",
+			"ruolo": "spazio",
+			"testo": "I minatori di Phobos protestano per turni massacranti. Riduciamo le quote di estrazione?",
+			"accettaLabel": "Riduci le quote",
+			"rifiutaLabel": "Esigi produzione",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 8,
+				"salute": 5,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": -8,
+				"salute": -6,
+				"pace": -8
+			},
+			"tag": ["spazio", "lavoro"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 5
+			}
+		},
+		{
+			"id": "carta_038",
+			"personaggio": "Generale della Difesa Spaziale",
+			"ruolo": "militare",
+			"testo": "Alcune stazioni private rifiutano le ispezioni imperiali. Inviamo i corpi d'abbordaggio?",
+			"accettaLabel": "Ordina l'abbordaggio",
+			"rifiutaLabel": "Concedi tregua",
+			"accetta": {
+				"ricchezza": 9,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -12
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 7,
+				"salute": 0,
+				"pace": 12
+			},
+			"tag": ["spazio", "militare"],
+			"peso": 1
+		},
+		{
+			"id": "carta_039",
+			"personaggio": "Geologa Lunare",
+			"ruolo": "scienza",
+			"testo": "Un enorme giacimento di acqua ghiacciata è stato trovato al polo sud lunare: a chi va?",
+			"accettaLabel": "Assegna alle colonie",
+			"rifiutaLabel": "Riservato alla Terra",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -6,
+				"salute": 4,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": 6,
+				"salute": 4,
+				"pace": -12
+			},
+			"tag": ["spazio", "risorse"],
+			"peso": 1
+		},
+		{
+			"id": "carta_040",
+			"personaggio": "Inviato di Venere",
+			"ruolo": "spazio",
+			"testo": "Le città galleggianti nell'atmosfera di Venere cercano investitori imperiali per espandersi.",
+			"accettaLabel": "Investi su Venere",
+			"rifiutaLabel": "Concentrati sulla Terra",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 8,
+				"salute": 0,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -6,
+				"salute": 4,
+				"pace": -8
+			},
+			"tag": ["spazio", "economia"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 7
+			}
+		},
+		{
+			"id": "carta_041",
+			"personaggio": "Cartografo Interplanetario",
+			"ruolo": "spazio",
+			"testo": "Per evitare collisioni nei corridoi orbitali dobbiamo imporre pedaggi spaziali severi.",
+			"accettaLabel": "Applica i pedaggi",
+			"rifiutaLabel": "Orbita libera",
+			"accetta": {
+				"ricchezza": 10,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 7,
+				"salute": -4,
+				"pace": 4
+			},
+			"tag": ["spazio", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_042",
+			"personaggio": "Ambasciatore di Marte",
+			"ruolo": "diplomazia",
+			"testo": "Chiediamo il diritto di estrarre minerali dalla Luna. Concedete?",
+			"accettaLabel": "Concedi i diritti",
+			"rifiutaLabel": "Nega lo sfruttamento",
+			"accetta": {
+				"ricchezza": 15,
+				"felicita": 0,
+				"salute": -5,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -5,
+				"felicita": 0,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["economia", "spazio"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 4,
+				"roundMax": 35
+			},
+			"catenaAccetta": {
+				"cardId": "catena_007",
+				"delayMin": 3,
+				"delayMax": 7,
+				"flag": "estrazione_marte_luna"
+			}
+		},
+		{
+			"id": "carta_043",
+			"personaggio": "Ministra della Salute",
+			"personaggiAlternativi": ["Primario Imperiale"],
+			"ruolo": "sanita",
+			"testo": "Un nuovo ceppo influenzale si diffonde nelle megalopoli. Rendiamo gratuite tutte le terapie?",
+			"accettaLabel": "Cure gratuite",
+			"rifiutaLabel": "Ticket sanitario",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 9,
+				"salute": 14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -10,
+				"salute": -14,
+				"pace": 0
+			},
+			"tag": ["sanita", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_044",
+			"personaggio": "Genetista Capo",
+			"ruolo": "sanita",
+			"testo": "Possiamo approvare una terapia genica sperimentale contro l'invecchiamento, ma ha rischi noti.",
+			"accettaLabel": "Approva la terapia",
+			"rifiutaLabel": "Richiedi altri test",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": 10,
+				"salute": -12,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": -8,
+				"salute": 11,
+				"pace": 4
+			},
+			"tag": ["sanita", "scienza"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_008",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "terapia_longevita"
+			}
+		},
+		{
+			"id": "carta_045",
+			"personaggio": "Direttore Ospedali Mobili",
+			"ruolo": "sanita",
+			"testo": "Le periferie chiedono ospedali modulari rapidi. Riconvertiamo parte del budget militare?",
+			"accettaLabel": "Taglia la difesa",
+			"rifiutaLabel": "Mantieni i fondi",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": 8,
+				"salute": 14,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": 5,
+				"felicita": -8,
+				"salute": -10,
+				"pace": 10
+			},
+			"tag": ["sanita", "militare"],
+			"peso": 1
+		},
+		{
+			"id": "carta_046",
+			"personaggio": "Commissaria Farmaceutica",
+			"ruolo": "sanita",
+			"testo": "Le aziende chiedono di brevettare i farmaci salvavita essenziali per finanziare la ricerca.",
+			"accettaLabel": "Concedi i brevetti",
+			"rifiutaLabel": "Rendi liberi i farmaci",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": -10,
+				"salute": -10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 9,
+				"salute": 12,
+				"pace": -2
+			},
+			"tag": ["sanita", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_047",
+			"personaggio": "Virologa dell'OMS Imperiale",
+			"ruolo": "sanita",
+			"testo": "Scoperto un focolaio nella fascia subtropicale. Isoliamo l'intera regione per tre settimane?",
+			"accettaLabel": "Isola la regione",
+			"rifiutaLabel": "Monitoraggio aperto",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -10,
+				"salute": 16,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": 9,
+				"salute": -16,
+				"pace": 0
+			},
+			"tag": ["sanita", "emergenza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_048",
+			"personaggio": "Chimico Alimentare",
+			"ruolo": "sanita",
+			"testo": "Un additivo sintetico dimezza la fame nei quartieri poveri ma provoca disturbi cronici.",
+			"accettaLabel": "Distribuisci l'additivo",
+			"rifiutaLabel": "Vieta l'uso",
+			"accetta": {
+				"ricchezza": 10,
+				"felicita": 7,
+				"salute": -14,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -8,
+				"salute": 13,
+				"pace": -4
+			},
+			"tag": ["sanita", "cibo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_049",
+			"personaggio": "Presidente Ordine dei Medici",
+			"ruolo": "sanita",
+			"testo": "I medici minacciano lo sciopero per i turni disumani. Assumiamo personale d'urgenza?",
+			"accettaLabel": "Assumi personale",
+			"rifiutaLabel": "Precetta i medici",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 9,
+				"salute": 12,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -10,
+				"salute": -12,
+				"pace": -2
+			},
+			"tag": ["sanita", "lavoro"],
+			"peso": 1
+		},
+		{
+			"id": "carta_050",
+			"personaggio": "Architetta Urbana",
+			"ruolo": "sanita",
+			"testo": "Abbattere i vecchi quartieri industriali ridurrà l'asma urbana ma sfollerebbe migliaia di famiglie.",
+			"accettaLabel": "Demolisci e bonifica",
+			"rifiutaLabel": "Lascia le abitazioni",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -10,
+				"salute": 14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": 9,
+				"salute": -12,
+				"pace": 0
+			},
+			"tag": ["sanita", "citta"],
+			"peso": 1
+		},
+		{
+			"id": "carta_051",
+			"personaggio": "Psicologa Sociale",
+			"ruolo": "popolo",
+			"testo": "L'insonnia digitale dilaga. Imponiamo il coprifuoco delle reti sociali dalle 23 alle 6?",
+			"accettaLabel": "Coprifuoco digitale",
+			"rifiutaLabel": "Reti sempre attive",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -10,
+				"salute": 12,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 8,
+				"felicita": 9,
+				"salute": -12,
+				"pace": -4
+			},
+			"tag": ["sanita", "tecnologia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_052",
+			"personaggio": "Direttore Impianti Idrici",
+			"ruolo": "sanita",
+			"testo": "Le falde sono contaminate da microplastiche. Sostituiamo subito l'intera rete idrica?",
+			"accettaLabel": "Rinnova gli acquedotti",
+			"rifiutaLabel": "Aumenta solo i filtri",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 5,
+				"salute": 14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": -12,
+				"pace": 0
+			},
+			"tag": ["sanita", "infrastrutture"],
+			"peso": 1
+		},
+		{
+			"id": "carta_053",
+			"personaggio": "Chirurga Cibernetica",
+			"ruolo": "scienza",
+			"testo": "Le protesi neurali curano la paralisi ma solo i più ricchi possono permettersele.",
+			"accettaLabel": "Sussidia le protesi",
+			"rifiutaLabel": "Lascia al libero mercato",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 11,
+				"salute": 10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -12,
+				"salute": -4,
+				"pace": -2
+			},
+			"tag": ["sanita", "scienza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_054",
+			"personaggio": "Ispettore Sanitario",
+			"ruolo": "sanita",
+			"testo": "Un carico di carne sintetica sospetta potrebbe sfamare tre distretti. Lo autorizziamo?",
+			"accettaLabel": "Distribuisci il carico",
+			"rifiutaLabel": "Distruggi la partita",
+			"accetta": {
+				"ricchezza": 9,
+				"felicita": 5,
+				"salute": -14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 11,
+				"pace": 0
+			},
+			"tag": ["sanita", "cibo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_055",
+			"personaggio": "Ricercatrice Biomedica",
+			"ruolo": "sanita",
+			"testo": "Chiede l'accesso alle cartelle cliniche di tutti i cittadini per addestrare una cura AI.",
+			"accettaLabel": "Concedi i dati",
+			"rifiutaLabel": "Proteggi la privacy",
+			"accetta": {
+				"ricchezza": 4,
+				"felicita": -12,
+				"salute": 14,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -4,
+				"felicita": 11,
+				"salute": -10,
+				"pace": 4
+			},
+			"tag": ["sanita", "privacy"],
+			"peso": 1
+		},
+		{
+			"id": "carta_056",
+			"personaggio": "Ministra dello Sport",
+			"ruolo": "popolo",
+			"testo": "Proponiamo due ore obbligatorie di attività fisica settimanale nei luoghi di lavoro.",
+			"accettaLabel": "Rendi obbligatorio",
+			"rifiutaLabel": "Lascia facoltativo",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 12,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": 4,
+				"salute": -10,
+				"pace": 0
+			},
+			"tag": ["sanita", "societa"],
+			"peso": 1
+		},
+		{
+			"id": "carta_057",
+			"personaggio": "Direttrice della Croce Imperiale",
+			"ruolo": "sanita",
+			"testo": "Una regione ribelle è colpita da un'epidemia. Inviamo convogli medici senza scorta?",
+			"accettaLabel": "Invia gli aiuti",
+			"rifiutaLabel": "Pretendi la resa",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 5,
+				"salute": 8,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": -8,
+				"pace": -8
+			},
+			"tag": ["sanita", "diplomazia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_058",
+			"personaggio": "Tossicologo di Corte",
+			"ruolo": "sanita",
+			"testo": "Le bevande stimolanti più popolari causano dipendenza ma generano enormi accise.",
+			"accettaLabel": "Vietane la vendita",
+			"rifiutaLabel": "Tassale soltanto",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -10,
+				"salute": 14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": 9,
+				"salute": -12,
+				"pace": 0
+			},
+			"tag": ["sanita", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_059",
+			"personaggio": "Biologa Marina",
+			"ruolo": "sanita",
+			"testo": "Una fioritura di alghe tossiche minaccia le coste. Usiamo diserbanti chimici rapidi?",
+			"accettaLabel": "Usa i diserbanti",
+			"rifiutaLabel": "Chiudi le spiagge",
+			"accetta": {
+				"ricchezza": 9,
+				"felicita": 9,
+				"salute": -14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -10,
+				"salute": 11,
+				"pace": 0
+			},
+			"tag": ["sanita", "clima"],
+			"peso": 1
+		},
+		{
+			"id": "carta_060",
+			"personaggio": "Direttore Cliniche Mentali",
+			"ruolo": "sanita",
+			"testo": "I casi di esaurimento nelle metropoli sono record. Finanziamo centri di ascolto gratuiti?",
+			"accettaLabel": "Apri i centri",
+			"rifiutaLabel": "Taglia la spesa",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 10,
+				"salute": 10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -10,
+				"salute": -8,
+				"pace": -2
+			},
+			"tag": ["sanita", "popolo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_061",
+			"personaggio": "Ingegnera Ambientale",
+			"ruolo": "sanita",
+			"testo": "Lo smog sopra le megalopoli supera la soglia critica. Blocchiamo i trasporti privati per dieci giorni?",
+			"accettaLabel": "Blocca il traffico",
+			"rifiutaLabel": "Lascia circolare",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -8,
+				"salute": 14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": 7,
+				"salute": -14,
+				"pace": 0
+			},
+			"tag": ["sanita", "clima"],
+			"peso": 1
+		},
+		{
+			"id": "carta_062",
+			"personaggio": "Medica Militare",
+			"ruolo": "sanita",
+			"testo": "Un antidoto raro basterà solo per i soldati al fronte o per i civili delle retrovie.",
+			"accettaLabel": "Dai priorità ai civili",
+			"rifiutaLabel": "Salva l'esercito",
+			"accetta": {
+				"ricchezza": 0,
+				"felicita": 11,
+				"salute": 8,
+				"pace": -12
+			},
+			"rifiuta": {
+				"ricchezza": 0,
+				"felicita": -12,
+				"salute": -6,
+				"pace": 12
+			},
+			"tag": ["sanita", "militare"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 6
+			}
+		},
+		{
+			"id": "carta_063",
+			"personaggio": "Portavoce delle Piazze",
+			"personaggiAlternativi": ["Rappresentante Civico"],
+			"ruolo": "popolo",
+			"testo": "I cittadini chiedono una festa planetaria di tre giorni per celebrare l'unità della Terra.",
+			"accettaLabel": "Indici i festeggiamenti",
+			"rifiutaLabel": "Giorni lavorativi",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 16,
+				"salute": 0,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -14,
+				"salute": 0,
+				"pace": -4
+			},
+			"tag": ["popolo", "cultura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_064",
+			"personaggio": "Direttrice dei Musei",
+			"ruolo": "popolo",
+			"testo": "Un mecenate vuole acquistare un capolavoro del Rinascimento per la sua stazione privata.",
+			"accettaLabel": "Vendi l'opera",
+			"rifiutaLabel": "Tienila nel museo",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -14,
+				"salute": 0,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 13,
+				"salute": 0,
+				"pace": 2
+			},
+			"tag": ["popolo", "cultura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_065",
+			"personaggio": "Ministra dell'Istruzione",
+			"ruolo": "popolo",
+			"testo": "Rendiamo gratuite tutte le università e accademie tecniche del pianeta?",
+			"accettaLabel": "Istruzione gratuita",
+			"rifiutaLabel": "Mantieni le rette",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 14,
+				"salute": 4,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -4
+			},
+			"tag": ["popolo", "educazione"],
+			"peso": 1
+		},
+		{
+			"id": "carta_066",
+			"personaggio": "Capo Redattrice Globale",
+			"ruolo": "popolo",
+			"testo": "Un'inchiesta giornalistica accusa tre ministri di corruzione. Ne autorizzi la pubblicazione?",
+			"accettaLabel": "Pubblica tutto",
+			"rifiutaLabel": "Censura l'articolo",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 13,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": -14,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["popolo", "stampa"],
+			"peso": 1,
+			"catenaRifiuta": {
+				"cardId": "catena_009",
+				"delayMin": 2,
+				"delayMax": 6,
+				"flag": "scandalo_censura"
+			}
+		},
+		{
+			"id": "carta_067",
+			"personaggio": "Organizzatore dei Giochi Globali",
+			"ruolo": "popolo",
+			"testo": "Le Olimpiadi del 2100 possono tenersi nella capitale. Investiamo nello stadio orbitale?",
+			"accettaLabel": "Ospita i Giochi",
+			"rifiutaLabel": "Rinuncia all'evento",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 14,
+				"salute": 0,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -4
+			},
+			"tag": ["popolo", "sport"],
+			"peso": 1
+		},
+		{
+			"id": "carta_068",
+			"personaggio": "Leader Studentesca",
+			"ruolo": "popolo",
+			"testo": "Gli studenti occupano le piazze chiedendo il voto a 16 anni per le assemblee locali.",
+			"accettaLabel": "Abbassa l'età",
+			"rifiutaLabel": "Respingi la piazza",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 12,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -12,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["popolo", "politica"],
+			"peso": 1
+		},
+		{
+			"id": "carta_069",
+			"personaggio": "Regista Olografico",
+			"ruolo": "popolo",
+			"testo": "Propone una serie storica che celebra le tue vittorie, finanziata con fondi culturali.",
+			"accettaLabel": "Finanzia l'opera",
+			"rifiutaLabel": "Resta sobrio",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 12,
+				"salute": 0,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -8,
+				"salute": 0,
+				"pace": 4
+			},
+			"tag": ["popolo", "media"],
+			"peso": 1
+		},
+		{
+			"id": "carta_070",
+			"personaggio": "Sindaca di Nuova Venezia",
+			"ruolo": "popolo",
+			"testo": "L'innalzamento dei mari minaccia i quartieri storici. Finanziamo dighe mobili monumentali?",
+			"accettaLabel": "Costruisci le dighe",
+			"rifiutaLabel": "Evacua i quartieri",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 13,
+				"salute": 4,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -14,
+				"salute": -4,
+				"pace": -2
+			},
+			"tag": ["popolo", "clima"],
+			"peso": 1
+		},
+		{
+			"id": "carta_071",
+			"personaggio": "Rappresentante delle Minoranze",
+			"ruolo": "popolo",
+			"testo": "Chiede di finanziare programmi radio e scuole nelle 200 lingue locali a rischio scomparsa.",
+			"accettaLabel": "Tutela le lingue",
+			"rifiutaLabel": "Lingua unica imperiale",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 10,
+				"salute": 0,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -8
+			},
+			"tag": ["popolo", "cultura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_072",
+			"personaggio": "Gestore degli Alloggi",
+			"ruolo": "popolo",
+			"testo": "Gli affitti nelle megalopoli sono triplicati. Imponiamo un tetto massimo per legge?",
+			"accettaLabel": "Blocca gli affitti",
+			"rifiutaLabel": "Lascia fare al mercato",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 15,
+				"salute": 0,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": -16,
+				"salute": -4,
+				"pace": 0
+			},
+			"tag": ["popolo", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_073",
+			"personaggio": "Maestro di Musica",
+			"ruolo": "popolo",
+			"testo": "I teatri pubblici stanno chiudendo uno dopo l'altro. Stanzi un fondo di salvataggio?",
+			"accettaLabel": "Salva i teatri",
+			"rifiutaLabel": "Convertili in uffici",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 12,
+				"salute": 0,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -12,
+				"salute": 0,
+				"pace": 0
+			},
+			"tag": ["popolo", "arte"],
+			"peso": 1
+		},
+		{
+			"id": "carta_074",
+			"personaggio": "Prefetto della Capitale",
+			"ruolo": "giustizia",
+			"testo": "Una manifestazione pacifica blocca il quartiere finanziario da tre giorni.",
+			"accettaLabel": "Dialoga coi leader",
+			"rifiutaLabel": "Sgombera la piazza",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 11,
+				"salute": 0,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -12,
+				"salute": -4,
+				"pace": -6
+			},
+			"tag": ["popolo", "ordine"],
+			"peso": 1
+		},
+		{
+			"id": "carta_075",
+			"personaggio": "Ministro dei Trasporti",
+			"ruolo": "popolo",
+			"testo": "Rendiamo gratuiti metropolitane e treni regionali in tutto l'Impero?",
+			"accettaLabel": "Trasporti gratis",
+			"rifiutaLabel": "Mantieni i biglietti",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 14,
+				"salute": 6,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -12,
+				"salute": -4,
+				"pace": 0
+			},
+			"tag": ["popolo", "trasporti"],
+			"peso": 1
+		},
+		{
+			"id": "carta_076",
+			"personaggio": "Attivista Digitale",
+			"ruolo": "popolo",
+			"testo": "Chiede di abolire gli algoritmi che manipolano l'umore degli utenti sulle piattaforme.",
+			"accettaLabel": "Vieta gli algoritmi",
+			"rifiutaLabel": "Lascia autoregolare",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 9,
+				"salute": 6,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -10,
+				"salute": -6,
+				"pace": -4
+			},
+			"tag": ["popolo", "tecnologia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_077",
+			"personaggio": "Presidente Associazioni Famiglie",
+			"ruolo": "popolo",
+			"testo": "La natalità cala ovunque. Offriamo asili gratuiti e congedi pagati di un anno?",
+			"accettaLabel": "Approva gli aiuti",
+			"rifiutaLabel": "Incentivi minimi",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 14,
+				"salute": 4,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -12,
+				"salute": -4,
+				"pace": 0
+			},
+			"tag": ["popolo", "famiglia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_078",
+			"personaggio": "Archivista Imperiale",
+			"ruolo": "popolo",
+			"testo": "Vuole digitalizzare e rendere pubblici gli archivi segreti degli ultimi cinquant'anni.",
+			"accettaLabel": "Desecreta gli archivi",
+			"rifiutaLabel": "Tienili sigillati",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 12,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -10,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["popolo", "storia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_079",
+			"personaggio": "Capo della Polizia Urbana",
+			"ruolo": "giustizia",
+			"testo": "Nelle periferie aumentano i furti notturni. Introduciamo droni di sorveglianza a tappeto?",
+			"accettaLabel": "Schiera i droni",
+			"rifiutaLabel": "Punta su centri sociali",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": -12,
+				"salute": 0,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 11,
+				"salute": 0,
+				"pace": -8
+			},
+			"tag": ["popolo", "sicurezza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_080",
+			"personaggio": "Chef delle Cucine Popolari",
+			"ruolo": "popolo",
+			"testo": "Migliaia di tonnellate di cibo invenduto vengono buttate ogni giorno. Obblighiamo i supermercati a donarle?",
+			"accettaLabel": "Obbliga le donazioni",
+			"rifiutaLabel": "Solo su base volontaria",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 10,
+				"salute": 8,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 8,
+				"felicita": -10,
+				"salute": -6,
+				"pace": 0
+			},
+			"tag": ["popolo", "cibo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_081",
+			"personaggio": "Vescovo della Concordanza",
+			"ruolo": "popolo",
+			"testo": "Chiede l'esenzione fiscale per tutte le opere caritatevoli delle comunità religiose.",
+			"accettaLabel": "Concedi l'esenzione",
+			"rifiutaLabel": "Tassa come tutti",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 9,
+				"salute": 4,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -4
+			},
+			"tag": ["popolo", "religione"],
+			"peso": 1
+		},
+		{
+			"id": "carta_082",
+			"personaggio": "Portavoce dei Disoccupati",
+			"ruolo": "popolo",
+			"testo": "Propone la riduzione dell'orario lavorativo a 32 ore settimanali a parità di salario.",
+			"accettaLabel": "Settimana a 32 ore",
+			"rifiutaLabel": "Mantieni le 40 ore",
+			"accetta": {
+				"ricchezza": -16,
+				"felicita": 14,
+				"salute": 6,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 15,
+				"felicita": -14,
+				"salute": -4,
+				"pace": 0
+			},
+			"tag": ["popolo", "lavoro"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 4
+			}
+		},
+		{
+			"id": "carta_083",
+			"personaggio": "Ingegnere capo dell'IA",
+			"personaggiAlternativi": ["Direttrice del Nucleo Neurale"],
+			"ruolo": "scienza",
+			"testo": "L'Intelligenza Artificiale centrale può gestire tutta la burocrazia tagliando i costi del 40%.",
+			"accettaLabel": "Affida all'IA",
+			"rifiutaLabel": "Mantieni funzionari",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 9,
+				"salute": 0,
+				"pace": 6
+			},
+			"tag": ["scienza", "ia"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_010",
+				"delayMin": 4,
+				"delayMax": 7,
+				"flag": "ia_burocrazia"
+			}
+		},
+		{
+			"id": "carta_084",
+			"personaggio": "Fisica Nucleare",
+			"ruolo": "scienza",
+			"testo": "Il reattore a fusione di prova può essere acceso subito per ridurre le bollette di metà.",
+			"accettaLabel": "Accendi il reattore",
+			"rifiutaLabel": "Completa i collaudi",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": 6,
+				"salute": -12,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 9,
+				"pace": 4
+			},
+			"tag": ["scienza", "energia"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_011",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "fusione_frettolosa"
+			}
+		},
+		{
+			"id": "carta_085",
+			"personaggio": "Neuroscienziato",
+			"ruolo": "scienza",
+			"testo": "I chip cerebrali aumentano la memoria degli studenti ma creano dipendenza dall'aggiornamento.",
+			"accettaLabel": "Autorizza i chip",
+			"rifiutaLabel": "Vietali ai minori",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -6,
+				"salute": -10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 5,
+				"salute": 9,
+				"pace": 0
+			},
+			"tag": ["scienza", "educazione"],
+			"peso": 1
+		},
+		{
+			"id": "carta_086",
+			"personaggio": "Direttore Accademia delle Scienze",
+			"ruolo": "scienza",
+			"testo": "Chiede fondi straordinari per la ricerca di base, senza ritorni economici garantiti per dieci anni.",
+			"accettaLabel": "Finanzia la ricerca",
+			"rifiutaLabel": "Taglia i fondi puri",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 5,
+				"salute": 10,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -6,
+				"salute": -8,
+				"pace": -4
+			},
+			"tag": ["scienza", "ricerca"],
+			"peso": 1
+		},
+		{
+			"id": "carta_087",
+			"personaggio": "Esperta di Sicurezza Informatica",
+			"ruolo": "scienza",
+			"testo": "I computer quantistici minacciano tutte le banche. Obblighiamo una migrazione crittografica immediata?",
+			"accettaLabel": "Imponi la migrazione",
+			"rifiutaLabel": "Concedi cinque anni",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": -4,
+				"salute": 0,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": 4,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["scienza", "sicurezza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_088",
+			"personaggio": "Eticista della Robotica",
+			"ruolo": "scienza",
+			"testo": "Un robot domestico di ultima generazione simula emozioni umane. Imponiamo la disattivazione del modulo empatico?",
+			"accettaLabel": "Disattiva l'empatia",
+			"rifiutaLabel": "Lascia i robot empatici",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -10,
+				"salute": 9,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": 9,
+				"salute": -10,
+				"pace": -4
+			},
+			"tag": ["scienza", "societa"],
+			"peso": 1
+		},
+		{
+			"id": "carta_089",
+			"personaggio": "Ingegnere Climatico",
+			"ruolo": "scienza",
+			"testo": "Iniettare aerosol riflettenti nella stratosfera abbasserebbe le temperature, con effetti imprevedibili sui monsoni.",
+			"accettaLabel": "Avvia geoingegneria",
+			"rifiutaLabel": "Progetto troppo rischioso",
+			"accetta": {
+				"ricchezza": 7,
+				"felicita": 6,
+				"salute": -12,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": -6,
+				"salute": 9,
+				"pace": 8
+			},
+			"tag": ["scienza", "clima"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 7
+			},
+			"catenaAccetta": {
+				"cardId": "catena_012",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "aerosol_stratosferico"
+			}
+		},
+		{
+			"id": "carta_090",
+			"personaggio": "Sviluppatrice di Realtà Virtuale",
+			"ruolo": "scienza",
+			"testo": "Milioni di persone vivono ormai 12 ore al giorno nei mondi immersivi. Tassiamo il tempo virtuale?",
+			"accettaLabel": "Tassa la VR",
+			"rifiutaLabel": "Lascia libertà totale",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -14,
+				"salute": 9,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": 13,
+				"salute": -12,
+				"pace": 0
+			},
+			"tag": ["scienza", "societa"],
+			"peso": 1
+		},
+		{
+			"id": "carta_091",
+			"personaggio": "Biologo Sintetico",
+			"ruolo": "scienza",
+			"testo": "Abbiamo creato batteri che divorano la plastica negli oceani. Li liberiamo in mare aperto?",
+			"accettaLabel": "Libera i batteri",
+			"rifiutaLabel": "Tienili nei bioreattori",
+			"accetta": {
+				"ricchezza": 9,
+				"felicita": 6,
+				"salute": -12,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 11,
+				"pace": 4
+			},
+			"tag": ["scienza", "oceani"],
+			"peso": 1
+		},
+		{
+			"id": "carta_092",
+			"personaggio": "Direttrice Rete Satellitare",
+			"ruolo": "scienza",
+			"testo": "Offre internet gratuito a ogni villaggio remoto, a patto di gestire i dati di navigazione.",
+			"accettaLabel": "Accetta l'accordo",
+			"rifiutaLabel": "Finanzia rete pubblica",
+			"accetta": {
+				"ricchezza": 13,
+				"felicita": 6,
+				"salute": 0,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -14,
+				"felicita": 4,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["scienza", "privacy"],
+			"peso": 1
+		},
+		{
+			"id": "carta_093",
+			"personaggio": "Scienziato dei Materiali",
+			"ruolo": "scienza",
+			"testo": "Il nuovo superconduttore richiede miniere sottomarine profonde. Approviamo le trivelle abissali?",
+			"accettaLabel": "Trivella gli abissi",
+			"rifiutaLabel": "Proteggi i fondali",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -6,
+				"salute": -10,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 5,
+				"salute": 9,
+				"pace": 2
+			},
+			"tag": ["scienza", "risorse"],
+			"peso": 1
+		},
+		{
+			"id": "carta_094",
+			"personaggio": "Presidente Consorzio Universitario",
+			"ruolo": "scienza",
+			"testo": "Gli atenei vogliono sostituire metà dei docenti con tutor olografici adattivi.",
+			"accettaLabel": "Usa i tutor olografici",
+			"rifiutaLabel": "Difendi i docenti",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 11,
+				"salute": 0,
+				"pace": 0
+			},
+			"tag": ["scienza", "educazione"],
+			"peso": 1
+		},
+		{
+			"id": "carta_095",
+			"personaggio": "Capo Progetto Clonazione",
+			"ruolo": "sanita",
+			"testo": "Chiede di coltivare organi umani clonati in laboratori controllati per azzerare le liste d'attesa.",
+			"accettaLabel": "Autorizza gli organi",
+			"rifiutaLabel": "Vieta la clonazione",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -10,
+				"salute": 16,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": 9,
+				"salute": -14,
+				"pace": 4
+			},
+			"tag": ["scienza", "sanita"],
+			"peso": 1
+		},
+		{
+			"id": "carta_096",
+			"personaggio": "Analista Predittiva",
+			"ruolo": "giustizia",
+			"testo": "Un software prevede chi commetterà reati con l'85% di precisione. Lo usiamo per arresti preventivi?",
+			"accettaLabel": "Attiva gli arresti",
+			"rifiutaLabel": "Solo processi reali",
+			"accetta": {
+				"ricchezza": 6,
+				"felicita": -16,
+				"salute": 0,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": 15,
+				"salute": 0,
+				"pace": -10
+			},
+			"tag": ["scienza", "giustizia"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 5
+			}
+		},
+		{
+			"id": "carta_097",
+			"personaggio": "Ingegnere Acustico",
+			"ruolo": "scienza",
+			"testo": "I treni a vuoto magnetico collegherebbero Europa e Asia in due ore, ma attraversano aree protette.",
+			"accettaLabel": "Costruisci la linea",
+			"rifiutaLabel": "Devia su reti lente",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": 6,
+				"salute": -10,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 7,
+				"pace": 6
+			},
+			"tag": ["scienza", "trasporti"],
+			"peso": 1
+		},
+		{
+			"id": "carta_098",
+			"personaggio": "Esperta di Nanotecnologie",
+			"ruolo": "scienza",
+			"testo": "Nanobot agricoli possono triplicare i raccolti, ma non sappiamo ancora come recuperarli dal suolo.",
+			"accettaLabel": "Spargi i nanobot",
+			"rifiutaLabel": "Usa metodi classici",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": 4,
+				"salute": -14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 11,
+				"pace": 0
+			},
+			"tag": ["scienza", "cibo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_099",
+			"personaggio": "Direttore Archivio Genetico",
+			"ruolo": "scienza",
+			"testo": "Possiamo riportare in vita specie estinte come il mammut nei parchi artici.",
+			"accettaLabel": "Avvia la de-estinzione",
+			"rifiutaLabel": "Salva le specie vive",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 12,
+				"salute": -4,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": 8,
+				"pace": 0
+			},
+			"tag": ["scienza", "natura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_100",
+			"personaggio": "Architetta Digitale",
+			"ruolo": "scienza",
+			"testo": "Un'IA artistica produce musica e film a costo zero. La escludiamo dai concorsi ufficiali?",
+			"accettaLabel": "Proteggi gli artisti",
+			"rifiutaLabel": "Apri alla libera gara",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 11,
+				"salute": 0,
+				"pace": 2
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -2
+			},
+			"tag": ["scienza", "cultura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_101",
+			"personaggio": "Capo Laboratorio Criogenico",
+			"ruolo": "scienza",
+			"testo": "I cittadini benestanti chiedono cliniche di ibernazione protette da leggi imperiali eterne.",
+			"accettaLabel": "Legalizza le cliniche",
+			"rifiutaLabel": "Vieta i privilegi",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 11,
+				"salute": 0,
+				"pace": 2
+			},
+			"tag": ["scienza", "etica"],
+			"peso": 1
+		},
+		{
+			"id": "carta_102",
+			"personaggio": "Ingegnere dell'Energia",
+			"ruolo": "scienza",
+			"testo": "Trasmettere energia a microonde dallo spazio alimenterebbe interi continenti, rischiando interferenze aeree.",
+			"accettaLabel": "Attiva il fascio",
+			"rifiutaLabel": "Usa cavi terrestri",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": 4,
+				"salute": -10,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 7,
+				"pace": 6
+			},
+			"tag": ["scienza", "spazio"],
+			"peso": 1
+		},
+		{
+			"id": "carta_103",
+			"personaggio": "Ministra del Clima",
+			"personaggiAlternativi": ["Commissaria Ambientale"],
+			"ruolo": "sanita",
+			"testo": "Chiudere tutte le centrali a carbone entro l'anno bloccherà l'inquinamento ma alzerà le bollette.",
+			"accettaLabel": "Chiudi il carbone",
+			"rifiutaLabel": "Transizione lenta",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": -6,
+				"salute": 16,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": 5,
+				"salute": -14,
+				"pace": 0
+			},
+			"tag": ["clima", "energia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_104",
+			"personaggio": "Direttrice Parchi Naturali",
+			"ruolo": "popolo",
+			"testo": "Restituiamo il 20% delle terre coltivate alla natura selvaggia per fermare il collasso ecologico?",
+			"accettaLabel": "Rinaturalizza le terre",
+			"rifiutaLabel": "Mantieni i campi",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 6,
+				"salute": 12,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -4,
+				"salute": -10,
+				"pace": 4
+			},
+			"tag": ["clima", "natura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_105",
+			"personaggio": "Consigliere Idrico",
+			"ruolo": "economia",
+			"testo": "La siccità colpisce il Mediterraneo. Razioni d'acqua severe per l'agricoltura o tagli alle città?",
+			"accettaLabel": "Raziona le città",
+			"rifiutaLabel": "Taglia i campi",
+			"accetta": {
+				"ricchezza": 9,
+				"felicita": -12,
+				"salute": -4,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 9,
+				"salute": 4,
+				"pace": -4
+			},
+			"tag": ["clima", "acqua"],
+			"peso": 1
+		},
+		{
+			"id": "carta_106",
+			"personaggio": "Capo Flotta Peschereccia",
+			"ruolo": "economia",
+			"testo": "Gli oceani sono quasi vuoti. Imponiamo cinque anni di fermo pesca globale?",
+			"accettaLabel": "Vieta la pesca",
+			"rifiutaLabel": "Continua a pescare",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": -8,
+				"salute": 12,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": 7,
+				"salute": -12,
+				"pace": -4
+			},
+			"tag": ["clima", "oceani"],
+			"peso": 1
+		},
+		{
+			"id": "carta_107",
+			"personaggio": "Ingegnere Geotermico",
+			"ruolo": "scienza",
+			"testo": "Trivellare vicino ai vulcani dormienti può fornire energia illimitata, con lieve rischio sismico.",
+			"accettaLabel": "Perfora il bacino",
+			"rifiutaLabel": "Evita i vulcani",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": 4,
+				"salute": -8,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 7,
+				"pace": 6
+			},
+			"tag": ["clima", "energia"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_013",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "geotermico_sismico"
+			}
+		},
+		{
+			"id": "carta_108",
+			"personaggio": "Delegata Forestale",
+			"ruolo": "popolo",
+			"testo": "Un incendio gigantesco minaccia la taiga siberiana. Richiamiamo i cargo civili per spegnerlo?",
+			"accettaLabel": "Mobilità i cargo",
+			"rifiutaLabel": "Lascia ai vigili locali",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 8,
+				"salute": 11,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -8,
+				"salute": -12,
+				"pace": 0
+			},
+			"tag": ["clima", "emergenza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_109",
+			"personaggio": "Economista Verde",
+			"ruolo": "economia",
+			"testo": "Introduciamo una tassa globale sulle emissioni di ogni volo privato e yacht?",
+			"accettaLabel": "Tassa i lussi",
+			"rifiutaLabel": "Nessun sovrapprezzo",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": 11,
+				"salute": 8,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -12,
+				"salute": -6,
+				"pace": 4
+			},
+			"tag": ["clima", "fisco"],
+			"peso": 1
+		},
+		{
+			"id": "carta_110",
+			"personaggio": "Capo della Protezione Civile",
+			"ruolo": "sanita",
+			"testo": "Le coste asiatiche chiedono fondi per evacuare due milioni di abitanti verso l'entroterra.",
+			"accettaLabel": "Finanzia il trasloco",
+			"rifiutaLabel": "Solo argini d'emergenza",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 9,
+				"salute": 10,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -10,
+				"salute": -10,
+				"pace": -6
+			},
+			"tag": ["clima", "popolo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_111",
+			"personaggio": "Agronoma Imperiale",
+			"ruolo": "scienza",
+			"testo": "Le coltivazioni verticali urbane eliminano i pesticidi ma richiedono moltissima elettricità.",
+			"accettaLabel": "Costruisci le serre",
+			"rifiutaLabel": "Resta ai campi aperti",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 4,
+				"salute": 12,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -4,
+				"salute": -10,
+				"pace": 0
+			},
+			"tag": ["clima", "cibo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_112",
+			"personaggio": "Direttrice Riciclo Globale",
+			"ruolo": "popolo",
+			"testo": "Vietiamo ogni imballaggio monouso sul pianeta a partire dal prossimo mese?",
+			"accettaLabel": "Vieta il monouso",
+			"rifiutaLabel": "Solo incentivi",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": 6,
+				"salute": -12,
+				"pace": 0
+			},
+			"tag": ["clima", "rifiuti"],
+			"peso": 1
+		},
+		{
+			"id": "carta_113",
+			"personaggio": "Presidente Consorzio Eolico",
+			"ruolo": "economia",
+			"testo": "Vogliamo installare migliaia di turbine d'alta quota lungo le rotte migratorie atlantiche.",
+			"accettaLabel": "Installa le turbine",
+			"rifiutaLabel": "Sposta i parchi",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": 4,
+				"salute": -10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -2,
+				"salute": 9,
+				"pace": 0
+			},
+			"tag": ["clima", "energia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_114",
+			"personaggio": "Capo delle Riserve Strategiche",
+			"ruolo": "economia",
+			"testo": "Le riserve di terre rare scarseggiano. Riapriamo le vecchie miniere radioattive in disuso?",
+			"accettaLabel": "Riapri le miniere",
+			"rifiutaLabel": "Riduci la produzione",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -6,
+				"salute": -14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -14,
+				"felicita": 5,
+				"salute": 11,
+				"pace": -2
+			},
+			"tag": ["clima", "risorse"],
+			"peso": 1
+		},
+		{
+			"id": "carta_115",
+			"personaggio": "Sindaco della Metropoli Centrale",
+			"ruolo": "popolo",
+			"testo": "Per combattere le isole di calore dobbiamo trasformare il 30% dei parcheggi in boschi urbani.",
+			"accettaLabel": "Pianta i boschi",
+			"rifiutaLabel": "Lascia i parcheggi",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 4,
+				"salute": 10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -4,
+				"salute": -10,
+				"pace": 0
+			},
+			"tag": ["clima", "citta"],
+			"peso": 1
+		},
+		{
+			"id": "carta_116",
+			"personaggio": "Ingegnere Idroelettrico",
+			"ruolo": "economia",
+			"testo": "Una mega-diga sul Congo genererebbe energia per tutta l'Africa, ma allagherebbe venti villaggi.",
+			"accettaLabel": "Costruisci la diga",
+			"rifiutaLabel": "Salva i villaggi",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 11,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["clima", "energia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_117",
+			"personaggio": "Glaciologo Polare",
+			"ruolo": "scienza",
+			"testo": "Il permafrost siberiano rilascia metano. Spediamo squadre d'emergenza a sigillare i crateri?",
+			"accettaLabel": "Invia le squadre",
+			"rifiutaLabel": "Monitora soltanto",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 5,
+				"salute": 13,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": -14,
+				"pace": 0
+			},
+			"tag": ["clima", "scienza"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 6
+			}
+		},
+		{
+			"id": "carta_118",
+			"personaggio": "Ministro dell'Energia",
+			"ruolo": "economia",
+			"testo": "Un giacimento immenso di gas è stato trovato sotto l'Antartide. Rompiamo il trattato antartico?",
+			"accettaLabel": "Estrai il gas",
+			"rifiutaLabel": "Rispetta il trattato",
+			"accetta": {
+				"ricchezza": 18,
+				"felicita": -4,
+				"salute": -10,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 4,
+				"salute": 7,
+				"pace": 10
+			},
+			"tag": ["clima", "diplomazia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_119",
+			"personaggio": "Capo della Rete Elettrica",
+			"ruolo": "economia",
+			"testo": "Per evitare blackout estivi servono batterie al litio d'emergenza importate a caro prezzo.",
+			"accettaLabel": "Compra le batterie",
+			"rifiutaLabel": "Blackout programmati",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 11,
+				"salute": 6,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -12,
+				"salute": -6,
+				"pace": -2
+			},
+			"tag": ["clima", "infrastrutture"],
+			"peso": 1
+		},
+		{
+			"id": "carta_120",
+			"personaggio": "Rappresentante dei Parchi Marini",
+			"ruolo": "sanita",
+			"testo": "La barriera corallina sta sbiancando. Vietiamo tutte le rotte commerciali nello stretto?",
+			"accettaLabel": "Chiudi lo stretto",
+			"rifiutaLabel": "Mantieni le rotte",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 5,
+				"salute": 10,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -6,
+				"salute": -10,
+				"pace": 2
+			},
+			"tag": ["clima", "oceani"],
+			"peso": 1
+		},
+		{
+			"id": "carta_121",
+			"personaggio": "Direttrice Ricostruzione Verde",
+			"ruolo": "popolo",
+			"testo": "Obblighiamo ogni nuovo edificio imperiale ad avere tetti solari e orti pensili?",
+			"accettaLabel": "Imponi lo standard",
+			"rifiutaLabel": "Lascia opzionale",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 6,
+				"salute": 10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": -8,
+				"pace": 0
+			},
+			"tag": ["clima", "citta"],
+			"peso": 1
+		},
+		{
+			"id": "carta_122",
+			"personaggio": "Esperto di Desalinizzazione",
+			"ruolo": "scienza",
+			"testo": "I nuovi impianti trasformano il mare in acqua potabile ma scaricano salamoia tossica sulle spiagge.",
+			"accettaLabel": "Attiva gli impianti",
+			"rifiutaLabel": "Riprogetta gli scarichi",
+			"accetta": {
+				"ricchezza": 11,
+				"felicita": 6,
+				"salute": -12,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": -4,
+				"salute": 11,
+				"pace": 0
+			},
+			"tag": ["clima", "acqua"],
+			"peso": 1
+		},
+		{
+			"id": "carta_123",
+			"personaggio": "Ministra degli Esteri",
+			"personaggiAlternativi": ["Cancelliere Diplomatico"],
+			"ruolo": "diplomazia",
+			"testo": "Due confederazioni rivali sull'oceano Pacifico stanno per armare le isole contese. Mediamo subito?",
+			"accettaLabel": "Invia negoziatori",
+			"rifiutaLabel": "Vendi armi a entrambi",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 5,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 14,
+				"felicita": -6,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "guerra"],
+			"peso": 1,
+			"catenaRifiuta": {
+				"cardId": "catena_014",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "guerra_pacifico"
+			}
+		},
+		{
+			"id": "carta_124",
+			"personaggio": "Inviata della Federazione Nordica",
+			"ruolo": "diplomazia",
+			"testo": "Propone una tregua commerciale di dieci anni in cambio dell'apertura dei porti imperiali.",
+			"accettaLabel": "Accetta la tregua",
+			"rifiutaLabel": "Rifiuta il patto",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 4,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -4,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "commercio"],
+			"peso": 1,
+			"catenaRifiuta": {
+				"cardId": "catena_015",
+				"delayMin": 4,
+				"delayMax": 7,
+				"flag": "tregua_rifiutata"
+			}
+		},
+		{
+			"id": "carta_125",
+			"personaggio": "Rappresentante dei Rifugiati",
+			"ruolo": "popolo",
+			"testo": "Centomila sfollati chiedono asilo nei territori centrali dell'Impero dopo un'alluvione.",
+			"accettaLabel": "Accogli gli sfollati",
+			"rifiutaLabel": "Chiudi le frontiere",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -6,
+				"salute": 5,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": 5,
+				"salute": -6,
+				"pace": -12
+			},
+			"tag": ["diplomazia", "popolo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_126",
+			"personaggio": "Console del Blocco Orientale",
+			"ruolo": "diplomazia",
+			"testo": "Accusa una nostra provincia di spionaggio industriale e chiede le scuse pubbliche.",
+			"accettaLabel": "Chiedi scusa",
+			"rifiutaLabel": "Espelli i diplomatici",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": -10,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 5,
+				"felicita": 9,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "spionaggio"],
+			"peso": 1
+		},
+		{
+			"id": "carta_127",
+			"personaggio": "Ambasciatrice delle Città Libere",
+			"ruolo": "diplomazia",
+			"testo": "Le città stato vogliono unificare le leggi doganali con la Terra in un trattato comune.",
+			"accettaLabel": "Firma il trattato",
+			"rifiutaLabel": "Difendi i dazi locali",
+			"accetta": {
+				"ricchezza": 10,
+				"felicita": -10,
+				"salute": 0,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 9,
+				"salute": 0,
+				"pace": -8
+			},
+			"tag": ["diplomazia", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_128",
+			"personaggio": "Negoziatore di Pace",
+			"ruolo": "diplomazia",
+			"testo": "Due clan montani si contendono una diga vitale. Comprare il terreno da entrambi risolverebbe la lite.",
+			"accettaLabel": "Acquista e pacifica",
+			"rifiutaLabel": "Lascia decidere a loro",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 4,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -4,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "pace"],
+			"peso": 1
+		},
+		{
+			"id": "carta_129",
+			"personaggio": "Inviato dell'Alleanza Alpina",
+			"ruolo": "diplomazia",
+			"testo": "Offre forze di pace per stabilizzare il confine sud in cambio di forniture energetiche.",
+			"accettaLabel": "Accetta l'aiuto",
+			"rifiutaLabel": "Fai da solo",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 0,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": 0,
+				"salute": -4,
+				"pace": -12
+			},
+			"tag": ["diplomazia", "militare"],
+			"peso": 1
+		},
+		{
+			"id": "carta_130",
+			"personaggio": "Segretaria del Tribunale Internazionale",
+			"ruolo": "giustizia",
+			"testo": "Un ex generale alleato è accusato di crimini di guerra. Lo consegni al tribunale globale?",
+			"accettaLabel": "Consegna il generale",
+			"rifiutaLabel": "Concedi l'immunità",
+			"accetta": {
+				"ricchezza": 0,
+				"felicita": 11,
+				"salute": 0,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": 0,
+				"felicita": -12,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["diplomazia", "giustizia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_131",
+			"personaggio": "Emissario delle Isole Galleggianti",
+			"ruolo": "diplomazia",
+			"testo": "Le piattaforme oceaniche autonome minacciano di secedere se non riconosciamo i loro confini.",
+			"accettaLabel": "Riconosci l'autonomia",
+			"rifiutaLabel": "Invia la flotta",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": 4,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "secessione"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 6
+			},
+			"catenaRifiuta": {
+				"cardId": "catena_016",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "rivolta_isole"
+			}
+		},
+		{
+			"id": "carta_132",
+			"personaggio": "Capo Missione Umanitaria",
+			"ruolo": "diplomazia",
+			"testo": "Un terremoto ha devastato una provincia rivale. Inviamo riserve alimentari e squadre mediche?",
+			"accettaLabel": "Invia aiuti umanitari",
+			"rifiutaLabel": "Tieni le scorte",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 6,
+				"salute": -4,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -6,
+				"salute": 4,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "emergenza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_133",
+			"personaggio": "Consigliere per la Pace",
+			"ruolo": "diplomazia",
+			"testo": "Proponiamo un summit globale sul disarmo nucleare definitivo entro cinque anni.",
+			"accettaLabel": "Convoca il summit",
+			"rifiutaLabel": "Mantieni la deterrenza",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 10,
+				"salute": 4,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -6
+			},
+			"tag": ["diplomazia", "militare"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 7
+			}
+		},
+		{
+			"id": "carta_134",
+			"personaggio": "Messaggera del Deserto",
+			"ruolo": "diplomazia",
+			"testo": "Le tribù solari del Sahara offrono energia pulita in cambio della protezione dalle milizie.",
+			"accettaLabel": "Garantisci protezione",
+			"rifiutaLabel": "Resta neutrale",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": 4,
+				"salute": 4,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["diplomazia", "energia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_135",
+			"personaggio": "Ministra degli Esteri",
+			"ruolo": "diplomazia",
+			"testo": "Un regno vicino celebra l'incoronazione del nuovo erede. Partecipiamo con doni fastosi?",
+			"accettaLabel": "Invia ricchi doni",
+			"rifiutaLabel": "Solo un telegramma",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -4,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": 4,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["diplomazia", "corte"],
+			"peso": 1
+		},
+		{
+			"id": "carta_136",
+			"personaggio": "Capo degli Osservatori",
+			"ruolo": "diplomazia",
+			"testo": "Elezioni contestate in una provincia alleata: riconosciamo il governo uscente per stabilità?",
+			"accettaLabel": "Riconosci il governo",
+			"rifiutaLabel": "Chiedi nuovo voto",
+			"accetta": {
+				"ricchezza": 6,
+				"felicita": -12,
+				"salute": 0,
+				"pace": 10
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": 11,
+				"salute": 0,
+				"pace": -10
+			},
+			"tag": ["diplomazia", "politica"],
+			"peso": 1
+		},
+		{
+			"id": "carta_137",
+			"personaggio": "Direttrice Scambi Culturali",
+			"ruolo": "diplomazia",
+			"testo": "Creiamo un programma di scambio tra giovani di tutte le regioni per abbattere le diffidenze?",
+			"accettaLabel": "Avvia gli scambi",
+			"rifiutaLabel": "Fondi insufficienti",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 8,
+				"salute": 0,
+				"pace": 10
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -8
+			},
+			"tag": ["diplomazia", "cultura"],
+			"peso": 1
+		},
+		{
+			"id": "carta_138",
+			"personaggio": "Ambasciatore della Fascia Asteroidale",
+			"ruolo": "spazio",
+			"testo": "Le stazioni minerarie chiedono protezione contro i dazi marziani sulle spedizioni verso la Terra.",
+			"accettaLabel": "Appoggia la Fascia",
+			"rifiutaLabel": "Resta alleato a Marte",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": 4,
+				"salute": 0,
+				"pace": -12
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 0,
+				"pace": 12
+			},
+			"tag": ["diplomazia", "spazio"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 8
+			}
+		},
+		{
+			"id": "carta_139",
+			"personaggio": "Mediatrice Artica",
+			"ruolo": "diplomazia",
+			"testo": "La gara per le risorse sotto i ghiacci si scalda. Proponiamo un condominio internazionale?",
+			"accettaLabel": "Proponi condominio",
+			"rifiutaLabel": "Rivendica sovranità",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 0,
+				"salute": 4,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": 4,
+				"salute": -4,
+				"pace": -12
+			},
+			"tag": ["diplomazia", "risorse"],
+			"peso": 1
+		},
+		{
+			"id": "carta_140",
+			"personaggio": "Generale dell'Esercito Imperiale",
+			"personaggiAlternativi": ["Maresciallo della Guardia"],
+			"ruolo": "militare",
+			"testo": "Le caserme chiedono il rinnovo completo dei mezzi blindati. Approviamo la spesa militare?",
+			"accettaLabel": "Potenzia l'esercito",
+			"rifiutaLabel": "Riduci gli armamenti",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": -6,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": 6,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["militare", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_141",
+			"personaggio": "Capo dei Servizi Segreti",
+			"ruolo": "militare",
+			"testo": "Abbiamo scoperto una cellula golpista tra i senatori. Arresti segreti o processo pubblico?",
+			"accettaLabel": "Arresti segreti",
+			"rifiutaLabel": "Processo pubblico",
+			"accetta": {
+				"ricchezza": 0,
+				"felicita": -14,
+				"salute": 0,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": 13,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["militare", "intrigo"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_017",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "purga_segreta"
+			}
+		},
+		{
+			"id": "carta_142",
+			"personaggio": "Gran Giudice Imperiale",
+			"ruolo": "giustizia",
+			"testo": "Le carceri sono sovraffollate. Concediamo un'amnistia per i reati minori non violenti?",
+			"accettaLabel": "Concedi l'amnistia",
+			"rifiutaLabel": "Costruisci nuove ali",
+			"accetta": {
+				"ricchezza": 11,
+				"felicita": 8,
+				"salute": 4,
+				"pace": -12
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": -8,
+				"salute": -4,
+				"pace": 12
+			},
+			"tag": ["giustizia", "ordine"],
+			"peso": 1
+		},
+		{
+			"id": "carta_143",
+			"personaggio": "Consigliere di Corte",
+			"ruolo": "giustizia",
+			"testo": "Il tuo cugino prediletto chiede l'appalto per la ricostruzione di un ponte senza gara pubblica.",
+			"accettaLabel": "Assegna al parente",
+			"rifiutaLabel": "Imponi gara aperta",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -12,
+				"salute": 0,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": 11,
+				"salute": 0,
+				"pace": -8
+			},
+			"tag": ["intrigo", "giustizia"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_018",
+				"delayMin": 2,
+				"delayMax": 5,
+				"flag": "nepotismo_ponte"
+			}
+		},
+		{
+			"id": "carta_144",
+			"personaggio": "Comandante della Guardia",
+			"ruolo": "militare",
+			"testo": "Propone di introdurre la leva civile-militare obbligatoria di sei mesi per tutti i ventenni.",
+			"accettaLabel": "Istituisci la leva",
+			"rifiutaLabel": "Solo volontari",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -14,
+				"salute": 4,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": 13,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["militare", "popolo"],
+			"peso": 1
+		},
+		{
+			"id": "carta_145",
+			"personaggio": "Procuratrice Anticorruzione",
+			"ruolo": "giustizia",
+			"testo": "Vuole istituire una corte indipendente con potere di indagare perfino sui decreti imperiali.",
+			"accettaLabel": "Approva la corte",
+			"rifiutaLabel": "Mantieni l'immunità",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": 13,
+				"salute": 0,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -14,
+				"salute": 0,
+				"pace": 6
+			},
+			"tag": ["giustizia", "politica"],
+			"peso": 1
+		},
+		{
+			"id": "carta_146",
+			"personaggio": "Ammiraglia degli Oceani",
+			"ruolo": "militare",
+			"testo": "Sottomarini non identificati pattugliano le dorsali oceaniche. Autorizziamo manovre di forza?",
+			"accettaLabel": "Mostra i muscoli",
+			"rifiutaLabel": "Richiama le navi",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 5,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["militare", "diplomazia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_147",
+			"personaggio": "Capo Cerimoniere",
+			"ruolo": "giustizia",
+			"testo": "La nobiltà tecnocratica chiede titoli ereditari in cambio di grandi donazioni al Tesoro.",
+			"accettaLabel": "Vendi i titoli",
+			"rifiutaLabel": "Difendi la meritocrazia",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -14,
+				"salute": 0,
+				"pace": -2
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 13,
+				"salute": 0,
+				"pace": 0
+			},
+			"tag": ["corte", "economia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_148",
+			"personaggio": "Direttrice Cyber-Difesa",
+			"ruolo": "militare",
+			"testo": "Un gruppo di hacker minaccia di bloccare la rete elettrica. Paghiamo per assumere i migliori o li arrestiamo?",
+			"accettaLabel": "Assumi gli hacker",
+			"rifiutaLabel": "Dagli la caccia",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 0,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": -4,
+				"felicita": 6,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["militare", "tecnologia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_149",
+			"personaggio": "Presidente del Senato",
+			"ruolo": "giustizia",
+			"testo": "I governatori regionali chiedono più poteri decisionali per accelerare le leggi locali.",
+			"accettaLabel": "Delega i poteri",
+			"rifiutaLabel": "Accentra a Palazzo",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": 8,
+				"salute": 0,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -8
+			},
+			"tag": ["politica", "giustizia"],
+			"peso": 1
+		},
+		{
+			"id": "carta_150",
+			"personaggio": "Generale dell'Esercito Imperiale",
+			"ruolo": "militare",
+			"testo": "Proponiamo robot-sentinella autonomi ai confini per sostituire i soldati umani.",
+			"accettaLabel": "Schiera i robot",
+			"rifiutaLabel": "Solo controllo umano",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -8,
+				"salute": 8,
+				"pace": 10
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": 7,
+				"salute": -8,
+				"pace": -10
+			},
+			"tag": ["militare", "ia"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_019",
+				"delayMin": 3,
+				"delayMax": 7,
+				"flag": "sentinelle_autonome"
+			}
+		},
+		{
+			"id": "carta_151",
+			"personaggio": "Capo dei Servizi Segreti",
+			"ruolo": "militare",
+			"testo": "Una talpa nel tuo gabinetto sta passando piani economici a una corporazione estera.",
+			"accettaLabel": "Usa disinformazione",
+			"rifiutaLabel": "Espelli l'intero staff",
+			"accetta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 5,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["intrigo", "sicurezza"],
+			"peso": 1
+		},
+		{
+			"id": "carta_152",
+			"personaggio": "Garante dei Diritti",
+			"ruolo": "giustizia",
+			"testo": "Chiede l'abolizione totale dei poteri d'emergenza introdotti durante le crisi passate.",
+			"accettaLabel": "Abolisci i poteri",
+			"rifiutaLabel": "Proroga la sicurezza",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 14,
+				"salute": 0,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -14,
+				"salute": 0,
+				"pace": 10
+			},
+			"tag": ["giustizia", "popolo"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 8
+			}
+		},
+		{
+			"id": "carta_153",
+			"personaggio": "Comandante dei Mercenari",
+			"ruolo": "militare",
+			"testo": "Una compagnia militare privata offre di sedare le rivolte minerarie a prezzi stracciati.",
+			"accettaLabel": "Ingaggia i mercenari",
+			"rifiutaLabel": "Usa polizia regolare",
+			"accetta": {
+				"ricchezza": 10,
+				"felicita": -10,
+				"salute": -4,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 9,
+				"salute": 4,
+				"pace": 6
+			},
+			"tag": ["militare", "economia"],
+			"peso": 1,
+			"catenaAccetta": {
+				"cardId": "catena_020",
+				"delayMin": 3,
+				"delayMax": 6,
+				"flag": "compagnia_mercenari"
+			}
+		},
+		{
+			"id": "carta_154",
+			"personaggio": "Ministra dell'Interno",
+			"ruolo": "giustizia",
+			"testo": "Un'ondata di disinformazione sta spaccando il paese. Creiamo un'agenzia ufficiale di verifica?",
+			"accettaLabel": "Crea l'agenzia",
+			"rifiutaLabel": "Nessun controllo",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -10,
+				"salute": 0,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": 9,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["giustizia", "media"],
+			"peso": 1
+		},
+		{
+			"id": "carta_155",
+			"personaggio": "Consigliere Imperiale Anziano",
+			"ruolo": "giustizia",
+			"testo": "Le province chiedono una Costituzione Imperiale che limiti i decreti futuri.",
+			"accettaLabel": "Firma la Costituzione",
+			"rifiutaLabel": "Pieni poteri all'Imperatore",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 13,
+				"salute": 0,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 8,
+				"felicita": -14,
+				"salute": 0,
+				"pace": -6
+			},
+			"tag": ["politica", "corte"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 12
+			},
+			"catenaRifiuta": {
+				"cardId": "catena_021",
+				"delayMin": 4,
+				"delayMax": 7,
+				"flag": "assolutismo"
+			}
+		},
+		{
+			"id": "carta_156",
+			"personaggio": "Architetto di Palazzo",
+			"ruolo": "popolo",
+			"testo": "Per il giubileo di metà secolo propone una Torre della Pace visibile dall'orbita bassa.",
+			"accettaLabel": "Innalza la Torre",
+			"rifiutaLabel": "Dona ai quartieri",
+			"accetta": {
+				"ricchezza": -14,
+				"felicita": 10,
+				"salute": 0,
+				"pace": 10
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -6,
+				"salute": 6,
+				"pace": -10
+			},
+			"tag": ["corte", "cultura"],
+			"peso": 1,
+			"condizioni": {
+				"roundMin": 14
+			},
+			"catenaAccetta": {
+				"cardId": "catena_022",
+				"delayMin": 4,
+				"delayMax": 8,
+				"flag": "torre_pace"
+			}
+		},
+		{
+			"id": "catena_001",
+			"personaggio": "Ministra del Tesoro",
+			"ruolo": "economia",
+			"testo": "I crediti stampati mesi fa hanno acceso l'inflazione: il pane costa il doppio!",
+			"accettaLabel": "Calma i prezzi con riserve",
+			"rifiutaLabel": "Lascia correre i prezzi",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 8,
+				"salute": 0,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -13,
+				"salute": -4,
+				"pace": -6
+			},
+			"tag": ["economia", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_002",
+			"personaggio": "Sindacato dei Porti Orbitali",
+			"ruolo": "popolo",
+			"testo": "Dopo il rifiuto sul salario minimo, tutti i porti orbitali sono in sciopero generale!",
+			"accettaLabel": "Cedi alle richieste",
+			"rifiutaLabel": "Manda i reparti speciali",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 10,
+				"salute": 0,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -11,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["lavoro", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_003",
+			"personaggio": "Comandante della Stazione Orbitale",
+			"ruolo": "spazio",
+			"testo": "L'ascensore spaziale è operativo! Ma i sindacati terrestri temono il crollo dei trasporti tradizionali.",
+			"accettaLabel": "Apri subito le tratte",
+			"rifiutaLabel": "Indennizza i vettori",
+			"accetta": {
+				"ricchezza": 18,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 8,
+				"salute": 0,
+				"pace": 8
+			},
+			"tag": ["spazio", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_004",
+			"personaggio": "Capo della Sicurezza Orbitale",
+			"ruolo": "militare",
+			"testo": "Uno dei satelliti laser dello scudo orbitale è stato hackerato e minaccia una capitale!",
+			"accettaLabel": "Distruggi il satellite",
+			"rifiutaLabel": "Tenta il recupero",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 4,
+				"salute": 4,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -12,
+				"salute": -6,
+				"pace": -10
+			},
+			"tag": ["spazio", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_005",
+			"personaggio": "Direttrice del SETI",
+			"ruolo": "scienza",
+			"testo": "È arrivata la risposta da Proxima b: contiene formule matematiche avanzate ma divide i popoli tra fede e paura.",
+			"accettaLabel": "Condividi i dati al mondo",
+			"rifiutaLabel": "Classifica segreto di Stato",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -8,
+				"salute": 10,
+				"pace": -14
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": -6,
+				"salute": -4,
+				"pace": 10
+			},
+			"tag": ["spazio", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_006",
+			"personaggio": "Virologa dell'OMS Imperiale",
+			"ruolo": "sanita",
+			"testo": "La spora portata da Europa senza quarantena si è diffusa in tre porti spaziali!",
+			"accettaLabel": "Lockdown immediato",
+			"rifiutaLabel": "Cura solo i sintomatici",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -10,
+				"salute": 12,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": 4,
+				"salute": -20,
+				"pace": -4
+			},
+			"tag": ["sanita", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_007",
+			"personaggio": "Delegata della Base Lunare",
+			"ruolo": "spazio",
+			"testo": "Le trivelle marziane sulla Luna stanno sollevando polveri tossiche sulle nostre cupole!",
+			"accettaLabel": "Sospendi la concessione",
+			"rifiutaLabel": "Difendi gli accordi",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 6,
+				"salute": 10,
+				"pace": -12
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": -10,
+				"salute": -12,
+				"pace": 6
+			},
+			"tag": ["spazio", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_008",
+			"personaggio": "Genetista Capo",
+			"ruolo": "sanita",
+			"testo": "La terapia della longevità approvata in fretta ha causato effetti collaterali rari ma gravi.",
+			"accettaLabel": "Ritira e risarcisci",
+			"rifiutaLabel": "Prosegui col consenso",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 12,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 8,
+				"felicita": -12,
+				"salute": -14,
+				"pace": 0
+			},
+			"tag": ["sanita", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_009",
+			"personaggio": "Attivista Digitale",
+			"ruolo": "popolo",
+			"testo": "L'inchiesta censurata sulla corruzione è trapelata in rete! Le piazze chiedono dimissioni.",
+			"accettaLabel": "Licenzia i ministri",
+			"rifiutaLabel": "Oscura la rete",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 12,
+				"salute": 0,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -15,
+				"salute": 0,
+				"pace": -10
+			},
+			"tag": ["popolo", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_010",
+			"personaggio": "Ingegnere capo dell'IA",
+			"ruolo": "scienza",
+			"testo": "L'IA burocratica ha ottimizzato le tasse ma sta rifiutando sussidi medici in automatico.",
+			"accettaLabel": "Ripristina controllo umano",
+			"rifiutaLabel": "Lascia ottimizzare l'IA",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 8,
+				"salute": 10,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 12,
+				"felicita": -12,
+				"salute": -12,
+				"pace": -4
+			},
+			"tag": ["scienza", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_011",
+			"personaggio": "Fisica Nucleare",
+			"ruolo": "scienza",
+			"testo": "Il reattore a fusione acceso in anticipo ha una perdita magnetica! Serve un arresto d'emergenza.",
+			"accettaLabel": "Spegni e metti in sicurezza",
+			"rifiutaLabel": "Raffredda al massimo",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 10,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -4,
+				"salute": -18,
+				"pace": -6
+			},
+			"tag": ["scienza", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_012",
+			"personaggio": "Ingegnere Climatico",
+			"ruolo": "scienza",
+			"testo": "Gli aerosol stratosferici hanno raffreddato il globo ma alterato le piogge in Asia!",
+			"accettaLabel": "Sospendi e aiuta i campi",
+			"rifiutaLabel": "Prosegui il programma",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 6,
+				"salute": 6,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -12,
+				"salute": -10,
+				"pace": -10
+			},
+			"tag": ["clima", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_013",
+			"personaggio": "Capo della Protezione Civile",
+			"ruolo": "sanita",
+			"testo": "Le trivellazioni geotermiche hanno causato uno sciame sismico vicino alla costa!",
+			"accettaLabel": "Chiudi gli impianti",
+			"rifiutaLabel": "Rinforza solo le dighe",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 6,
+				"salute": 8,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 8,
+				"felicita": -12,
+				"salute": -12,
+				"pace": -4
+			},
+			"tag": ["clima", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_014",
+			"personaggio": "Ministra degli Esteri",
+			"ruolo": "diplomazia",
+			"testo": "Le fazioni del Pacifico armate anni fa sono entrate in guerra aperta e bloccano i traffici!",
+			"accettaLabel": "Intervieni per la tregua",
+			"rifiutaLabel": "Imponi embargo totale",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -4,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 4,
+				"salute": -4,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_015",
+			"personaggio": "Generale dell'Esercito Imperiale",
+			"ruolo": "militare",
+			"testo": "Hai rifiutato la tregua commerciale: la Federazione Nordica ha dichiarato guerra aperta!",
+			"accettaLabel": "Negozia riparazioni",
+			"rifiutaLabel": "Mobilita tutte le forze",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -6,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": -8,
+				"salute": -8,
+				"pace": -12
+			},
+			"tag": ["guerra", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_016",
+			"personaggio": "Ammiraglia degli Oceani",
+			"ruolo": "militare",
+			"testo": "Le Isole Galleggianti hanno dichiarato l'indipendenza armata e bloccano gli stretti!",
+			"accettaLabel": "Firma la pace federale",
+			"rifiutaLabel": "Assedia le piattaforme",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 4,
+				"salute": 0,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": -10,
+				"salute": -6,
+				"pace": -14
+			},
+			"tag": ["diplomazia", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_017",
+			"personaggio": "Procuratrice Anticorruzione",
+			"ruolo": "giustizia",
+			"testo": "Le famiglie dei senatori arrestati in segreto chiedono giustizia davanti al Parlamento!",
+			"accettaLabel": "Riapri i processi",
+			"rifiutaLabel": "Difendi il segreto",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 12,
+				"salute": 0,
+				"pace": -12
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -11,
+				"salute": 0,
+				"pace": 6
+			},
+			"tag": ["giustizia", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_018",
+			"personaggio": "Ispettrice Antitrust",
+			"ruolo": "giustizia",
+			"testo": "Il ponte costruito senza gara dal tuo parente presenta crepe strutturali gravi!",
+			"accettaLabel": "Ricostruisci a spese di Corte",
+			"rifiutaLabel": "Minimizza il guasto",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 6,
+				"salute": 6,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -11,
+				"salute": -12,
+				"pace": -4
+			},
+			"tag": ["intrigo", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_019",
+			"personaggio": "Eticista della Robotica",
+			"ruolo": "militare",
+			"testo": "I robot-sentinella autonomi hanno scambiato una carovana mercantile per invasori!",
+			"accettaLabel": "Disattiva le sentinelle",
+			"rifiutaLabel": "Ricalibra sul campo",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 8,
+				"salute": 4,
+				"pace": -6
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -10,
+				"salute": -4,
+				"pace": -8
+			},
+			"tag": ["militare", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_020",
+			"personaggio": "Capo dei Servizi Segreti",
+			"ruolo": "militare",
+			"testo": "I mercenari che hai ingaggiato pretendono ora il doppio della paga o cambieranno schieramento!",
+			"accettaLabel": "Paga il riscatto",
+			"rifiutaLabel": "Disarmali con l'esercito",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": -6,
+				"salute": 0,
+				"pace": 10
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": 4,
+				"salute": -8,
+				"pace": -16
+			},
+			"tag": ["militare", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_021",
+			"personaggio": "Presidente del Senato",
+			"ruolo": "giustizia",
+			"testo": "I governatori si ribellano contro i pieni poteri assoluti: minacciano lo sciopero fiscale.",
+			"accettaLabel": "Concedi la Carta dei Diritti",
+			"rifiutaLabel": "Commissaria le regioni",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 14,
+				"salute": 0,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -13,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["politica", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		},
+		{
+			"id": "catena_022",
+			"personaggio": "Architetto di Palazzo",
+			"ruolo": "popolo",
+			"testo": "La Torre della Pace è completata e attira visitatori da tutto il sistema solare!",
+			"accettaLabel": "Apri un parco gratuito",
+			"rifiutaLabel": "Vendi biglietti premium",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 14,
+				"salute": 4,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 14,
+				"felicita": -8,
+				"salute": 0,
+				"pace": 4
+			},
+			"tag": ["cultura", "catena"],
+			"peso": 1,
+			"soloCatena": true
+		}
+	],
+	"globalEvents": [
+		{
+			"id": "evento_001",
+			"titolo": "Pandemia Stagionale Mutata",
+			"descrizione": "Un virus respiratorio veloce colpisce i principali snodi terrestri prima che i vaccini vengano aggiornati.",
+			"categoria": "pandemia",
+			"effetti": {
+				"ricchezza": -6,
+				"felicita": -6,
+				"salute": -12,
+				"pace": 0
+			},
+			"peso": 1.1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_002",
+			"titolo": "Crisi Bancaria Intercontinentale",
+			"descrizione": "Un crollo algoritmico nelle borse asiatiche ed europee brucia riserve in poche ore.",
+			"categoria": "economia",
+			"effetti": {
+				"ricchezza": -7,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -4
+			},
+			"peso": 1.1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_003",
+			"titolo": "Scoperta Scientifica: Batteria al Grafene",
+			"descrizione": "I laboratori pubblici rilasciano una tecnologia energetica pulita che abbatte i costi industriali.",
+			"categoria": "scienza",
+			"effetti": {
+				"ricchezza": 10,
+				"felicita": 6,
+				"salute": 6,
+				"pace": 0
+			},
+			"peso": 0.9,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_004",
+			"titolo": "Boom Economico dei Metalli Lunari",
+			"descrizione": "Un raccolto eccezionale dalle raffinerie orbitali inonda i mercati terrestri di materie prime.",
+			"categoria": "economia",
+			"effetti": {
+				"ricchezza": 14,
+				"felicita": 6,
+				"salute": -4,
+				"pace": -4
+			},
+			"peso": 0.9,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_005",
+			"titolo": "Guerra di Confine sulle Dighe",
+			"descrizione": "Scontri armati scoppiano tra due regioni aride per il controllo dei bacini idrici condivisi.",
+			"categoria": "guerra",
+			"effetti": {
+				"ricchezza": -6,
+				"felicita": -6,
+				"salute": -4,
+				"pace": -11
+			},
+			"peso": 1,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_006",
+			"titolo": "Tempesta Solare Classe X",
+			"descrizione": "Un brillamento solare disturba satelliti e reti elettriche nell'emisfero nord.",
+			"categoria": "clima",
+			"effetti": {
+				"ricchezza": -7,
+				"felicita": -6,
+				"salute": -4,
+				"pace": -4
+			},
+			"peso": 1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_007",
+			"titolo": "Cura Universale per la Malaria 2.0",
+			"descrizione": "Un consorzio medico libera un protocollo genetico efficace in tutta la fascia equatoriale.",
+			"categoria": "scienza",
+			"effetti": {
+				"ricchezza": -4,
+				"felicita": 8,
+				"salute": 14,
+				"pace": 4
+			},
+			"peso": 0.85,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_008",
+			"titolo": "Ondata di Caldo Record",
+			"descrizione": "Tre settimane di temperature estreme mettono sotto pressione ospedali e reti idriche.",
+			"categoria": "clima",
+			"effetti": {
+				"ricchezza": -6,
+				"felicita": -8,
+				"salute": -10,
+				"pace": 0
+			},
+			"peso": 1.1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_009",
+			"titolo": "Festival Mondiale delle Arti",
+			"descrizione": "Un movimento culturale spontaneo unisce le megalopoli in una settimana di concerti e teatro.",
+			"categoria": "diplomazia",
+			"effetti": {
+				"ricchezza": -4,
+				"felicita": 12,
+				"salute": 0,
+				"pace": 8
+			},
+			"peso": 0.85,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_010",
+			"titolo": "Attacco Cyber alle Infrastrutture",
+			"descrizione": "Un collettivo ignoto paralizza porti e dogane per quarantotto ore prima di essere respinto.",
+			"categoria": "guerra",
+			"effetti": {
+				"ricchezza": -7,
+				"felicita": -6,
+				"salute": 0,
+				"pace": -8
+			},
+			"peso": 1,
+			"roundMin": 6
+		},
+		{
+			"id": "evento_011",
+			"titolo": "Accordo Storico Terra-Marte",
+			"descrizione": "Un trattato culturale firmato dai rappresentanti delle colonie rafforza la fiducia tra i popoli.",
+			"categoria": "diplomazia",
+			"effetti": {
+				"ricchezza": 6,
+				"felicita": 6,
+				"salute": 0,
+				"pace": 12
+			},
+			"peso": 0.8,
+			"roundMin": 7
+		},
+		{
+			"id": "evento_012",
+			"titolo": "Carenza Globale di Fertilizzanti",
+			"descrizione": "I raccolti calano in tutti i continenti, alzando il malcontento nei quartieri popolari.",
+			"categoria": "economia",
+			"effetti": {
+				"ricchezza": -7,
+				"felicita": -12,
+				"salute": -6,
+				"pace": 0
+			},
+			"peso": 1,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_013",
+			"titolo": "Fuga Batterica da Laboratorio",
+			"descrizione": "Un incidente biologico isolato costringe diverse metropoli a misure sanitarie straordinarie.",
+			"categoria": "pandemia",
+			"effetti": {
+				"ricchezza": -4,
+				"felicita": -8,
+				"salute": -12,
+				"pace": -4
+			},
+			"peso": 1,
+			"roundMin": 8
+		},
+		{
+			"id": "evento_014",
+			"titolo": "Rivoluzione delle Serre Idroponiche",
+			"descrizione": "Nuovi raccolti verticali automatizzati abbassano i costi alimentari nelle grandi città.",
+			"categoria": "scienza",
+			"effetti": {
+				"ricchezza": 8,
+				"felicita": 8,
+				"salute": 8,
+				"pace": 0
+			},
+			"peso": 0.85,
+			"roundMin": 6
+		},
+		{
+			"id": "evento_015",
+			"titolo": "Sommossa nei Distretti Esterni",
+			"descrizione": "Tensions accumulate tra fazioni locali esplodono in scontri notturni per le strade.",
+			"categoria": "guerra",
+			"effetti": {
+				"ricchezza": -6,
+				"felicita": -12,
+				"salute": -4,
+				"pace": -10
+			},
+			"peso": 1,
+			"roundMin": 6
+		},
+		{
+			"id": "evento_016",
+			"titolo": "Alluvione nei Bacini Orientali",
+			"descrizione": "Piogge monsoniche straordinarie danneggiano dighe e linee ferroviarie regionali.",
+			"categoria": "clima",
+			"effetti": {
+				"ricchezza": -7,
+				"felicita": -6,
+				"salute": -8,
+				"pace": 0
+			},
+			"peso": 1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_017",
+			"titolo": "Rinascita dell'Artigianato Digitale",
+			"descrizione": "Piccole cooperative tecnologiche creano milioni di nuovi posti di lavoro sostenibili.",
+			"categoria": "economia",
+			"effetti": {
+				"ricchezza": 12,
+				"felicita": 8,
+				"salute": 4,
+				"pace": 4
+			},
+			"peso": 0.85,
+			"roundMin": 8
+		},
+		{
+			"id": "evento_018",
+			"titolo": "Incidente Diplomatico in Orbita Bassa",
+			"descrizione": "Due navi pattuglia di fazioni rivali entrano in collisione creando un mese di alta tensione.",
+			"categoria": "diplomazia",
+			"effetti": {
+				"ricchezza": -4,
+				"felicita": -4,
+				"salute": 0,
+				"pace": -11
+			},
+			"peso": 1,
+			"roundMin": 7
+		}
+	]
+}

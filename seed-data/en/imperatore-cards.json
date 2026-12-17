@@ -1,0 +1,1178 @@
+{
+	"cards": [
+		{
+			"id": "card_en_01",
+			"personaggio": "Treasury Minister",
+			"personaggiAlternativi": ["Central Bank Governor", "Imperial Treasurer"],
+			"ruolo": "economia",
+			"testo": "Markets demand deep corporate tax cuts to spark fresh industrial investment.",
+			"accettaLabel": "Slash tax rates",
+			"rifiutaLabel": "Hold current taxes",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": -8,
+				"salute": -6,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -10,
+				"felicita": 8,
+				"salute": 5,
+				"pace": -2
+			},
+			"tag": ["economy", "taxes"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_02",
+			"personaggio": "Chief Epidemiologist",
+			"personaggiAlternativi": ["Public Health Director"],
+			"ruolo": "sanita",
+			"testo": "A new respiratory strain is spreading at spaceport hubs. Mandatory screening?",
+			"accettaLabel": "Enforce screening",
+			"rifiutaLabel": "Keep borders open",
+			"accetta": {
+				"ricchezza": -9,
+				"felicita": -7,
+				"salute": 15,
+				"pace": 2
+			},
+			"rifiuta": {
+				"ricchezza": 8,
+				"felicita": 6,
+				"salute": -16,
+				"pace": -3
+			},
+			"tag": ["health", "pandemic"],
+			"peso": 1.1
+		},
+		{
+			"id": "card_en_03",
+			"personaggio": "Orbital Architect",
+			"personaggiAlternativi": ["Spaceport Commander"],
+			"ruolo": "spazio",
+			"testo": "Proposes building a twin orbital elevator over the Pacific Basin.",
+			"accettaLabel": "Fund construction",
+			"rifiutaLabel": "Freeze budget",
+			"accetta": {
+				"ricchezza": -15,
+				"felicita": 8,
+				"salute": 0,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -6,
+				"salute": 0,
+				"pace": -4
+			},
+			"tag": ["space", "infrastructure"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_04",
+			"personaggio": "Citizens Tribune",
+			"personaggiAlternativi": ["Union Spokesperson"],
+			"ruolo": "popolo",
+			"testo": "Dockworkers across three continents threaten a general strike over automation.",
+			"accettaLabel": "Guarantee wage floor",
+			"rifiutaLabel": "Break picket lines",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 15,
+				"salute": 4,
+				"pace": 8
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -16,
+				"salute": -3,
+				"pace": -11
+			},
+			"tag": ["labor", "society"],
+			"peso": 1.1
+		},
+		{
+			"id": "card_en_05",
+			"personaggio": "Fleet Admiral",
+			"personaggiAlternativi": ["Defense Marshal"],
+			"ruolo": "militare",
+			"testo": "Border patrols detect unregistered frigates near the Lunar Mining Belt.",
+			"accettaLabel": "Deploy interceptor wing",
+			"rifiutaLabel": "Open diplomatic channel",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": -4,
+				"salute": 0,
+				"pace": -11
+			},
+			"rifiuta": {
+				"ricchezza": -2,
+				"felicita": 4,
+				"salute": 0,
+				"pace": 11
+			},
+			"tag": ["defense", "space"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_06",
+			"personaggio": "High Magistrate",
+			"personaggiAlternativi": ["Supreme Chancellor"],
+			"ruolo": "giustizia",
+			"testo": "Big Tech lobbying offers settlement billions to seal algorithmic audit logs.",
+			"accettaLabel": "Accept sealed fine",
+			"rifiutaLabel": "Mandate public trials",
+			"accetta": {
+				"ricchezza": 15,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 13,
+				"salute": 2,
+				"pace": 6
+			},
+			"tag": ["justice", "transparency"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_07",
+			"personaggio": "Fusion Director",
+			"personaggiAlternativi": ["Chief Physicist"],
+			"ruolo": "scienza",
+			"testo": "Helios-9 reactor can boost clean output by 40% tonight, risking thermal drift.",
+			"accettaLabel": "Authorize overdrive",
+			"rifiutaLabel": "Keep safe baseline",
+			"accetta": {
+				"ricchezza": 13,
+				"felicita": 5,
+				"salute": -10,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -5,
+				"felicita": -2,
+				"salute": 9,
+				"pace": 3
+			},
+			"tag": ["science", "energy"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_08",
+			"personaggio": "Peace Envoy",
+			"personaggiAlternativi": ["Foreign Secretary"],
+			"ruolo": "diplomazia",
+			"testo": "Mediterranean water-sharing summit is deadlocked without imperial grain aid.",
+			"accettaLabel": "Release strategic silos",
+			"rifiutaLabel": "Withhold grain leverage",
+			"accetta": {
+				"ricchezza": -11,
+				"felicita": 6,
+				"salute": 5,
+				"pace": 15
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -5,
+				"salute": -4,
+				"pace": -14
+			},
+			"tag": ["diplomacy", "food"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_09",
+			"personaggio": "Treasury Minister",
+			"personaggiAlternativi": ["Tax Commissioner"],
+			"ruolo": "economia",
+			"testo": "Carbon-heavy freight liners ask for a five-year exemption to stay solvent.",
+			"accettaLabel": "Grant exemption",
+			"rifiutaLabel": "Enforce green levy",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -4,
+				"salute": -12,
+				"pace": 2
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 6,
+				"salute": 11,
+				"pace": -2
+			},
+			"tag": ["economy", "climate"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_10",
+			"personaggio": "Surgeon General",
+			"personaggiAlternativi": ["Medical Ethics Chair"],
+			"ruolo": "sanita",
+			"testo": "Approve fast-track neural patches before phase-3 elderly trials conclude?",
+			"accettaLabel": "Fast-track release",
+			"rifiutaLabel": "Wait for full trials",
+			"accetta": {
+				"ricchezza": 8,
+				"felicita": 7,
+				"salute": -11,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": -6,
+				"salute": 12,
+				"pace": 2
+			},
+			"tag": ["health", "biotech"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_11",
+			"personaggio": "Mars Governor",
+			"personaggiAlternativi": ["Colony Liaison"],
+			"ruolo": "spazio",
+			"testo": "Tharsis dome colonists demand municipal tax autonomy in exchange for rare isotopes.",
+			"accettaLabel": "Sign autonomy charter",
+			"rifiutaLabel": "Reassert direct rule",
+			"accetta": {
+				"ricchezza": -7,
+				"felicita": 9,
+				"salute": 2,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -14
+			},
+			"tag": ["space", "politics"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_12",
+			"personaggio": "Cultural Guild",
+			"personaggiAlternativi": ["Civic Mayor"],
+			"ruolo": "popolo",
+			"testo": "Should downtown heritage plazas ban automated delivery drones permanently?",
+			"accettaLabel": "Declare drone-free zones",
+			"rifiutaLabel": "Prioritize logistics flow",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 13,
+				"salute": 6,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -11,
+				"salute": -4,
+				"pace": -2
+			},
+			"tag": ["cities", "culture"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_13",
+			"personaggio": "Cyber Command",
+			"personaggiAlternativi": ["Signal Intelligence Head"],
+			"ruolo": "militare",
+			"testo": "Rival syndicate offers zero-day exploits targeting oceanic power cables.",
+			"accettaLabel": "Acquire preemptively",
+			"rifiutaLabel": "Patch and disclose",
+			"accetta": {
+				"ricchezza": -9,
+				"felicita": -3,
+				"salute": 0,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -4,
+				"felicita": 5,
+				"salute": 2,
+				"pace": 10
+			},
+			"tag": ["cyber", "security"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_14",
+			"personaggio": "Ombudsman",
+			"personaggiAlternativi": ["Privacy Commissioner"],
+			"ruolo": "giustizia",
+			"testo": "Police request real-time predictive transit cameras across subway hubs.",
+			"accettaLabel": "Approve biometric grid",
+			"rifiutaLabel": "Protect anonymity",
+			"accetta": {
+				"ricchezza": -5,
+				"felicita": -13,
+				"salute": 2,
+				"pace": 9
+			},
+			"rifiuta": {
+				"ricchezza": 2,
+				"felicita": 12,
+				"salute": 0,
+				"pace": -6
+			},
+			"tag": ["privacy", "law"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_15",
+			"personaggio": "Quantum Lab Chair",
+			"personaggiAlternativi": ["Lead Cryptographer"],
+			"ruolo": "scienza",
+			"testo": "New quantum processor cracks legacy bank encryption overnight. Keep secret or warn banks?",
+			"accettaLabel": "Keep state monopoly",
+			"rifiutaLabel": "Issue open standard",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -7,
+				"salute": 0,
+				"pace": -9
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 9,
+				"salute": 2,
+				"pace": 11
+			},
+			"tag": ["tech", "crypto"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_16",
+			"personaggio": "Peace Envoy",
+			"personaggiAlternativi": ["Arctic Council Chair"],
+			"ruolo": "diplomazia",
+			"testo": "Sub-glacial oil deposits spark overlapping claims along the Bering Strait.",
+			"accettaLabel": "Create joint reserve",
+			"rifiutaLabel": "Claim sovereign rig",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 5,
+				"salute": 7,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 14,
+				"felicita": -5,
+				"salute": -9,
+				"pace": -15
+			},
+			"tag": ["arctic", "diplomacy"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_17",
+			"personaggio": "Treasury Minister",
+			"personaggiAlternativi": ["Commerce Secretary"],
+			"ruolo": "economia",
+			"testo": "Subsidize domestic solar glass factories undercut by foreign dumping.",
+			"accettaLabel": "Launch tariff shield",
+			"rifiutaLabel": "Buy cheapest imports",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 6,
+				"salute": 5,
+				"pace": -7
+			},
+			"rifiuta": {
+				"ricchezza": 11,
+				"felicita": -7,
+				"salute": -3,
+				"pace": 6
+			},
+			"tag": ["trade", "energy"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_18",
+			"personaggio": "Rural Clinics Head",
+			"personaggiAlternativi": ["Hospital Union"],
+			"ruolo": "sanita",
+			"testo": "Replace 24/7 staffed mountain clinics with autonomous telemedicine pods.",
+			"accettaLabel": "Automate remote clinics",
+			"rifiutaLabel": "Fund human doctors",
+			"accetta": {
+				"ricchezza": 12,
+				"felicita": -11,
+				"salute": -7,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -12,
+				"felicita": 10,
+				"salute": 11,
+				"pace": 2
+			},
+			"tag": ["health", "rural"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_19",
+			"personaggio": "Orbital Architect",
+			"personaggiAlternativi": ["Asteroid Consortium"],
+			"ruolo": "spazio",
+			"testo": "Divert captured metallic asteroid closer to Earth–Moon L2 for cheap refinery smelting.",
+			"accettaLabel": "Approve close orbit",
+			"rifiutaLabel": "Smelt in deep belt",
+			"accetta": {
+				"ricchezza": 16,
+				"felicita": -6,
+				"salute": -4,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -7,
+				"felicita": 5,
+				"salute": 3,
+				"pace": 8
+			},
+			"tag": ["mining", "space"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_20",
+			"personaggio": "Youth Movement",
+			"personaggiAlternativi": ["Education Guild"],
+			"ruolo": "popolo",
+			"testo": "Students demand four-day workweeks across civil administration starting this fall.",
+			"accettaLabel": "Adopt 4-day week",
+			"rifiutaLabel": "Enforce standard 5-day",
+			"accetta": {
+				"ricchezza": -11,
+				"felicita": 16,
+				"salute": 7,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 9,
+				"felicita": -12,
+				"salute": -5,
+				"pace": -3
+			},
+			"tag": ["work", "culture"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_21",
+			"personaggio": "Fleet Admiral",
+			"personaggiAlternativi": ["Border General"],
+			"ruolo": "militare",
+			"testo": "Decommission aging coastal fortress cannons and convert bunkers into storm shelters.",
+			"accettaLabel": "Convert to shelters",
+			"rifiutaLabel": "Modernize artillery",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 8,
+				"salute": 8,
+				"pace": 9
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": -4,
+				"salute": -2,
+				"pace": -8
+			},
+			"tag": ["defense", "civil"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_22",
+			"personaggio": "High Magistrate",
+			"personaggiAlternativi": ["Ethics Board"],
+			"ruolo": "giustizia",
+			"testo": "Should AI parole risk scores remain advisory or become binding for minor offenses?",
+			"accettaLabel": "Make scores binding",
+			"rifiutaLabel": "Human judges only",
+			"accetta": {
+				"ricchezza": 9,
+				"felicita": -12,
+				"salute": 0,
+				"pace": -3
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": 11,
+				"salute": 2,
+				"pace": 5
+			},
+			"tag": ["ai", "law"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_23",
+			"personaggio": "Marine Biologist",
+			"personaggiAlternativi": ["Oceanic Institute"],
+			"ruolo": "scienza",
+			"testo": "Deep-sea manganese dredging threatens newly discovered thermal vent ecosystems.",
+			"accettaLabel": "Ban abyssal dredging",
+			"rifiutaLabel": "License rare metals",
+			"accetta": {
+				"ricchezza": -12,
+				"felicita": 7,
+				"salute": 12,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 15,
+				"felicita": -6,
+				"salute": -13,
+				"pace": -3
+			},
+			"tag": ["ocean", "ecology"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_24",
+			"personaggio": "Peace Envoy",
+			"personaggiAlternativi": ["Ambassador at Large"],
+			"ruolo": "diplomazia",
+			"testo": "Sponsor an Olympic Games hosted jointly by two estranged orbital stations.",
+			"accettaLabel": "Fund joint Games",
+			"rifiutaLabel": "Skip prestige event",
+			"accetta": {
+				"ricchezza": -9,
+				"felicita": 12,
+				"salute": 4,
+				"pace": 13
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": -8,
+				"salute": -2,
+				"pace": -7
+			},
+			"tag": ["sport", "peace"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_25",
+			"personaggio": "Treasury Minister",
+			"personaggiAlternativi": ["Mint Director"],
+			"ruolo": "economia",
+			"testo": "Retire physical coins completely in favor of unified biometric digital credits.",
+			"accettaLabel": "Retire physical cash",
+			"rifiutaLabel": "Keep legal banknotes",
+			"accetta": {
+				"ricchezza": 13,
+				"felicita": -10,
+				"salute": 3,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": 10,
+				"salute": -1,
+				"pace": 4
+			},
+			"tag": ["finance", "cash"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_26",
+			"personaggio": "Chief Epidemiologist",
+			"personaggiAlternativi": ["Nutrition Board"],
+			"ruolo": "sanita",
+			"testo": "Enforce a tiered sugar and ultra-processed food levy to fund pediatric dentistry.",
+			"accettaLabel": "Pass nutrition tax",
+			"rifiutaLabel": "Rely on labeling",
+			"accetta": {
+				"ricchezza": 8,
+				"felicita": -10,
+				"salute": 14,
+				"pace": 0
+			},
+			"rifiuta": {
+				"ricchezza": -4,
+				"felicita": 8,
+				"salute": -9,
+				"pace": 1
+			},
+			"tag": ["health", "food"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_27",
+			"personaggio": "Orbital Architect",
+			"personaggiAlternativi": ["Launch Authority"],
+			"ruolo": "spazio",
+			"testo": "A defunct weather satellite risks grazing the broadband constellation unless deorbited quickly.",
+			"accettaLabel": "Launch tug mission",
+			"rifiutaLabel": "Wait for natural decay",
+			"accetta": {
+				"ricchezza": -9,
+				"felicita": 3,
+				"salute": 2,
+				"pace": 6
+			},
+			"rifiuta": {
+				"ricchezza": 6,
+				"felicita": -9,
+				"salute": -2,
+				"pace": -8
+			},
+			"tag": ["debris", "space"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_28",
+			"personaggio": "Citizens Tribune",
+			"personaggiAlternativi": ["Housing Advocate"],
+			"ruolo": "popolo",
+			"testo": "Housing co-ops ask to turn vacant high-rise offices into rent-capped studios.",
+			"accettaLabel": "Convert vacant towers",
+			"rifiutaLabel": "Protect commercial zoning",
+			"accetta": {
+				"ricchezza": -7,
+				"felicita": 14,
+				"salute": 6,
+				"pace": 5
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -13,
+				"salute": -4,
+				"pace": -5
+			},
+			"tag": ["housing", "cities"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_29",
+			"personaggio": "Fleet Admiral",
+			"personaggiAlternativi": ["Logistics General"],
+			"ruolo": "militare",
+			"testo": "Loan military heavy-lift hydroplanes to fight spreading Mediterranean wildfires.",
+			"accettaLabel": "Dispatch air tankers",
+			"rifiutaLabel": "Reserve for readiness",
+			"accetta": {
+				"ricchezza": -6,
+				"felicita": 12,
+				"salute": 10,
+				"pace": 7
+			},
+			"rifiuta": {
+				"ricchezza": 4,
+				"felicita": -13,
+				"salute": -9,
+				"pace": -4
+			},
+			"tag": ["fire", "rescue"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_30",
+			"personaggio": "High Magistrate",
+			"personaggiAlternativi": ["Press Ombud"],
+			"ruolo": "giustizia",
+			"testo": "Enact mandatory cryptographic watermarks on all synthetic audio and video broadcasts.",
+			"accettaLabel": "Mandate watermarks",
+			"rifiutaLabel": "Allow unlabelled AI media",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 8,
+				"salute": 2,
+				"pace": 11
+			},
+			"rifiuta": {
+				"ricchezza": 7,
+				"felicita": -9,
+				"salute": -2,
+				"pace": -10
+			},
+			"tag": ["media", "trust"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_31",
+			"personaggio": "Geoengineering Lead",
+			"personaggiAlternativi": ["Atmospheric Chair"],
+			"ruolo": "scienza",
+			"testo": "Test reflective stratospheric mist above unpopulated southern oceans this summer?",
+			"accettaLabel": "Authorize aerosol trial",
+			"rifiutaLabel": "Focus on cutting emissions",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": -5,
+				"salute": -6,
+				"pace": -10
+			},
+			"rifiuta": {
+				"ricchezza": -6,
+				"felicita": 6,
+				"salute": 8,
+				"pace": 9
+			},
+			"tag": ["climate", "science"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_32",
+			"personaggio": "Peace Envoy",
+			"personaggiAlternativi": ["Visa Commissioner"],
+			"ruolo": "diplomazia",
+			"testo": "Open a shared scientific visa corridor between all planetary hemispheres.",
+			"accettaLabel": "Open research visas",
+			"rifiutaLabel": "Keep strict quotas",
+			"accetta": {
+				"ricchezza": 7,
+				"felicita": 8,
+				"salute": 5,
+				"pace": 12
+			},
+			"rifiuta": {
+				"ricchezza": -5,
+				"felicita": -6,
+				"salute": -4,
+				"pace": -9
+			},
+			"tag": ["science", "borders"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_33",
+			"personaggio": "Treasury Minister",
+			"personaggiAlternativi": ["Rail Authority"],
+			"ruolo": "economia",
+			"testo": "Sell high-speed transcontinental rail bonds to sovereign foreign funds?",
+			"accettaLabel": "Issue foreign bonds",
+			"rifiutaLabel": "Finance slowly domestically",
+			"accetta": {
+				"ricchezza": 15,
+				"felicita": 4,
+				"salute": 0,
+				"pace": -8
+			},
+			"rifiuta": {
+				"ricchezza": -9,
+				"felicita": -2,
+				"salute": 2,
+				"pace": 7
+			},
+			"tag": ["rail", "finance"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_34",
+			"personaggio": "Surgeon General",
+			"personaggiAlternativi": ["Mental Health Lead"],
+			"ruolo": "sanita",
+			"testo": "Ban algorithmic infinite-scroll feeds for minors after 10 p.m.?",
+			"accettaLabel": "Enforce curfew lock",
+			"rifiutaLabel": "Leave to parents",
+			"accetta": {
+				"ricchezza": -7,
+				"felicita": -6,
+				"salute": 14,
+				"pace": 3
+			},
+			"rifiuta": {
+				"ricchezza": 8,
+				"felicita": 6,
+				"salute": -11,
+				"pace": -2
+			},
+			"tag": ["youth", "health"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_35",
+			"personaggio": "Spaceflight Historian",
+			"personaggiAlternativi": ["Telemetry Chief"],
+			"ruolo": "spazio",
+			"testo": "Auction naming rights for three newly discovered exoplanets to clear mission debt.",
+			"accettaLabel": "Sell naming rights",
+			"rifiutaLabel": "Keep IAU catalog honors",
+			"accetta": {
+				"ricchezza": 13,
+				"felicita": -10,
+				"salute": 0,
+				"pace": 2
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": 9,
+				"salute": 0,
+				"pace": 3
+			},
+			"tag": ["culture", "space"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_36",
+			"personaggio": "Citizens Tribune",
+			"personaggiAlternativi": ["Transit Union"],
+			"ruolo": "popolo",
+			"testo": "Eliminate subway and tram fares citywide, covering costs via luxury parking fees.",
+			"accettaLabel": "Make transit free",
+			"rifiutaLabel": "Raise ticket prices",
+			"accetta": {
+				"ricchezza": -9,
+				"felicita": 16,
+				"salute": 8,
+				"pace": 4
+			},
+			"rifiuta": {
+				"ricchezza": 10,
+				"felicita": -14,
+				"salute": -6,
+				"pace": -3
+			},
+			"tag": ["transit", "cities"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_37",
+			"personaggio": "Defense Analyst",
+			"personaggiAlternativi": ["Fleet Admiral"],
+			"ruolo": "militare",
+			"testo": "Scuttle autonomous sea mines left over from last decade’s strait standoff.",
+			"accettaLabel": "Sweep every minefield",
+			"rifiutaLabel": "Maintain deterrent perimeter",
+			"accetta": {
+				"ricchezza": -8,
+				"felicita": 7,
+				"salute": 6,
+				"pace": 14
+			},
+			"rifiuta": {
+				"ricchezza": 3,
+				"felicita": -6,
+				"salute": -4,
+				"pace": -12
+			},
+			"tag": ["navy", "peace"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_38",
+			"personaggio": "High Magistrate",
+			"personaggiAlternativi": ["Inspector General"],
+			"ruolo": "giustizia",
+			"testo": "Grant whistleblower immunity plus 10% recovery bounties for tax evasion tips.",
+			"accettaLabel": "Launch bounty program",
+			"rifiutaLabel": "Keep closed audits",
+			"accetta": {
+				"ricchezza": 14,
+				"felicita": 7,
+				"salute": 0,
+				"pace": -4
+			},
+			"rifiuta": {
+				"ricchezza": -8,
+				"felicita": -9,
+				"salute": 0,
+				"pace": 4
+			},
+			"tag": ["justice", "tax"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_39",
+			"personaggio": "Agronomy Chief",
+			"personaggiAlternativi": ["Seed Vault Director"],
+			"ruolo": "scienza",
+			"testo": "Open-source drought-resistant CRISPR wheat strains free to smallholder farms worldwide.",
+			"accettaLabel": "Release open patents",
+			"rifiutaLabel": "License commercially",
+			"accetta": {
+				"ricchezza": -10,
+				"felicita": 10,
+				"salute": 11,
+				"pace": 10
+			},
+			"rifiuta": {
+				"ricchezza": 13,
+				"felicita": -8,
+				"salute": -5,
+				"pace": -8
+			},
+			"tag": ["food", "genetics"],
+			"peso": 1
+		},
+		{
+			"id": "card_en_40",
+			"personaggio": "Cultural Attaché",
+			"personaggiAlternativi": ["Museum Alliance"],
+			"ruolo": "diplomazia",
+			"testo": "Return contested Bronze Age artifacts to their Mediterranean museums of origin.",
+			"accettaLabel": "Repatriate artifacts",
+			"rifiutaLabel": "Keep permanent loan",
+			"accetta": {
+				"ricchezza": -4,
+				"felicita": 4,
+				"salute": 0,
+				"pace": 15
+			},
+			"rifiuta": {
+				"ricchezza": 5,
+				"felicita": 3,
+				"salute": 0,
+				"pace": -12
+			},
+			"tag": ["heritage", "diplomacy"],
+			"peso": 1
+		}
+	],
+	"globalEvents": [
+		{
+			"id": "evento_001",
+			"titolo": "Mutated Seasonal Flu",
+			"descrizione": "A fast respiratory virus sweeps terrestrial hubs before updated vaccines roll out.",
+			"categoria": "pandemic",
+			"effetti": {
+				"ricchezza": -6,
+				"felicita": -6,
+				"salute": -12,
+				"pace": 0
+			},
+			"peso": 1.1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_002",
+			"titolo": "Intercontinental Bank Freeze",
+			"descrizione": "Algorithmic flash-crashes erase liquidity reserves across major exchanges in hours.",
+			"categoria": "economy",
+			"effetti": {
+				"ricchezza": -13,
+				"felicita": -8,
+				"salute": 0,
+				"pace": -4
+			},
+			"peso": 1.1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_003",
+			"titolo": "Solar Superstorm Warning",
+			"descrizione": "An X-class coronal mass ejection disrupts low-orbit telemetry and grid transformers.",
+			"categoria": "space",
+			"effetti": {
+				"ricchezza": -9,
+				"felicita": -5,
+				"salute": -3,
+				"pace": -5
+			},
+			"peso": 1,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_004",
+			"titolo": "Fusion Grid Breakthrough",
+			"descrizione": "Commercial helical reactors surpass net energy break-even across three provinces.",
+			"categoria": "science",
+			"effetti": {
+				"ricchezza": 11,
+				"felicita": 8,
+				"salute": 6,
+				"pace": 4
+			},
+			"peso": 1,
+			"roundMin": 6
+		},
+		{
+			"id": "evento_005",
+			"titolo": "Grain Belt Heatwave",
+			"descrizione": "Sustained summer domes push grain futures up 40% across regional markets.",
+			"categoria": "climate",
+			"effetti": {
+				"ricchezza": -8,
+				"felicita": -9,
+				"salute": -7,
+				"pace": -5
+			},
+			"peso": 1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_006",
+			"titolo": "Pan-Oceanic Peace Accord",
+			"descrizione": "Rival maritime federations ratify a binding disarmament treaty ahead of schedule.",
+			"categoria": "diplomacy",
+			"effetti": {
+				"ricchezza": 6,
+				"felicita": 9,
+				"salute": 2,
+				"pace": 14
+			},
+			"peso": 1,
+			"roundMin": 7
+		},
+		{
+			"id": "evento_007",
+			"titolo": "Subsea Fiber Severed",
+			"descrizione": "Anchor drags cut three Atlantic trunk lines, slowing global clearinghouses.",
+			"categoria": "tech",
+			"effetti": {
+				"ricchezza": -10,
+				"felicita": -6,
+				"salute": 0,
+				"pace": -6
+			},
+			"peso": 1,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_008",
+			"titolo": "Universal Malaria Cure",
+			"descrizione": "Autonomous peptide factories eradicate seasonal strains across tropical belts.",
+			"categoria": "health",
+			"effetti": {
+				"ricchezza": 5,
+				"felicita": 10,
+				"salute": 14,
+				"pace": 5
+			},
+			"peso": 1,
+			"roundMin": 8
+		},
+		{
+			"id": "evento_009",
+			"titolo": "Port Automation Walkout",
+			"descrizione": "Wildcat strikes freeze container terminals from Rotterdam to Singapore.",
+			"categoria": "society",
+			"effetti": {
+				"ricchezza": -11,
+				"felicita": -7,
+				"salute": 0,
+				"pace": -7
+			},
+			"peso": 1,
+			"roundMin": 6
+		},
+		{
+			"id": "evento_010",
+			"titolo": "Lunar Ice Aquifer Found",
+			"descrizione": "Prospectors tap vast deep-crater ice shelves, slashing propellant costs.",
+			"categoria": "space",
+			"effetti": {
+				"ricchezza": 12,
+				"felicita": 6,
+				"salute": 2,
+				"pace": 4
+			},
+			"peso": 1,
+			"roundMin": 6
+		},
+		{
+			"id": "evento_011",
+			"titolo": "Deepfake Election Scare",
+			"descrizione": "Synthetic broadcasts rattle confidence before municipal courts step in.",
+			"categoria": "justice",
+			"effetti": {
+				"ricchezza": -4,
+				"felicita": -10,
+				"salute": 0,
+				"pace": -9
+			},
+			"peso": 1,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_012",
+			"titolo": "Reef Coral Revival",
+			"descrizione": "Thermotolerant symbionts restore coastal fisheries across the Pacific arc.",
+			"categoria": "climate",
+			"effetti": {
+				"ricchezza": 7,
+				"felicita": 8,
+				"salute": 9,
+				"pace": 4
+			},
+			"peso": 1,
+			"roundMin": 7
+		},
+		{
+			"id": "evento_013",
+			"titolo": "Sovereign Debt Downgrade",
+			"descrizione": "Credit agencies warn on imperial bond yields, tightening municipal budgets.",
+			"categoria": "economy",
+			"effetti": {
+				"ricchezza": -12,
+				"felicita": -6,
+				"salute": -2,
+				"pace": -3
+			},
+			"peso": 1,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_014",
+			"titolo": "World Cultural Biennale",
+			"descrizione": "Shared orbital-Earth exhibitions lift civic morale across every time zone.",
+			"categoria": "culture",
+			"effetti": {
+				"ricchezza": 4,
+				"felicita": 13,
+				"salute": 3,
+				"pace": 8
+			},
+			"peso": 1,
+			"roundMin": 4
+		},
+		{
+			"id": "evento_015",
+			"titolo": "Orbital Debris Cascade",
+			"descrizione": "Two retired boosters collide in polar orbit, raising launch insurance rates.",
+			"categoria": "space",
+			"effetti": {
+				"ricchezza": -9,
+				"felicita": -4,
+				"salute": 0,
+				"pace": -8
+			},
+			"peso": 1,
+			"roundMin": 8
+		},
+		{
+			"id": "evento_016",
+			"titolo": "Lithium Brine Discovery",
+			"descrizione": "Closed-loop geothermal extraction doubles battery supply overnight.",
+			"categoria": "economy",
+			"effetti": {
+				"ricchezza": 13,
+				"felicita": 4,
+				"salute": 5,
+				"pace": 2
+			},
+			"peso": 1,
+			"roundMin": 5
+		},
+		{
+			"id": "evento_017",
+			"titolo": "Microplastic Enzyme Rollout",
+			"descrizione": "Engineered marine bacteria clear coastal harbors 10x faster than forecasts.",
+			"categoria": "science",
+			"effetti": {
+				"ricchezza": 5,
+				"felicita": 9,
+				"salute": 12,
+				"pace": 4
+			},
+			"peso": 1,
+			"roundMin": 7
+		},
+		{
+			"id": "evento_018",
+			"titolo": "Midnight Courier Strike",
+			"descrizione": "Autonomous courier fleets halt overnight parcel runs pending safety audits.",
+			"categoria": "society",
+			"effetti": {
+				"ricchezza": -7,
+				"felicita": -8,
+				"salute": 2,
+				"pace": -4
+			},
+			"peso": 1,
+			"roundMin": 4
+		}
+	]
+}

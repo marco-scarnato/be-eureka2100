@@ -1,0 +1,836 @@
+{
+	"puzzles": [
+		{
+			"id": "q-01",
+			"title": "Tavola Italiana",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Formati di pasta corta",
+					"words": ["PENNE", "FUSILLI", "RIGATONI", "FARFALLE"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Formaggi DOP",
+					"words": ["PARMIGIANO", "GORGONZOLA", "PECORINO", "FONTINA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Caffè al bar",
+					"words": ["ESPRESSO", "MACCHIATO", "CORRETTO", "MAROCCHINO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Parole che seguono 'PANE'",
+					"words": ["BIANCO", "INTEGRALE", "CARASAU", "PERSO"]
+				}
+			]
+		},
+		{
+			"id": "q-02",
+			"title": "Viaggio in Italia",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Città d'arte toscane",
+					"words": ["FIRENZE", "SIENA", "PISA", "LUCCA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Isole italiane",
+					"words": ["CAPRI", "ISCHIA", "ELBA", "LAMPEDUSA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Venti del Mediterraneo",
+					"words": ["MAESTRALE", "SCIROCCO", "GRECALE", "LIBECCIO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Fiumi che attraversano capoluoghi",
+					"words": ["TEVERE", "ARNO", "ADIGE", "PO"]
+				}
+			]
+		},
+		{
+			"id": "q-03",
+			"title": "Sipario e Note",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Strumenti a corda",
+					"words": ["VIOLINO", "ARPA", "CHITARRA", "MANDOLINO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Voci liriche",
+					"words": ["SOPRANO", "TENORE", "BARITONO", "BASSO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Opere di Giuseppe Verdi",
+					"words": ["AIDA", "TRAVIATA", "RIGOLETTO", "NABUCCO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Termini musicali di velocità",
+					"words": ["ALLEGRO", "ADAGIO", "PRESTO", "LARGO"]
+				}
+			]
+		},
+		{
+			"id": "q-04",
+			"title": "Tra Cielo e Terra",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Pianeti del sistema solare",
+					"words": ["MARTE", "VENERE", "GIOVE", "SATURNO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Fasi della giornata",
+					"words": ["ALBA", "MERIGGIO", "TRAMONTO", "CREPUSCOLO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Costellazioni zodiacali",
+					"words": ["ORIONE", "CASSIOPEA", "TORO", "LEONE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Elementi naturali classici",
+					"words": ["ACQUA", "FUOCO", "ARIA", "TERRA"]
+				}
+			]
+		},
+		{
+			"id": "q-05",
+			"title": "Giochi e Carte",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Semi delle carte napoletane",
+					"words": ["DENARI", "COPPE", "SPADE", "BASTONI"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Pezzi degli scacchi",
+					"words": ["ALFIERE", "TORRE", "CAVALLO", "REGINA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Giochi da tavolo classici",
+					"words": ["SCOPA", "BRISCOLA", "TOMBOLA", "TRESETTE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Azioni con i dadi",
+					"words": ["LANCIO", "DOPPIO", "SOMMA", "PUNTEGGIO"]
+				}
+			]
+		},
+		{
+			"id": "q-06",
+			"title": "Colori e Sfumature",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Tonalità di rosso",
+					"words": ["CARMINE", "VERMIGLIO", "CORALLO", "BORDEAUX"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Pietre preziose",
+					"words": ["SMERALDO", "ZAFFIRO", "RUBINO", "TOPAZIO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Spezie da cucina",
+					"words": ["ZAFFERANO", "CURCUMA", "PAPRIKA", "CANNELLA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Squadre italiane con colore nel nome",
+					"words": ["NERAZZURRI", "ROSSONERI", "BIANCONERI", "GIALLOROSSI"]
+				}
+			]
+		},
+		{
+			"id": "q-07",
+			"title": "Casa Dolce Casa",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Stanze dell'abitazione",
+					"words": ["CUCINA", "SALOTTO", "CAMERA", "BAGNO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Posate da tavola",
+					"words": ["FORCHETTA", "COLTELLO", "CUCCHIAIO", "CUCCHIAINO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Tessuti per la casa",
+					"words": ["LINO", "COTONE", "SETA", "VELLUTO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Oggetti con manico",
+					"words": ["PADELLA", "OMBRELLO", "SCOPA", "VALIGIA"]
+				}
+			]
+		},
+		{
+			"id": "q-08",
+			"title": "Natura e Boschi",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Alberi tipici italiani",
+					"words": ["QUERCIA", "PINO", "ULIVO", "CIPRESSO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Animali del bosco",
+					"words": ["VOLPE", "CERVO", "RICCIO", "SCOIATTOLO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Funghi commestibili",
+					"words": ["PORCINO", "OVOLO", "FINFERLO", "CHIODINO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Parti di una pianta",
+					"words": ["RADICE", "TRONCO", "RAMO", "FOGLIA"]
+				}
+			]
+		},
+		{
+			"id": "q-09",
+			"title": "Sport e Stadio",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Sport con racchetta",
+					"words": ["TENNIS", "PADEL", "BADMINTON", "SQUASH"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Ruoli nel calcio",
+					"words": ["PORTIERE", "DIFENSORE", "REGISTA", "ATTACCANTE"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Grandi giri di ciclismo",
+					"words": ["GIRO", "TOUR", "VUELTA", "SANREMO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Premi olimpici e sportivi",
+					"words": ["ORO", "ARGENTO", "BRONZO", "TROFEO"]
+				}
+			]
+		},
+		{
+			"id": "q-10",
+			"title": "Cinema e Parole",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Generi cinematografici",
+					"words": ["COMMEDIA", "THRILLER", "WESTERN", "FANTASY"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Figure sul set",
+					"words": ["REGISTA", "MONTATORE", "SCENOGRAFO", "TRUCCO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Film italiani premiati",
+					"words": ["AMARCORD", "LADRI", "PARADISO", "BELLEZZA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Oggetti di sala proiezione",
+					"words": ["SCHERMO", "BOBINA", "CIACK", "POLTRONA"]
+				}
+			]
+		},
+		{
+			"id": "q-11",
+			"title": "Mondo Mare",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Pesci del Mediterraneo",
+					"words": ["ORATA", "BRANZINO", "SARAGO", "TRIGLIA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Molluschi e crostacei",
+					"words": ["POLPO", "SEPPIA", "VONGOLE", "GAMBERO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Tipi di imbarcazioni",
+					"words": ["VELA", "GOZZO", "CATAMARANO", "TRAGHETTO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Segnali sulla costa",
+					"words": ["FARO", "BOA", "MOLO", "SCOGLIO"]
+				}
+			]
+		},
+		{
+			"id": "q-12",
+			"title": "Pasticceria",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Dolci al cucchiaio",
+					"words": ["TIRAMISÙ", "PANNA", "BUDINO", "CREMA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Dolci regionali italiani",
+					"words": ["CANNOLO", "SFOGLIATELLA", "PANETTONE", "BABÀ"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Gusti classici di gelato",
+					"words": ["NOCCIOLA", "PISTACCHIO", "STRACCIATELLA", "FIORDILATTE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Ingredienti base per torte",
+					"words": ["FARINA", "ZUCCHERO", "BURRO", "LIEVITO"]
+				}
+			]
+		},
+		{
+			"id": "q-13",
+			"title": "Mestieri e Strumenti",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Attrezzi del falegname",
+					"words": ["MARTELLO", "SEGA", "PIALLA", "SCALPELLO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Professioni sanitarie",
+					"words": ["MEDICO", "INFERMIERE", "CHIRURGO", "FARMACISTA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Strumenti di misura",
+					"words": ["METRO", "BILANCIA", "TERMOMETRO", "BUSSOLA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Cose con una lama",
+					"words": ["FORBICI", "RASOIO", "FALCE", "TEMPERINO"]
+				}
+			]
+		},
+		{
+			"id": "q-14",
+			"title": "Tecnologia Quotidiana",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Periferiche del computer",
+					"words": ["TASTIERA", "MOUSE", "MONITOR", "STAMPANTE"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Azioni sul browser",
+					"words": ["SCHEDA", "SEGNALIBRO", "CRONOLOGIA", "RICARICA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Connessioni e reti",
+					"words": ["FIBRA", "BLUETOOTH", "ROUTER", "MODEM"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Formati di file comuni",
+					"words": ["PDF", "PNG", "MP3", "ZIP"]
+				}
+			]
+		},
+		{
+			"id": "q-15",
+			"title": "Stagioni e Meteo",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Fenomeni atmosferici",
+					"words": ["PIOGGIA", "NEVE", "GRANDINE", "NEBBIA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Mesi estivi",
+					"words": ["GIUGNO", "LUGLIO", "AGOSTO", "SETTEMBRE"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Capi per il freddo",
+					"words": ["SCIARPA", "GUANTI", "CAPPOTTO", "BERRETTO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Parole legate ai temporali",
+					"words": ["TUONO", "LAMPO", "NUVOLA", "FULMINE"]
+				}
+			]
+		},
+		{
+			"id": "q-16",
+			"title": "Miti e Storia",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Divinità romane",
+					"words": ["GIOVE", "MARTE", "MINERVA", "NETTUNO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Monumenti di Roma",
+					"words": ["COLOSSEO", "PANTHEON", "FORO", "FONTANA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Eroi dell'epica classica",
+					"words": ["ULISSE", "ACHILLE", "ENEA", "ETTORE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Epoche storiche",
+					"words": ["PREISTORIA", "MEDIOEVO", "RINASCIMENTO", "ILLUMINISMO"]
+				}
+			]
+		},
+		{
+			"id": "q-17",
+			"title": "Mercato della Frutta",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Agrumi",
+					"words": ["ARANCIA", "LIMONE", "MANDARINO", "POMPELMO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Frutti di bosco",
+					"words": ["FRAGOLA", "LAMPONE", "MIRTILLO", "MORA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Frutta secca",
+					"words": ["NOCE", "MANDORLA", "ANACARDO", "ARACHIDE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Frutti con nocciolo singolo",
+					"words": ["PESCA", "ALBICOCCA", "SUSINA", "CILIEGIA"]
+				}
+			]
+		},
+		{
+			"id": "q-18",
+			"title": "Scuola e Libri",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Materie scolastiche",
+					"words": ["STORIA", "FISICA", "GEOGRAFIA", "BIOLOGIA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Oggetti nell'astuccio",
+					"words": ["MATITA", "PENNA", "GOMMA", "RIGHELLO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Parti di un libro",
+					"words": ["COPERTINA", "INDICE", "CAPITOLO", "PREFAZIONE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Figure retoriche",
+					"words": ["METAFORA", "SIMILITUDINE", "IPERBOLE", "OSSIMORO"]
+				}
+			]
+		},
+		{
+			"id": "q-19",
+			"title": "In Viaggio",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Mezzi su rotaia",
+					"words": ["TRENO", "TRAM", "METROPOLITANA", "FUNICOLARE"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Documenti di viaggio",
+					"words": ["PASSAPORTO", "BIGLIETTO", "VISTO", "PATENTE"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Luoghi dell'aeroporto",
+					"words": ["GATE", "TERMINAL", "PISTA", "DOGANA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Tipi di alloggio",
+					"words": ["ALBERGO", "OSTELLO", "RIFUGIO", "CAMPEGGIO"]
+				}
+			]
+		},
+		{
+			"id": "q-20",
+			"title": "Animali dal Mondo",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Felini selvatici",
+					"words": ["TIGRE", "LEOPARDO", "LINCE", "GIAGUARO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Uccelli notturni",
+					"words": ["GUFO", "CIVETTA", "BARBAGIANNI", "ALLOCO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Mammiferi marini",
+					"words": ["DELFINO", "BALENA", "ORCA", "FOCA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Animali della fattoria",
+					"words": ["MUCCA", "PECORA", "CAPRA", "GALLINA"]
+				}
+			]
+		},
+		{
+			"id": "q-21",
+			"title": "Moda e Guardaroba",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Tipi di scarpe",
+					"words": ["SNEAKER", "MOCASSINO", "STIVALE", "SANDALO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Accessori da polso e collo",
+					"words": ["OROLOGIO", "BRACCIALE", "COLLANA", "CRAVATTA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Fantasie sui tessuti",
+					"words": ["RIGHE", "QUADRI", "POIS", "TINTA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Chiusure di abiti",
+					"words": ["CERNIERA", "BOTTONE", "VELCRO", "FIBBIA"]
+				}
+			]
+		},
+		{
+			"id": "q-22",
+			"title": "Montagna e Neve",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Catene montuose italiane",
+					"words": ["ALPI", "DOLOMITI", "APPENNINI", "ETNA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Sport invernali",
+					"words": ["SCI", "SNOWBOARD", "PATTINAGGIO", "SLITTINO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Impianti di risalita",
+					"words": ["SEGGIOVIA", "FUNIVIA", "CABINOVIA", "SKILIFT"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Elementi del paesaggio alpino",
+					"words": ["GHIACCIAIO", "SENTIERO", "PASSO", "VALLE"]
+				}
+			]
+		},
+		{
+			"id": "q-23",
+			"title": "Pizzeria e Forno",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Pizze classiche italiane",
+					"words": ["MARGHERITA", "MARINARA", "DIAVOLA", "CAPRICCIOSA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Erbe aromatiche",
+					"words": ["BASILICO", "ORIGANO", "ROSMARINO", "SALVIA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Salumi tipici",
+					"words": ["PROSCIUTTO", "SALAME", "MORTADELLA", "SPECK"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Prodotti da forno",
+					"words": ["FOCACCIA", "GRISSINI", "TARALLI", "CALZONE"]
+				}
+			]
+		},
+		{
+			"id": "q-24",
+			"title": "Scienza e Laboratorio",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Stati della materia",
+					"words": ["SOLIDO", "LIQUIDO", "GASSOSO", "PLASMA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Elementi chimici comuni",
+					"words": ["OSSIGENO", "CARBONIO", "FERRO", "AZOTO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Unità di misura",
+					"words": ["WATT", "VOLT", "JOULE", "NEWTON"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Strumenti ottici",
+					"words": ["MICROSCOPIO", "TELESCOPIO", "LENTE", "PRISMA"]
+				}
+			]
+		},
+		{
+			"id": "q-25",
+			"title": "Modi di Dire",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Giorni della settimana",
+					"words": ["LUNEDÌ", "MERCOLEDÌ", "VENERDÌ", "DOMENICA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "I cinque sensi",
+					"words": ["VISTA", "UDITO", "OLFATTO", "TATTO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Punti cardinali",
+					"words": ["NORD", "SUD", "EST", "OVEST"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Parole con 'MANO'",
+					"words": ["PALMO", "POLSO", "POLLICE", "DITO"]
+				}
+			]
+		},
+		{
+			"id": "q-26",
+			"title": "Festa e Brindisi",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Vini italiani famosi",
+					"words": ["CHIANTI", "BAROLO", "PROSECCO", "BRUNELLO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Cocktail celebri",
+					"words": ["SPRITZ", "NEGRONI", "MOJITO", "BELLINI"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Stuzzichini da aperitivo",
+					"words": ["OLIVE", "PATATINE", "BRUSCHETTA", "NOCELLINE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Tipi di bicchieri",
+					"words": ["CALICE", "FLUTE", "TUMBLER", "BOCCALE"]
+				}
+			]
+		},
+		{
+			"id": "q-27",
+			"title": "Città e Quartieri",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Mezzi urbani",
+					"words": ["AUTOBUS", "TAXI", "MONOPATTINO", "BICICLETTA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Spazi pubblici",
+					"words": ["PIAZZA", "PARCO", "MERCATO", "FONTANELLA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Segnaletica stradale",
+					"words": ["SEMAFORO", "ROTONDA", "STRISCE", "DIVIETO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Edifici di servizio",
+					"words": ["POSTE", "MUNICIPIO", "BIBLIOTECA", "STAZIONE"]
+				}
+			]
+		},
+		{
+			"id": "q-28",
+			"title": "Arte e Musei",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Maestri del Rinascimento",
+					"words": ["LEONARDO", "MICHELANGELO", "RAFFAELLO", "BOTTICELLI"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Tecniche pittoriche",
+					"words": ["AFFRESCO", "ACQUERELLO", "OLIO", "TEMPERA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Grandi musei italiani",
+					"words": ["UFFIZI", "BRERA", "VATICANI", "EGIZIO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Materiali da scultura",
+					"words": ["MARMO", "BRONZO", "TERRACOTTA", "GESSO"]
+				}
+			]
+		},
+		{
+			"id": "q-29",
+			"title": "Orto e Cucina",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Ortaggi da sugo e insalata",
+					"words": ["POMODORO", "ZUCCHINA", "MELANZANA", "PEPERONE"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Legumi",
+					"words": ["CECI", "LENTICCHIE", "FAGIOLI", "PISELLI"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Odori per il soffritto",
+					"words": ["CIPOLLA", "CAROTA", "SEDANO", "AGLIO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Metodi di cottura",
+					"words": ["BOLLITURA", "VAPORE", "GRIGLIA", "FRITTURA"]
+				}
+			]
+		},
+		{
+			"id": "q-30",
+			"title": "Tempo e Numeri",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Unità di tempo",
+					"words": ["SECONDO", "MINUTO", "ORA", "SETTIMANA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Periodi lunghi",
+					"words": ["DECENNIO", "SECOLO", "MILLENNIO", "ERA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Strumenti segnatempo",
+					"words": ["CLESSIDRA", "MERIDIANA", "CRONOMETRO", "PENDOLO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Forme geometriche piane",
+					"words": ["CERCHIO", "QUADRATO", "TRIANGOLO", "ROMBO"]
+				}
+			]
+		},
+		{
+			"id": "q-31",
+			"title": "Fumetti e Fantasia",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Creature leggendarie",
+					"words": ["DRAGO", "FENICE", "UNICORNO", "SIRENA"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Ambientazioni fantasy",
+					"words": ["CASTELLO", "FORESTA", "LABIRINTO", "TORRETTA"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Oggetti magici classici",
+					"words": ["BACCHETTA", "AMULETO", "POZIONE", "PERGAMENA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Elementi di un fumetto",
+					"words": ["VIGNETTA", "NUVOLETTA", "TAVOLA", "COPERTINA"]
+				}
+			]
+		},
+		{
+			"id": "q-32",
+			"title": "Italia da Scoprire",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Laghi del Nord Italia",
+					"words": ["GARDA", "COMO", "MAGGIORE", "ISEO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Regioni a statuto speciale",
+					"words": ["SICILIA", "SARDEGNA", "TRENTINO", "FRIULI"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Specialità street food",
+					"words": ["ARANCINO", "PIADINA", "FOCACCINA", "PANZEROTTO"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Piazze celebri",
+					"words": ["SANMARCO", "NAVONA", "DUOMO", "PLEBISCITO"]
+				}
+			]
+		}
+	]
+}

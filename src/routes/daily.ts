@@ -11,12 +11,17 @@ import {
 import { AppError } from '../lib/errors.js';
 import type {
 	DailyChallengeRecord,
-	DailyChallengeRepository
+	DailyChallengeRepository,
+	DailyLang
 } from '../repositories/dailyChallengeRepository.js';
 
 export interface DailyRouteDeps {
 	dailyChallengeRepository: DailyChallengeRepository;
 	nowProvider?: () => Date;
+}
+
+function parseLang(raw: string | undefined): DailyLang {
+	return raw === 'en' ? 'en' : 'it';
 }
 
 export function createDailyRouter(deps: DailyRouteDeps): Hono {
@@ -25,6 +30,7 @@ export function createDailyRouter(deps: DailyRouteDeps): Hono {
 
 	router.get('/', async (c) => {
 		c.header('Cache-Control', 'no-store');
+		const lang = parseLang(c.req.query('lang'));
 		const now = nowFn();
 		const dateKey = getRomeDateKey(now);
 		const challengeNumber = getDailyChallengeNumber(dateKey);
@@ -32,14 +38,16 @@ export function createDailyRouter(deps: DailyRouteDeps): Hono {
 
 		let records: DailyChallengeRecord[];
 		try {
-			records = await deps.dailyChallengeRepository.getOrCreateForDate(dateKey);
+			records = await deps.dailyChallengeRepository.getOrCreateForDate(dateKey, lang);
 		} catch {
 			records = DAILY_GAME_IDS.map((gameId) => ({
 				dateKey,
 				gameId,
+				lang,
 				challengeNumber,
 				seed: defaultDailySeed(gameId, dateKey),
-				overrideKey: null
+				overrideKey: null,
+				pinnedItemKeys: null
 			}));
 		}
 
@@ -47,25 +55,30 @@ export function createDailyRouter(deps: DailyRouteDeps): Hono {
 			string,
 			{
 				gameId: string;
+				lang: DailyLang;
 				dateKey: string;
 				challengeNumber: number;
 				seed: string;
 				overrideKey: string | null;
+				pinnedItemKeys: string[] | null;
 			}
 		> = {};
 
 		for (const row of records) {
 			challenges[row.gameId] = {
 				gameId: row.gameId,
+				lang: row.lang,
 				dateKey: row.dateKey,
 				challengeNumber: row.challengeNumber,
 				seed: row.seed,
-				overrideKey: row.overrideKey
+				overrideKey: row.overrideKey,
+				pinnedItemKeys: row.pinnedItemKeys
 			};
 		}
 
 		return c.json({
 			dateKey,
+			lang,
 			timezone: DAILY_TIMEZONE,
 			challengeNumber,
 			serverNowIso: now.toISOString(),
@@ -85,29 +98,34 @@ export function createDailyRouter(deps: DailyRouteDeps): Hono {
 			);
 		}
 
+		const lang = parseLang(c.req.query('lang'));
 		const now = nowFn();
 		const dateKey = getRomeDateKey(now);
 		const nextResetAtIso = getNextRomeMidnightIso(now);
 
 		let record: DailyChallengeRecord;
 		try {
-			record = await deps.dailyChallengeRepository.getOrCreateForGame(dateKey, gameId);
+			record = await deps.dailyChallengeRepository.getOrCreateForGame(dateKey, gameId, lang);
 		} catch {
 			record = {
 				dateKey,
 				gameId,
+				lang,
 				challengeNumber: getDailyChallengeNumber(dateKey),
 				seed: defaultDailySeed(gameId, dateKey),
-				overrideKey: null
+				overrideKey: null,
+				pinnedItemKeys: null
 			};
 		}
 
 		return c.json({
 			gameId: record.gameId,
+			lang: record.lang,
 			dateKey: record.dateKey,
 			challengeNumber: record.challengeNumber,
 			seed: record.seed,
 			overrideKey: record.overrideKey,
+			pinnedItemKeys: record.pinnedItemKeys,
 			timezone: DAILY_TIMEZONE,
 			serverNowIso: now.toISOString(),
 			nextResetAtIso

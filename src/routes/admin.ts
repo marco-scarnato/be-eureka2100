@@ -6,11 +6,16 @@ import { AppError } from '../lib/errors.js';
 import { nicknameSchema, parseJsonBody } from '../lib/validation.js';
 import { getRequiredAdminActor, type AuthMiddlewareEnv } from '../middleware/auth.js';
 import type { AdminService } from '../services/adminService.js';
+import {
+	gameContentService as defaultGameContentService,
+	type GameContentService
+} from '../services/gameContentService.js';
 import type { UserService } from '../services/userService.js';
 
 export interface AdminRouteDeps {
 	userService: UserService;
 	adminService: AdminService;
+	gameContentService?: GameContentService;
 	requireAdmin: MiddlewareHandler<AuthMiddlewareEnv>;
 	requireSuperAdmin: MiddlewareHandler<AuthMiddlewareEnv>;
 }
@@ -76,6 +81,11 @@ const createCampaignSchema = z
 
 const sendTestCampaignSchema = z.object({
 	testEmail: z.string().trim().email('Email di test non valida')
+});
+
+const toggleContentActiveSchema = z.object({
+	isActive: z.boolean(),
+	gameId: z.string().trim().min(1).optional()
 });
 
 function resolvePublicBaseUrl(requestUrl: string): string {
@@ -324,6 +334,74 @@ export function createAdminRouter(deps: AdminRouteDeps): Hono<AuthMiddlewareEnv>
 	router.delete('/game-insights/survey/:bucketId', deps.requireAdmin, async (c) => {
 		const actor = getRequiredAdminActor(c);
 		await deps.adminService.deleteSurveyBucket(actor, c.req.param('bucketId'));
+		return c.json({ deleted: true });
+	});
+
+	// --- Game Content DB Management & Analytics ---
+	const contentService = deps.gameContentService ?? defaultGameContentService;
+
+	router.get('/game-content/schemas', deps.requireAdmin, (c) => {
+		c.header('Cache-Control', 'no-store');
+		return c.json({ schemas: contentService.listSchemas() });
+	});
+
+	router.get('/game-content/:gameId', deps.requireAdmin, async (c) => {
+		const gameId = c.req.param('gameId');
+		const langParam = c.req.query('lang');
+		const lang =
+			langParam === 'it' || langParam === 'en' || langParam === 'all' ? langParam : undefined;
+		const search = c.req.query('search')?.trim() || undefined;
+		const sortParam = c.req.query('sortBy');
+		const sortBy =
+			sortParam === 'least_played' ||
+			sortParam === 'most_played' ||
+			sortParam === 'win_rate_desc' ||
+			sortParam === 'avg_turns_desc' ||
+			sortParam === 'newest'
+				? sortParam
+				: 'least_played';
+		const page = Math.max(1, Number.parseInt(c.req.query('page') ?? '1', 10) || 1);
+		const pageSize = Math.min(
+			100,
+			Math.max(5, Number.parseInt(c.req.query('pageSize') ?? '25', 10) || 25)
+		);
+
+		const result = await contentService.getAdminStats(gameId, {
+			...(lang ? { lang } : {}),
+			...(search ? { search } : {}),
+			sortBy,
+			page,
+			pageSize
+		});
+		c.header('Cache-Control', 'no-store');
+		return c.json(result);
+	});
+
+	router.post('/game-content/:gameId/import', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const gameId = c.req.param('gameId');
+		const defaultLang = c.req.query('lang') === 'en' ? 'en' : 'it';
+		let rawBody: unknown;
+		try {
+			rawBody = await c.req.json();
+		} catch {
+			throw new AppError(400, 'INVALID_JSON', 'Il file o testo JSON non è valido');
+		}
+		const outcome = await contentService.importContentAppend(actor, gameId, rawBody, defaultLang);
+		return c.json(outcome, 201);
+	});
+
+	router.patch('/game-content/item/:id', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const payload = await parseJsonBody(c, toggleContentActiveSchema);
+		await contentService.setItemActive(actor, c.req.param('id'), payload.isActive, payload.gameId);
+		return c.json({ ok: true, isActive: payload.isActive });
+	});
+
+	router.delete('/game-content/item/:id', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const gameId = c.req.query('gameId')?.trim() || undefined;
+		await contentService.deleteItem(actor, c.req.param('id'), gameId);
 		return c.json({ deleted: true });
 	});
 

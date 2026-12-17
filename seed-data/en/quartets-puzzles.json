@@ -1,0 +1,316 @@
+{
+	"puzzles": [
+		{
+			"id": "q-en-01",
+			"title": "Morning Rituals",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Coffeehouse drinks",
+					"words": ["ESPRESSO", "LATTE", "CORTADO", "MACCHIATO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Breakfast pastries",
+					"words": ["CROISSANT", "MUFFIN", "BRIOCHE", "DANISH"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Parts of a newspaper",
+					"words": ["EDITORIAL", "CLASSIFIEDS", "CROSSWORD", "OBITUARY"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Words following 'MORNING'",
+					"words": ["GLORY", "PERSON", "SICKNESS", "STAR"]
+				}
+			]
+		},
+		{
+			"id": "q-en-02",
+			"title": "Silver Screen",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Film genres",
+					"words": ["NOIR", "WESTERN", "THRILLER", "MUSICAL"]
+				},
+				{
+					"difficulty": 2,
+					"category": "On a movie set",
+					"words": ["CLAPPER", "BOOM", "DOLLY", "GAFFER"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Best Picture Oscar winners",
+					"words": ["PARASITE", "MOONLIGHT", "GLADIATOR", "CASABLANCA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "___ SCREEN",
+					"words": ["GREEN", "SILVER", "SPLIT", "TOUCH"]
+				}
+			]
+		},
+		{
+			"id": "q-en-03",
+			"title": "Elemental Forces",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Noble gases",
+					"words": ["HELIUM", "NEON", "ARGON", "KRYPTON"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Types of storm",
+					"words": ["SQUALL", "BLIZZARD", "MONSOON", "TEMPEST"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Tectonic terms",
+					"words": ["MANTLE", "FAULT", "TRENCH", "CRUST"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Words starting with metal names",
+					"words": ["IRONIC", "GOLDFISH", "LEADERSHIP", "SILVERWARE"]
+				}
+			]
+		},
+		{
+			"id": "q-en-04",
+			"title": "In the Kitchen",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Italian pasta shapes",
+					"words": ["PENNE", "FUSILLI", "RIGATONI", "FARFALLE"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Culinary herbs",
+					"words": ["BASIL", "THYME", "OREGANO", "ROSEMARY"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Knife cuts",
+					"words": ["JULIENNE", "BRUNOISE", "CHIFFONADE", "DICE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Things you can beat",
+					"words": ["EGGS", "DRUM", "RECORD", "TRAFFIC"]
+				}
+			]
+		},
+		{
+			"id": "q-en-05",
+			"title": "Board & Card Table",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Chess pieces",
+					"words": ["PAWN", "ROOK", "BISHOP", "KNIGHT"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Poker hands",
+					"words": ["FLUSH", "STRAIGHT", "FULLHOUSE", "PAIR"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Monopoly squares",
+					"words": ["JAIL", "BOARDWALK", "CHANCE", "UTILITY"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Playing card suits (plus homophone)",
+					"words": ["HEART", "CLUB", "SPADE", "DIMOND"]
+				}
+			]
+		},
+		{
+			"id": "q-en-06",
+			"title": "World Capitals & Landmarks",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "European capitals",
+					"words": ["VIENNA", "LISBON", "PRAGUE", "DUBLIN"]
+				},
+				{
+					"difficulty": 2,
+					"category": "World rivers",
+					"words": ["DANUBE", "THAMES", "AMAZON", "MEKONG"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Ancient wonders",
+					"words": ["COLOSSUS", "LIGHTHOUSE", "PYRAMID", "MAUSOLEUM"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Fonts named after cities",
+					"words": ["GENEVA", "CHICAGO", "MONACO", "VERONA"]
+				}
+			]
+		},
+		{
+			"id": "q-en-07",
+			"title": "Sound & Rhythm",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Brass instruments",
+					"words": ["TRUMPET", "TROMBONE", "TUBA", "HORN"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Musical tempo markings",
+					"words": ["ALLEGRO", "ADAGIO", "PRESTO", "LARGO"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Guitar parts",
+					"words": ["FRET", "BRIDGE", "PICKUP", "NUT"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Rock bands ending in 'S' plural",
+					"words": ["DOORS", "PIXIES", "STROKES", "KINKS"]
+				}
+			]
+		},
+		{
+			"id": "q-en-08",
+			"title": "Space & Cosmos",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Moons of Jupiter",
+					"words": ["EUROPA", "GANYMEDE", "CALLISTO", "IO"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Spacecraft & missions",
+					"words": ["VOYAGER", "APOLLO", "CASSINI", "HUBBLE"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Constellations",
+					"words": ["ORION", "CYGNUS", "DRACO", "LYRA"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Words before 'HOLE'",
+					"words": ["BLACK", "WORM", "KEY", "LOOP"]
+				}
+			]
+		},
+		{
+			"id": "q-en-09",
+			"title": "Wordplay Special",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Shades of blue",
+					"words": ["COBALT", "NAVY", "AZURE", "TEAL"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Measurement units",
+					"words": ["KNOT", "LEAGUE", "FATHOM", "FURLONG"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Palindromes",
+					"words": ["KAYAK", "LEVEL", "CIVIC", "RADAR"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Things with eyes",
+					"words": ["NEEDLE", "HURRICANE", "POTATO", "PEACOCK"]
+				}
+			]
+		},
+		{
+			"id": "q-en-10",
+			"title": "Digital Frontier",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "HTTP methods",
+					"words": ["GET", "POST", "PATCH", "DELETE"]
+				},
+				{
+					"difficulty": 2,
+					"category": "File formats",
+					"words": ["WEBP", "PARQUET", "AVIF", "MARKDOWN"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Keyboard keys",
+					"words": ["SHIFT", "RETURN", "TAB", "ESCAPE"]
+				},
+				{
+					"difficulty": 4,
+					"category": "___ COOKIE",
+					"words": ["FORTUNE", "SMART", "SESSION", "SUGAR"]
+				}
+			]
+		},
+		{
+			"id": "q-en-11",
+			"title": "Animal Kingdom",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Marsupials",
+					"words": ["WOMBAT", "KOALA", "WALLABY", "OPOSSUM"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Animal collective nouns",
+					"words": ["MURDER", "POD", "PRIDE", "PACK"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Flightless birds",
+					"words": ["KIWI", "EMU", "OSTRICH", "PENGUIN"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Animals that are also sports teams/verbs",
+					"words": ["DUCK", "RAM", "SEAL", "HAWK"]
+				}
+			]
+		},
+		{
+			"id": "q-en-12",
+			"title": "Fashion & Fabric",
+			"groups": [
+				{
+					"difficulty": 1,
+					"category": "Natural fibers",
+					"words": ["LINEN", "SILK", "WOOL", "HEMP"]
+				},
+				{
+					"difficulty": 2,
+					"category": "Collar styles",
+					"words": ["MANDARIN", "PETERPAN", "TURTLE", "SPREAD"]
+				},
+				{
+					"difficulty": 3,
+					"category": "Fabric patterns",
+					"words": ["PAISLEY", "GINGHAM", "PLAID", "DAMASK"]
+				},
+				{
+					"difficulty": 4,
+					"category": "Items in a tailor shop (double meanings)",
+					"words": ["STITCH", "PIN", "BOLT", "PLEAT"]
+				}
+			]
+		}
+	]
+}

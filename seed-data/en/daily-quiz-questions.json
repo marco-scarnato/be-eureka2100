@@ -1,0 +1,515 @@
+{
+	"questions": [
+		{
+			"id": "dq-en-geo-01",
+			"topic": "geografia",
+			"topicLabel": "Geography",
+			"question": "Which river flows through the most countries in the world?",
+			"options": ["Nile", "Danube", "Amazon", "Rhine"],
+			"correctIndex": 1,
+			"explanation": "The Danube passes through 10 countries from Germany to Ukraine/Romania."
+		},
+		{
+			"id": "dq-en-geo-02",
+			"topic": "geografia",
+			"topicLabel": "Geography",
+			"question": "What is the capital city of Australia?",
+			"options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+			"correctIndex": 2,
+			"explanation": "Canberra was chosen in 1908 as a compromise between Sydney and Melbourne."
+		},
+		{
+			"id": "dq-en-geo-03",
+			"topic": "geografia",
+			"topicLabel": "Geography",
+			"question": "Which desert is the largest non-polar desert on Earth?",
+			"options": ["Gobi", "Kalahari", "Sahara", "Arabian"],
+			"correctIndex": 2,
+			"explanation": "The Sahara covers roughly 9.2 million square kilometers across North Africa."
+		},
+		{
+			"id": "dq-en-geo-04",
+			"topic": "geografia",
+			"topicLabel": "Geography",
+			"question": "Which strait separates Europe from Africa at its narrowest point?",
+			"options": ["Strait of Hormuz", "Strait of Gibraltar", "Bosporus", "Strait of Malacca"],
+			"correctIndex": 1,
+			"explanation": "Only about 14 km separate Spain and Morocco across the Strait of Gibraltar."
+		},
+		{
+			"id": "dq-en-geo-05",
+			"topic": "geografia",
+			"topicLabel": "Geography",
+			"question": "Which country has the longest coastline in the world?",
+			"options": ["Indonesia", "Russia", "Canada", "Australia"],
+			"correctIndex": 2,
+			"explanation": "Canada's intricate Arctic archipelago gives it over 202,000 km of coastline."
+		},
+		{
+			"id": "dq-en-geo-06",
+			"topic": "geografia",
+			"topicLabel": "Geography",
+			"question": "Mount Kilimanjaro is located primarily in which country?",
+			"options": ["Kenya", "Tanzania", "Ethiopia", "Uganda"],
+			"correctIndex": 1,
+			"explanation": "Kilimanjaro stands in northeastern Tanzania near the Kenyan border."
+		},
+
+		{
+			"id": "dq-en-sto-01",
+			"topic": "storia",
+			"topicLabel": "History",
+			"question": "In which year did the Berlin Wall fall?",
+			"options": ["1987", "1989", "1991", "1993"],
+			"correctIndex": 1,
+			"explanation": "The Berlin Wall opened on the night of November 9, 1989."
+		},
+		{
+			"id": "dq-en-sto-02",
+			"topic": "storia",
+			"topicLabel": "History",
+			"question": "Who was the first woman to win a Nobel Prize?",
+			"options": ["Rosalind Franklin", "Marie Curie", "Ada Lovelace", "Bertha von Suttner"],
+			"correctIndex": 1,
+			"explanation": "Marie Curie shared the 1903 Nobel Prize in Physics and later won Chemistry in 1911."
+		},
+		{
+			"id": "dq-en-sto-03",
+			"topic": "storia",
+			"topicLabel": "History",
+			"question": "Which ancient civilization built the citadel of Machu Picchu?",
+			"options": ["Maya", "Aztec", "Inca", "Olmec"],
+			"correctIndex": 2,
+			"explanation": "Machu Picchu was constructed in the 15th century under Inca emperor Pachacuti."
+		},
+		{
+			"id": "dq-en-sto-04",
+			"topic": "storia",
+			"topicLabel": "History",
+			"question": "What treaty in 1215 limited the power of King John of England?",
+			"options": ["Treaty of Verdun", "Magna Carta", "Peace of Westphalia", "Bill of Rights"],
+			"correctIndex": 1,
+			"explanation": "Magna Carta was sealed at Runnymede in June 1215."
+		},
+		{
+			"id": "dq-en-sto-05",
+			"topic": "storia",
+			"topicLabel": "History",
+			"question": "Which maritime republic was known as 'La Serenissima'?",
+			"options": ["Genoa", "Pisa", "Venice", "Amalfi"],
+			"correctIndex": 2,
+			"explanation": "The Republic of Venice held the title Most Serene Republic."
+		},
+		{
+			"id": "dq-en-sto-06",
+			"topic": "storia",
+			"topicLabel": "History",
+			"question": "In what year did Apollo 11 land on the Moon?",
+			"options": ["1967", "1968", "1969", "1971"],
+			"correctIndex": 2,
+			"explanation": "Neil Armstrong and Buzz Aldrin landed on July 20, 1969."
+		},
+
+		{
+			"id": "dq-en-mat-01",
+			"topic": "matematica",
+			"topicLabel": "Mathematics",
+			"question": "What is the only even prime number?",
+			"options": ["0", "2", "4", "6"],
+			"correctIndex": 1,
+			"explanation": "Every other even integer is divisible by 2, so 2 is the sole even prime."
+		},
+		{
+			"id": "dq-en-mat-02",
+			"topic": "matematica",
+			"topicLabel": "Mathematics",
+			"question": "What is the sum of the interior angles of a pentagon?",
+			"options": ["360°", "450°", "540°", "720°"],
+			"correctIndex": 2,
+			"explanation": "Using (n - 2) × 180°, a 5-sided polygon totals 3 × 180° = 540°."
+		},
+		{
+			"id": "dq-en-mat-03",
+			"topic": "matematica",
+			"topicLabel": "Mathematics",
+			"question": "What is 15% of 240?",
+			"options": ["24", "32", "36", "40"],
+			"correctIndex": 2,
+			"explanation": "10% is 24 and 5% is 12; 24 + 12 = 36."
+		},
+		{
+			"id": "dq-en-mat-04",
+			"topic": "matematica",
+			"topicLabel": "Mathematics",
+			"question": "What is the value of 2⁸?",
+			"options": ["128", "256", "512", "64"],
+			"correctIndex": 1,
+			"explanation": "2 raised to the 8th power equals 256."
+		},
+		{
+			"id": "dq-en-mat-05",
+			"topic": "matematica",
+			"topicLabel": "Mathematics",
+			"question": "In the Fibonacci sequence starting 1, 1, 2, 3, 5, 8, 13..., what comes next?",
+			"options": ["19", "20", "21", "23"],
+			"correctIndex": 2,
+			"explanation": "8 + 13 = 21."
+		},
+		{
+			"id": "dq-en-mat-06",
+			"topic": "matematica",
+			"topicLabel": "Mathematics",
+			"question": "How many faces does a regular dodecahedron have?",
+			"options": ["8", "10", "12", "20"],
+			"correctIndex": 2,
+			"explanation": "A dodecahedron has 12 pentagonal faces."
+		},
+
+		{
+			"id": "dq-en-sci-01",
+			"topic": "scienza",
+			"topicLabel": "Science",
+			"question": "Which chemical element has the symbol 'Au'?",
+			"options": ["Silver", "Gold", "Argon", "Aluminum"],
+			"correctIndex": 1,
+			"explanation": "Au derives from the Latin word 'aurum', meaning gold."
+		},
+		{
+			"id": "dq-en-sci-02",
+			"topic": "scienza",
+			"topicLabel": "Science",
+			"question": "Which planet in our Solar System spins on its side with an axial tilt near 98°?",
+			"options": ["Neptune", "Saturn", "Uranus", "Venus"],
+			"correctIndex": 2,
+			"explanation": "Uranus rotates almost horizontally relative to its orbital plane."
+		},
+		{
+			"id": "dq-en-sci-03",
+			"topic": "scienza",
+			"topicLabel": "Science",
+			"question": "What part of the cell is primarily responsible for producing ATP?",
+			"options": ["Golgi apparatus", "Mitochondria", "Ribosome", "Lysosome"],
+			"correctIndex": 1,
+			"explanation": "Mitochondria generate most cellular ATP via oxidative phosphorylation."
+		},
+		{
+			"id": "dq-en-sci-04",
+			"topic": "scienza",
+			"topicLabel": "Science",
+			"question": "Approximately how long does light from the Sun take to reach Earth?",
+			"options": ["8 seconds", "8 minutes", "8 hours", "8 days"],
+			"correctIndex": 1,
+			"explanation": "At ~300,000 km/s over 150 million km, sunlight takes roughly 8 minutes 20 seconds."
+		},
+		{
+			"id": "dq-en-sci-05",
+			"topic": "scienza",
+			"topicLabel": "Science",
+			"question": "Which gas makes up roughly 78% of Earth's atmosphere?",
+			"options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
+			"correctIndex": 2,
+			"explanation": "Dry air is ~78% nitrogen (N₂) and ~21% oxygen (O₂)."
+		},
+		{
+			"id": "dq-en-sci-06",
+			"topic": "scienza",
+			"topicLabel": "Science",
+			"question": "What is the SI unit of electrical resistance?",
+			"options": ["Volt", "Watt", "Ampere", "Ohm"],
+			"correctIndex": 3,
+			"explanation": "Electrical resistance is measured in ohms (Ω)."
+		},
+
+		{
+			"id": "dq-en-pop-01",
+			"topic": "cultura-pop",
+			"topicLabel": "Pop Culture",
+			"question": "Which Studio Ghibli film won the Academy Award for Best Animated Feature in 2003?",
+			"options": [
+				"Princess Mononoke",
+				"Spirited Away",
+				"Howl's Moving Castle",
+				"My Neighbor Totoro"
+			],
+			"correctIndex": 1,
+			"explanation": "Hayao Miyazaki's Spirited Away won at the 75th Academy Awards."
+		},
+		{
+			"id": "dq-en-pop-02",
+			"topic": "cultura-pop",
+			"topicLabel": "Pop Culture",
+			"question": "In 'The Matrix' (1999), which color pill does Neo swallow?",
+			"options": ["Blue", "Red", "Green", "Silver"],
+			"correctIndex": 1,
+			"explanation": "Neo takes the red pill offered by Morpheus to wake up to reality."
+		},
+		{
+			"id": "dq-en-pop-03",
+			"topic": "cultura-pop",
+			"topicLabel": "Pop Culture",
+			"question": "Which fictional kingdom is the setting of 'The Legend of Zelda' series?",
+			"options": ["Tamriel", "Hyrule", "Westeros", "Midgar"],
+			"correctIndex": 1,
+			"explanation": "Link and Princess Zelda protect the kingdom of Hyrule."
+		},
+		{
+			"id": "dq-en-pop-04",
+			"topic": "cultura-pop",
+			"topicLabel": "Pop Culture",
+			"question": "What is the name of the fictional paper company in the US series 'The Office'?",
+			"options": ["Vance Refrigeration", "Dunder Mifflin", "Sterling Cooper", "Wernham Hogg"],
+			"correctIndex": 1,
+			"explanation": "The Scranton branch sells paper for Dunder Mifflin."
+		},
+		{
+			"id": "dq-en-pop-05",
+			"topic": "cultura-pop",
+			"topicLabel": "Pop Culture",
+			"question": "Which director created 'Inception', 'Interstellar', and 'Oppenheimer'?",
+			"options": ["Denis Villeneuve", "Christopher Nolan", "Ridley Scott", "David Fincher"],
+			"correctIndex": 1,
+			"explanation": "Christopher Nolan wrote and directed all three films."
+		},
+		{
+			"id": "dq-en-pop-06",
+			"topic": "cultura-pop",
+			"topicLabel": "Pop Culture",
+			"question": "Which 1994 Quentin Tarantino film features Jules Winnfield and Vincent Vega?",
+			"options": ["Reservoir Dogs", "Pulp Fiction", "Jackie Brown", "True Romance"],
+			"correctIndex": 1,
+			"explanation": "Samuel L. Jackson and John Travolta play Jules and Vincent in Pulp Fiction."
+		},
+
+		{
+			"id": "dq-en-spo-01",
+			"topic": "sport",
+			"topicLabel": "Sports",
+			"question": "In tennis, what is a score of 40–40 called?",
+			"options": ["Advantage", "Deuce", "Let", "Break"],
+			"correctIndex": 1,
+			"explanation": "When both players reach 40, the score is deuce."
+		},
+		{
+			"id": "dq-en-spo-02",
+			"topic": "sport",
+			"topicLabel": "Sports",
+			"question": "How long is an official marathon race?",
+			"options": ["40.0 km", "42.195 km", "45.5 km", "38.2 km"],
+			"correctIndex": 1,
+			"explanation": "The modern marathon distance is standardized at 42.195 kilometers (26 miles 385 yards)."
+		},
+		{
+			"id": "dq-en-spo-03",
+			"topic": "sport",
+			"topicLabel": "Sports",
+			"question": "Which country won the first FIFA World Cup in 1930?",
+			"options": ["Brazil", "Italy", "Uruguay", "Argentina"],
+			"correctIndex": 2,
+			"explanation": "Host nation Uruguay defeated Argentina 4–2 in Montevideo."
+		},
+		{
+			"id": "dq-en-spo-04",
+			"topic": "sport",
+			"topicLabel": "Sports",
+			"question": "How many players per team are on the court in a standard basketball game?",
+			"options": ["5", "6", "7", "9"],
+			"correctIndex": 0,
+			"explanation": "Each basketball team fields five players on the court."
+		},
+
+		{
+			"id": "dq-en-art-01",
+			"topic": "arte-letteratura",
+			"topicLabel": "Art & Literature",
+			"question": "Who painted 'The Starry Night' in 1889?",
+			"options": ["Claude Monet", "Vincent van Gogh", "Paul Cézanne", "Pablo Picasso"],
+			"correctIndex": 1,
+			"explanation": "Vincent van Gogh painted it while staying at Saint-Rémy-de-Provence."
+		},
+		{
+			"id": "dq-en-art-02",
+			"topic": "arte-letteratura",
+			"topicLabel": "Art & Literature",
+			"question": "Which author wrote '1984' and 'Animal Farm'?",
+			"options": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "H.G. Wells"],
+			"correctIndex": 1,
+			"explanation": "Eric Arthur Blair wrote both classics under the pen name George Orwell."
+		},
+		{
+			"id": "dq-en-art-03",
+			"topic": "arte-letteratura",
+			"topicLabel": "Art & Literature",
+			"question": "In Homer's Odyssey, who is Odysseus trying to return home to?",
+			"options": ["Helen", "Penelope", "Andromache", "Circe"],
+			"correctIndex": 1,
+			"explanation": "Penelope awaits Odysseus in Ithaca for twenty years."
+		},
+		{
+			"id": "dq-en-art-04",
+			"topic": "arte-letteratura",
+			"topicLabel": "Art & Literature",
+			"question": "Which Italian sculptor carved the marble 'David' in Florence?",
+			"options": ["Donatello", "Bernini", "Michelangelo", "Cellini"],
+			"correctIndex": 2,
+			"explanation": "Michelangelo completed his monumental David in 1504."
+		},
+
+		{
+			"id": "dq-en-mus-01",
+			"topic": "musica",
+			"topicLabel": "Music",
+			"question": "How many strings does a standard concert violin have?",
+			"options": ["4", "5", "6", "8"],
+			"correctIndex": 0,
+			"explanation": "A standard violin is tuned G–D–A–E across four strings."
+		},
+		{
+			"id": "dq-en-mus-02",
+			"topic": "musica",
+			"topicLabel": "Music",
+			"question": "Which band released the iconic 1973 album 'The Dark Side of the Moon'?",
+			"options": ["Led Zeppelin", "Pink Floyd", "The Doors", "Queen"],
+			"correctIndex": 1,
+			"explanation": "Pink Floyd's album spent over 900 weeks on the Billboard 200."
+		},
+		{
+			"id": "dq-en-mus-03",
+			"topic": "musica",
+			"topicLabel": "Music",
+			"question": "What tempo term instructs musicians to play 'very fast'?",
+			"options": ["Adagio", "Andante", "Presto", "Lento"],
+			"correctIndex": 2,
+			"explanation": "Presto denotes a very brisk tempo, typically 168–200 BPM."
+		},
+		{
+			"id": "dq-en-mus-04",
+			"topic": "musica",
+			"topicLabel": "Music",
+			"question": "Who composed the 'Four Seasons' violin concertos?",
+			"options": [
+				"Johann Sebastian Bach",
+				"Antonio Vivaldi",
+				"Wolfgang Amadeus Mozart",
+				"Georg Friedrich Handel"
+			],
+			"correctIndex": 1,
+			"explanation": "Venetian composer Antonio Vivaldi published Le quattro stagioni in 1725."
+		},
+
+		{
+			"id": "dq-en-cuc-01",
+			"topic": "cucina",
+			"topicLabel": "Food & Gastronomy",
+			"question": "Which spice comes from the dried stigmas of the Crocus sativus flower?",
+			"options": ["Turmeric", "Saffron", "Cardamom", "Sumac"],
+			"correctIndex": 1,
+			"explanation": "Saffron threads are hand-harvested from Crocus sativus."
+		},
+		{
+			"id": "dq-en-cuc-02",
+			"topic": "cucina",
+			"topicLabel": "Food & Gastronomy",
+			"question": "What type of nut is used to make traditional Genoese pesto?",
+			"options": ["Walnut", "Pine nut", "Cashew", "Almond"],
+			"correctIndex": 1,
+			"explanation": "Classic Pesto alla Genovese blends basil, pine nuts, garlic, olive oil, and Parmigiano."
+		},
+		{
+			"id": "dq-en-cuc-03",
+			"topic": "cucina",
+			"topicLabel": "Food & Gastronomy",
+			"question": "From which plant is tequila legally distilled?",
+			"options": ["Sugarcane", "Blue agave", "Juniper", "Cassava"],
+			"correctIndex": 1,
+			"explanation": "Tequila must be produced from Agave tequilana (Weber blue agave)."
+		},
+		{
+			"id": "dq-en-cuc-04",
+			"topic": "cucina",
+			"topicLabel": "Food & Gastronomy",
+			"question": "What temperature range triggers caramelization in sucrose (table sugar)?",
+			"options": ["80°C", "110°C", "160°C", "240°C"],
+			"correctIndex": 2,
+			"explanation": "Sucrose begins caramelizing around 160°C (320°F)."
+		},
+
+		{
+			"id": "dq-en-tec-01",
+			"topic": "tecnologia",
+			"topicLabel": "Technology",
+			"question": "What does 'HTTP' stand for on the World Wide Web?",
+			"options": [
+				"HyperText Transfer Protocol",
+				"High Transmission Text Process",
+				"Hybrid Terminal Transport Port",
+				"Host Tracking Text Protocol"
+			],
+			"correctIndex": 0,
+			"explanation": "Tim Berners-Lee and CERN pioneered HTTP for web document exchange."
+		},
+		{
+			"id": "dq-en-tec-02",
+			"topic": "tecnologia",
+			"topicLabel": "Technology",
+			"question": "How many bits make up one byte?",
+			"options": ["4", "8", "16", "32"],
+			"correctIndex": 1,
+			"explanation": "One standard octet equals 8 bits."
+		},
+		{
+			"id": "dq-en-tec-03",
+			"topic": "tecnologia",
+			"topicLabel": "Technology",
+			"question": "Who is widely recognized as the author of the first published computer algorithm in 1843?",
+			"options": ["Alan Turing", "Ada Lovelace", "Grace Hopper", "Charles Babbage"],
+			"correctIndex": 1,
+			"explanation": "Ada Lovelace wrote Note G for Babbage's Analytical Engine to compute Bernoulli numbers."
+		},
+		{
+			"id": "dq-en-tec-04",
+			"topic": "tecnologia",
+			"topicLabel": "Technology",
+			"question": "Which HTTP status code means 'Not Found'?",
+			"options": ["401", "403", "404", "502"],
+			"correctIndex": 2,
+			"explanation": "404 Not Found indicates the requested resource could not be located."
+		},
+
+		{
+			"id": "dq-en-nat-01",
+			"topic": "natura",
+			"topicLabel": "Nature & Animals",
+			"question": "Which mammal is capable of true sustained flight?",
+			"options": ["Flying squirrel", "Bat", "Sugar glider", "Colugo"],
+			"correctIndex": 1,
+			"explanation": "Bats are the only mammals capable of powered, sustained flight; others glide."
+		},
+		{
+			"id": "dq-en-nat-02",
+			"topic": "natura",
+			"topicLabel": "Nature & Animals",
+			"question": "How many hearts does an octopus have?",
+			"options": ["1", "2", "3", "4"],
+			"correctIndex": 2,
+			"explanation": "Octopuses have two branchial hearts for the gills and one systemic heart."
+		},
+		{
+			"id": "dq-en-nat-03",
+			"topic": "natura",
+			"topicLabel": "Nature & Animals",
+			"question": "What is the hardest naturally occurring mineral on the Mohs scale?",
+			"options": ["Quartz", "Topaz", "Corundum", "Diamond"],
+			"correctIndex": 3,
+			"explanation": "Diamond ranks at the top of the Mohs scale at 10."
+		},
+		{
+			"id": "dq-en-nat-04",
+			"topic": "natura",
+			"topicLabel": "Nature & Animals",
+			"question": "Which tree produces acorns?",
+			"options": ["Birch", "Oak", "Maple", "Ash"],
+			"correctIndex": 1,
+			"explanation": "Oak trees (Quercus) bear acorns as their nut fruit."
+		}
+	]
+}

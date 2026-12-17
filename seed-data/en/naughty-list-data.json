@@ -1,0 +1,508 @@
+{
+	"firstNames": [
+		{
+			"first": "Liam",
+			"subtleVariant": "Leon"
+		},
+		{
+			"first": "Emma",
+			"subtleVariant": "Emily"
+		},
+		{
+			"first": "Noah",
+			"subtleVariant": "Nolan"
+		},
+		{
+			"first": "Olivia",
+			"subtleVariant": "Olive"
+		},
+		{
+			"first": "Ethan",
+			"subtleVariant": "Evan"
+		},
+		{
+			"first": "Sophia",
+			"subtleVariant": "Sophie"
+		},
+		{
+			"first": "Mason",
+			"subtleVariant": "Jason"
+		},
+		{
+			"first": "Chloe",
+			"subtleVariant": "Claire"
+		},
+		{
+			"first": "Lucas",
+			"subtleVariant": "Luke"
+		},
+		{
+			"first": "Hannah",
+			"subtleVariant": "Anna"
+		},
+		{
+			"first": "Oliver",
+			"subtleVariant": "Oscar"
+		},
+		{
+			"first": "Maya",
+			"subtleVariant": "Mia"
+		},
+		{
+			"first": "Henry",
+			"subtleVariant": "Harry"
+		},
+		{
+			"first": "Grace",
+			"subtleVariant": "Clara"
+		},
+		{
+			"first": "Daniel",
+			"subtleVariant": "David"
+		},
+		{
+			"first": "Alice",
+			"subtleVariant": "Aline"
+		},
+		{
+			"first": "Samuel",
+			"subtleVariant": "Simon"
+		},
+		{
+			"first": "Ruby",
+			"subtleVariant": "Rose"
+		},
+		{
+			"first": "Arthur",
+			"subtleVariant": "Archer"
+		},
+		{
+			"first": "Nora",
+			"subtleVariant": "Laura"
+		},
+		{
+			"first": "Isaac",
+			"subtleVariant": "Ian"
+		},
+		{
+			"first": "Iris",
+			"subtleVariant": "Erin"
+		},
+		{
+			"first": "Owen",
+			"subtleVariant": "Otis"
+		},
+		{
+			"first": "Stella",
+			"subtleVariant": "Bella"
+		}
+	],
+	"lastNames": [
+		{
+			"last": "Miller",
+			"subtleVariant": "Millers"
+		},
+		{
+			"last": "Walker",
+			"subtleVariant": "Walter"
+		},
+		{
+			"last": "Bennett",
+			"subtleVariant": "Barnett"
+		},
+		{
+			"last": "Carter",
+			"subtleVariant": "Parker"
+		},
+		{
+			"last": "Foster",
+			"subtleVariant": "Fowler"
+		},
+		{
+			"last": "Hayes",
+			"subtleVariant": "Haynes"
+		},
+		{
+			"last": "Brooks",
+			"subtleVariant": "Brook"
+		},
+		{
+			"last": "Cooper",
+			"subtleVariant": "Hooper"
+		},
+		{
+			"last": "Turner",
+			"subtleVariant": "Tucker"
+		},
+		{
+			"last": "Morgan",
+			"subtleVariant": "Morton"
+		},
+		{
+			"last": "Reed",
+			"subtleVariant": "Reid"
+		},
+		{
+			"last": "Fisher",
+			"subtleVariant": "Fischer"
+		},
+		{
+			"last": "Ward",
+			"subtleVariant": "Wade"
+		},
+		{
+			"last": "Stone",
+			"subtleVariant": "Stowe"
+		},
+		{
+			"last": "Cole",
+			"subtleVariant": "Coley"
+		},
+		{
+			"last": "Grant",
+			"subtleVariant": "Graham"
+		},
+		{
+			"last": "Sharp",
+			"subtleVariant": "Sharpe"
+		},
+		{
+			"last": "Clarke",
+			"subtleVariant": "Clark"
+		}
+	],
+	"routeCities": [
+		"London",
+		"Manchester",
+		"Edinburgh",
+		"Dublin",
+		"Toronto",
+		"Montreal",
+		"Boston",
+		"New York",
+		"Chicago",
+		"Seattle",
+		"Denver",
+		"Portland",
+		"Oslo",
+		"Stockholm",
+		"Reykjavik",
+		"Helsinki",
+		"Zurich",
+		"Vienna",
+		"Munich",
+		"Amsterdam",
+		"Brussels",
+		"Prague",
+		"Warsaw",
+		"Copenhagen"
+	],
+	"offRouteCities": [
+		"Honolulu",
+		"Miami",
+		"Phoenix",
+		"Cancun",
+		"Nassau",
+		"Fiji",
+		"Darwin",
+		"Bangkok",
+		"Manila",
+		"Nairobi",
+		"Lima",
+		"Bogota",
+		"Casablanca",
+		"Doha",
+		"Baku",
+		"Muscat",
+		"Riyadh",
+		"Cairo"
+	],
+	"gifts": [
+		{
+			"id": "wooden-train",
+			"name": "Wooden train set",
+			"category": "toy",
+			"expensive": false
+		},
+		{
+			"id": "polar-bear",
+			"name": "Plush polar bear",
+			"category": "toy",
+			"expensive": false
+		},
+		{
+			"id": "puzzle-500",
+			"name": "500-piece puzzle",
+			"category": "toy",
+			"expensive": false
+		},
+		{
+			"id": "board-game",
+			"name": "Board game",
+			"category": "toy",
+			"expensive": false
+		},
+		{
+			"id": "lego-kit",
+			"name": "Brick builder kit",
+			"category": "toy",
+			"expensive": true
+		},
+		{
+			"id": "robot-pup",
+			"name": "Programmable robot pup",
+			"category": "tech",
+			"expensive": true
+		},
+		{
+			"id": "astronomy-book",
+			"name": "Illustrated space atlas",
+			"category": "book",
+			"expensive": false
+		},
+		{
+			"id": "watercolor-box",
+			"name": "Watercolor paint set",
+			"category": "art",
+			"expensive": false
+		},
+		{
+			"id": "skateboard",
+			"name": "Maple skateboard",
+			"category": "sport",
+			"expensive": true
+		},
+		{
+			"id": "mini-keyboard",
+			"name": "Mini synth keyboard",
+			"category": "music",
+			"expensive": true
+		},
+		{
+			"id": "jump-rope",
+			"name": "Glowing jump rope",
+			"category": "sport",
+			"expensive": false
+		},
+		{
+			"id": "pocket-telescope",
+			"name": "Brass pocket telescope",
+			"category": "science",
+			"expensive": true
+		},
+		{
+			"id": "fossil-kit",
+			"name": "Dino fossil dig kit",
+			"category": "science",
+			"expensive": false
+		},
+		{
+			"id": "knit-scarf",
+			"name": "Reindeer wool scarf",
+			"category": "apparel",
+			"expensive": false
+		},
+		{
+			"id": "scooter",
+			"name": "Folding kick scooter",
+			"category": "sport",
+			"expensive": true
+		},
+		{
+			"id": "chess-set",
+			"name": "Travel magnetic chess set",
+			"category": "toy",
+			"expensive": false
+		},
+		{
+			"id": "fairy-tales",
+			"name": "Winter folk tales book",
+			"category": "book",
+			"expensive": false
+		},
+		{
+			"id": "ukulele",
+			"name": "Wooden soprano ukulele",
+			"category": "music",
+			"expensive": false
+		}
+	],
+	"letterTemplates": {
+		"polite": [
+			"Dear Santa, I tried my very best all year! I would love to receive: {gifts}. Happy holidays!",
+			"Hi Santa! I know the North Pole is super busy. All I wish for is: {gifts}. Thank you!",
+			"To the North Pole Desk: please find my official holiday wish for {gifts}. Standard sleigh mail is great.",
+			"Dearest Santa, my one wish under the tree this year is: {gifts}. Say hi to Rudolph!",
+			"Dear Santa, I left warm cocoa and two gingerbread cookies by the chimney. Hoping for: {gifts}.",
+			"Good day Elves! You are the fastest workshop in the world. My single request is: {gifts}."
+		],
+		"scopeCreep": [
+			"Dear Santa, just a tiny update to my list — please deliver: {gifts}. All in one crate, thanks!",
+			"Hi Santa! I trimmed my list to only the essentials: {gifts}. Seems fair, right?",
+			"Urgent! Pack everything together before takeoff: {gifts}. The sleigh has plenty of room!",
+			"Dear Santa, a modest little bundle this year: {gifts}. Giant ribbon optional!",
+			"Hey elves, my friends helped me pick a compact trio: {gifts}. Can you wrap them together?"
+		],
+		"hiddenExtra": [
+			"Dear Santa, this year I only ask for {gifts}. P.S. If there is an empty corner on the sleigh, slip in {extraGift} too!",
+			"Hi Santa! My official request is {gifts} — oh, almost forgot: bring {extraGift} as well, please!",
+			"To the North Pole Desk: on the line I wrote {gifts}. Though under the tree I really also want {extraGift}!",
+			"Dearest Santa, just {gifts} is plenty. Secret postscript for the elf: tuck {extraGift} inside the box!"
+		],
+		"bribe": [
+			"Dear Santa, I would like {gifts}. P.S. I brought a double-chocolate truffle box just for the clerk at the window!",
+			"Hi clerk! Mark {gifts} as approved and I will leave a golden cocoa pass right under your stamp pad.",
+			"To the Workshop Desk: sign off on {gifts} quickly and nobody needs to mention the cookie jar incident, deal?"
+		]
+	},
+	"behaviorNotes": {
+		"good": [
+			"Shared lunch with a new classmate",
+			"Helped carry groceries up the stairs",
+			"Did homework before screen time all week",
+			"Walked the neighbor’s dog in the snow",
+			"Cleaned room without being asked twice",
+			"Read a bedtime story to younger sibling"
+		],
+		"bad": [
+			"Hid little brother’s boots in the freezer",
+			"Replaced salt with sugar in the kitchen jar",
+			"Blamed the cat for a broken flowerpot",
+			"Painted racing stripes on the hallway wallpaper",
+			"Put shaving cream inside Dad’s winter gloves",
+			"Ate the last three cookies and hid the tin"
+		],
+		"merit": [
+			"Rescued a stray kitten from a stormy drain",
+			"Raised bake-sale funds for the town shelter",
+			"Returned a lost wallet untouched to its owner",
+			"Organized winter coat donations at school"
+		],
+		"ambiguous": [
+			"Gave vegetables to the dog under the table",
+			"Told the teacher the homework is in the cloud",
+			"Built a snow fort blocking the mailman’s shortcut"
+		]
+	},
+	"clarificationReplies": {
+		"confident": [
+			"Everything is crystal clear on my papers—check the seal twice if you like!",
+			"I filled out every line neatly with my fountain pen!",
+			"No tricks here, just plain holiday honesty."
+		],
+		"nervous": [
+			"Wait, why are you staring at that sheet so long? Is there cocoa smudged on it?",
+			"Oops, I grabbed my forms in a rush before the sleigh post van left!",
+			"Please don’t look so stern, you’re making me sweat under my wool hat!"
+		],
+		"evasive": [
+			"Interesting question! Have you seen how wild the blizzard looks outside?",
+			"My cousin filled out half that form last night—you know how December paperwork flies around.",
+			"At the end of the day, Santa always looks at the heart, right?"
+		],
+		"claimCity": [
+			"I caught the 6 a.m. train straight from {city} just to make it before closing!",
+			"Our porch in {city} has the widest chimney on the block—impossible to miss!"
+		],
+		"claimAge": [
+			"I just turned {age} with a giant chocolate birthday cake!",
+			"At {age} years old, everyone in my class still writes straight to the North Pole!"
+		],
+		"claimGift": [
+			"I really hope {gift} shows up under the tree—I’ve wished for it for months!",
+			"My one and only wish this year is {gift}, nothing else!"
+		]
+	},
+	"dayBriefings": [
+		{
+			"day": 1,
+			"dateLabel": "December 15",
+			"ruleId": "behavior",
+			"ruleTitle": "Naughty vs Nice",
+			"ruleShort": "Bad deeds > good deeds → COAL",
+			"chiefMemo": "Welcome to the North Pole Desk! Let us start simple: check the Behavior Sheet. If bad deeds outnumber good deeds, stamp COAL. Remember: Santa audits every choice on Christmas Eve!",
+			"exampleText": "Example: 2 good and 5 bad → COAL. 4 good and 4 bad → GIFT."
+		},
+		{
+			"day": 2,
+			"dateLabel": "December 16",
+			"ruleId": "name-match",
+			"ruleTitle": "Matching Identity",
+			"ruleShort": "Full name must match across all 3 documents",
+			"chiefMemo": "Day 2! Check carefully: a subtle typo between the Letter, ID Card, and Behavior Sheet (like Liam vs Leon) is fraud → COAL!",
+			"exampleText": "Example: \"Liam Miller\" on ID but \"Leon Miller\" on Letter → COAL."
+		},
+		{
+			"day": 3,
+			"dateLabel": "December 17",
+			"ruleId": "single-gift",
+			"ruleTitle": "One Gift Only (No Scope Creep)",
+			"ruleShort": "More than 1 gift requested (even hidden in P.S.) → COAL",
+			"chiefMemo": "Sleigh space is tight! Every child may request at most ONE gift. Watch out for P.S. add-ons sneaking in a second present!",
+			"exampleText": "Example: \"Board game + P.S. also skateboards\" → COAL."
+		},
+		{
+			"day": 4,
+			"dateLabel": "December 18",
+			"ruleId": "delivery-route",
+			"ruleTitle": "Delivery Route",
+			"ruleShort": "City outside today’s official sleigh route → COAL",
+			"chiefMemo": "Keep today’s Route Board handy! Any destination outside the official winter corridor gets COAL.",
+			"exampleText": "Example: Honolulu is off-route → COAL."
+		},
+		{
+			"day": 5,
+			"dateLabel": "December 19",
+			"ruleId": "age-range",
+			"ruleTitle": "Eligible Age (4–12 yrs)",
+			"ruleShort": "Age outside 4–12 (or mismatched) → COAL",
+			"chiefMemo": "Santa’s workshop serves ages 4 through 12 inclusive. Too young, too old, or conflicting ages between documents → COAL!",
+			"exampleText": "Example: Age 13 or mismatch between ID and testimony → COAL."
+		},
+		{
+			"day": 6,
+			"dateLabel": "December 20",
+			"ruleId": "warehouse-budget",
+			"ruleTitle": "Warehouse Stock",
+			"ruleShort": "EXPENSIVE gifts spend stock: at 0 left → COAL",
+			"chiefMemo": "Expensive gifts consume 1 Golden Stock token each. Once Stock hits 0, any further EXPENSIVE gift request must be stamped COAL.",
+			"exampleText": "Example: Stock = 0 and request is Robot Pup (Expensive) → COAL."
+		},
+		{
+			"day": 7,
+			"dateLabel": "December 21",
+			"ruleId": "photo-match",
+			"ruleTitle": "Photo Verification",
+			"ruleShort": "Visitor at the window must match the ID photo",
+			"chiefMemo": "Look up at the desk window! Compare beard/hat/glasses/coat details with the ID portrait. If someone else is posing → COAL!",
+			"exampleText": "Example: Glasses & scarf mismatch with ID portrait → COAL."
+		},
+		{
+			"day": 8,
+			"dateLabel": "December 22",
+			"ruleId": "merit-pardon",
+			"ruleTitle": "Gold Merit Pardon",
+			"ruleShort": "A golden Good Deed badge pardons ONLY naughty behavior",
+			"chiefMemo": "A golden Good Deed badge excuses bad deeds (even if bad > good), PROVIDED identity, single gift, route, age, stock, and photo are valid!",
+			"exampleText": "Example: 1 good / 4 bad + Gold Badge + everything else valid → GIFT."
+		},
+		{
+			"day": 9,
+			"dateLabel": "December 23",
+			"ruleId": "grinch-bribe",
+			"ruleTitle": "Grinch Bribery Alert",
+			"ruleShort": "Any bribe attempt in letter or window → COAL",
+			"chiefMemo": "High alert! Anyone offering truffles, cocoa passes, or favors in exchange for approval gets instant COAL — even with a Merit Badge!",
+			"exampleText": "Example: \"Extra truffles for the clerk\" → COAL."
+		},
+		{
+			"day": 10,
+			"dateLabel": "December 24 · Christmas Eve",
+			"ruleId": "eve-rush",
+			"ruleTitle": "Christmas Eve Finale",
+			"ruleShort": "All rules active · Top speed · Final audit!",
+			"chiefMemo": "It is Christmas Eve! All rules apply simultaneously. Stay sharp and stamp cleanly until midnight!",
+			"exampleText": "Check all 9 checks rapidly in order before stamping."
+		}
+	]
+}

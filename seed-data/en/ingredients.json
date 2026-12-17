@@ -1,0 +1,428 @@
+{
+	"ingredients": [
+		{ "id": "gin", "name": "Gin", "category": "spirit", "color": "#8FD3E8", "icon": "spirit" },
+		{ "id": "vodka", "name": "Vodka", "category": "spirit", "color": "#DDE7ED", "icon": "spirit" },
+		{
+			"id": "white-rum",
+			"name": "White Rum",
+			"category": "spirit",
+			"color": "#EFE8D6",
+			"icon": "spirit"
+		},
+		{
+			"id": "dark-rum",
+			"name": "Dark Rum",
+			"category": "spirit",
+			"color": "#6E351B",
+			"icon": "spirit"
+		},
+		{
+			"id": "tequila",
+			"name": "Tequila",
+			"category": "spirit",
+			"color": "#E6D690",
+			"icon": "spirit"
+		},
+		{
+			"id": "bourbon",
+			"name": "Bourbon",
+			"category": "spirit",
+			"color": "#B86B28",
+			"icon": "spirit"
+		},
+		{
+			"id": "rye-whiskey",
+			"name": "Rye Whiskey",
+			"category": "spirit",
+			"color": "#9E4E1F",
+			"icon": "spirit"
+		},
+		{
+			"id": "scotch-whisky",
+			"name": "Scotch Whisky",
+			"category": "spirit",
+			"color": "#C98A3D",
+			"icon": "spirit"
+		},
+		{
+			"id": "peated-scotch",
+			"name": "Peated Scotch",
+			"category": "spirit",
+			"color": "#8A5622",
+			"icon": "spirit"
+		},
+		{
+			"id": "cognac",
+			"name": "Cognac",
+			"category": "spirit",
+			"color": "#B55D1E",
+			"icon": "spirit"
+		},
+		{
+			"id": "cachaca",
+			"name": "Cachaça",
+			"category": "spirit",
+			"color": "#E2DC9C",
+			"icon": "spirit"
+		},
+		{
+			"id": "prosecco",
+			"name": "Prosecco",
+			"category": "wine",
+			"color": "#F5E79E",
+			"icon": "wine"
+		},
+		{
+			"id": "champagne",
+			"name": "Champagne",
+			"category": "wine",
+			"color": "#F4DF8D",
+			"icon": "wine"
+		},
+		{
+			"id": "aperol",
+			"name": "Aperol",
+			"category": "liqueur",
+			"color": "#FF6A1A",
+			"icon": "liqueur"
+		},
+		{
+			"id": "campari",
+			"name": "Campari",
+			"category": "liqueur",
+			"color": "#D32029",
+			"icon": "liqueur"
+		},
+		{
+			"id": "sweet-vermouth",
+			"name": "Sweet Vermouth",
+			"category": "wine",
+			"color": "#7F181D",
+			"icon": "wine"
+		},
+		{
+			"id": "dry-vermouth",
+			"name": "Dry Vermouth",
+			"category": "wine",
+			"color": "#E9E3C2",
+			"icon": "wine"
+		},
+		{
+			"id": "triple-sec",
+			"name": "Triple Sec",
+			"category": "liqueur",
+			"color": "#F5CFA0",
+			"icon": "liqueur"
+		},
+		{
+			"id": "coffee-liqueur",
+			"name": "Coffee Liqueur",
+			"category": "liqueur",
+			"color": "#3E2216",
+			"icon": "liqueur"
+		},
+		{
+			"id": "amaretto",
+			"name": "Amaretto",
+			"category": "liqueur",
+			"color": "#A3521E",
+			"icon": "liqueur"
+		},
+		{
+			"id": "elderflower-liqueur",
+			"name": "Elderflower Liqueur",
+			"category": "liqueur",
+			"color": "#EFE0A2",
+			"icon": "liqueur"
+		},
+		{
+			"id": "peach-schnapps",
+			"name": "Peach Schnapps",
+			"category": "liqueur",
+			"color": "#F8A96B",
+			"icon": "liqueur"
+		},
+		{
+			"id": "maraschino",
+			"name": "Maraschino",
+			"category": "liqueur",
+			"color": "#E8ECF0",
+			"icon": "liqueur"
+		},
+		{
+			"id": "green-chartreuse",
+			"name": "Green Chartreuse",
+			"category": "liqueur",
+			"color": "#6EBE45",
+			"icon": "liqueur"
+		},
+		{
+			"id": "creme-de-violette",
+			"name": "Crème de Violette",
+			"category": "liqueur",
+			"color": "#7D5BA6",
+			"icon": "liqueur"
+		},
+		{
+			"id": "amaro-nonino",
+			"name": "Amaro Nonino",
+			"category": "liqueur",
+			"color": "#945020",
+			"icon": "liqueur"
+		},
+		{
+			"id": "absinthe",
+			"name": "Absinthe",
+			"category": "liqueur",
+			"color": "#91D168",
+			"icon": "liqueur"
+		},
+		{
+			"id": "creme-de-cassis",
+			"name": "Crème de Cassis",
+			"category": "liqueur",
+			"color": "#5E1535",
+			"icon": "liqueur"
+		},
+		{
+			"id": "blackberry-liqueur",
+			"name": "Blackberry Liqueur",
+			"category": "liqueur",
+			"color": "#4A183B",
+			"icon": "liqueur"
+		},
+		{
+			"id": "limoncello",
+			"name": "Limoncello",
+			"category": "liqueur",
+			"color": "#FFE042",
+			"icon": "liqueur"
+		},
+		{
+			"id": "soda-water",
+			"name": "Soda Water",
+			"category": "mixer",
+			"color": "#D9F1F9",
+			"icon": "mixer"
+		},
+		{
+			"id": "tonic-water",
+			"name": "Tonic Water",
+			"category": "mixer",
+			"color": "#E5F5FC",
+			"icon": "mixer"
+		},
+		{
+			"id": "ginger-beer",
+			"name": "Ginger Beer",
+			"category": "mixer",
+			"color": "#E1BB79",
+			"icon": "mixer"
+		},
+		{ "id": "cola", "name": "Cola", "category": "mixer", "color": "#381D13", "icon": "mixer" },
+		{
+			"id": "simple-syrup",
+			"name": "Simple Syrup",
+			"category": "syrup",
+			"color": "#F3F2E8",
+			"icon": "syrup"
+		},
+		{ "id": "sugar", "name": "Sugar", "category": "syrup", "color": "#F7F5EE", "icon": "syrup" },
+		{
+			"id": "orgeat-syrup",
+			"name": "Orgeat Syrup",
+			"category": "syrup",
+			"color": "#EDE4CE",
+			"icon": "syrup"
+		},
+		{
+			"id": "grenadine",
+			"name": "Grenadine",
+			"category": "syrup",
+			"color": "#CE2438",
+			"icon": "syrup"
+		},
+		{
+			"id": "honey-ginger-syrup",
+			"name": "Honey Ginger Syrup",
+			"category": "syrup",
+			"color": "#DF9A36",
+			"icon": "syrup"
+		},
+		{
+			"id": "coconut-cream",
+			"name": "Coconut Cream",
+			"category": "syrup",
+			"color": "#F7F2E7",
+			"icon": "syrup"
+		},
+		{
+			"id": "espresso",
+			"name": "Espresso",
+			"category": "mixer",
+			"color": "#2B1810",
+			"icon": "mixer"
+		},
+		{
+			"id": "vanilla-syrup",
+			"name": "Vanilla Syrup",
+			"category": "syrup",
+			"color": "#EDD6A4",
+			"icon": "syrup"
+		},
+		{
+			"id": "raspberry-syrup",
+			"name": "Raspberry Syrup",
+			"category": "syrup",
+			"color": "#C9244D",
+			"icon": "syrup"
+		},
+		{
+			"id": "lime-juice",
+			"name": "Lime Juice",
+			"category": "juice",
+			"color": "#B6E25B",
+			"icon": "juice"
+		},
+		{
+			"id": "lemon-juice",
+			"name": "Lemon Juice",
+			"category": "juice",
+			"color": "#F5E25E",
+			"icon": "juice"
+		},
+		{
+			"id": "orange-juice",
+			"name": "Orange Juice",
+			"category": "juice",
+			"color": "#F59C24",
+			"icon": "juice"
+		},
+		{
+			"id": "grapefruit-juice",
+			"name": "Grapefruit Juice",
+			"category": "juice",
+			"color": "#F28B82",
+			"icon": "juice"
+		},
+		{
+			"id": "pineapple-juice",
+			"name": "Pineapple Juice",
+			"category": "juice",
+			"color": "#F4D046",
+			"icon": "juice"
+		},
+		{
+			"id": "cranberry-juice",
+			"name": "Cranberry Juice",
+			"category": "juice",
+			"color": "#B71C3B",
+			"icon": "juice"
+		},
+		{
+			"id": "tomato-juice",
+			"name": "Tomato Juice",
+			"category": "juice",
+			"color": "#D32F2F",
+			"icon": "juice"
+		},
+		{
+			"id": "peach-puree",
+			"name": "Peach Purée",
+			"category": "juice",
+			"color": "#F6AD7B",
+			"icon": "juice"
+		},
+		{
+			"id": "strawberry-puree",
+			"name": "Strawberry Purée",
+			"category": "juice",
+			"color": "#D8334A",
+			"icon": "juice"
+		},
+		{
+			"id": "passion-fruit-puree",
+			"name": "Passion Fruit Purée",
+			"category": "juice",
+			"color": "#ECA42B",
+			"icon": "juice"
+		},
+		{
+			"id": "mint",
+			"name": "Fresh Mint",
+			"category": "garnish",
+			"color": "#389E53",
+			"icon": "garnish"
+		},
+		{
+			"id": "fresh-lime",
+			"name": "Fresh Lime",
+			"category": "garnish",
+			"color": "#6BBF3B",
+			"icon": "garnish"
+		},
+		{
+			"id": "olive",
+			"name": "Green Olive",
+			"category": "garnish",
+			"color": "#8B9E44",
+			"icon": "garnish"
+		},
+		{
+			"id": "celery",
+			"name": "Celery Stalk",
+			"category": "garnish",
+			"color": "#7AB852",
+			"icon": "garnish"
+		},
+		{
+			"id": "angostura-bitters",
+			"name": "Angostura Bitters",
+			"category": "bitter",
+			"color": "#7A2018",
+			"icon": "bitter"
+		},
+		{
+			"id": "peychauds-bitters",
+			"name": "Peychaud's Bitters",
+			"category": "bitter",
+			"color": "#B82231",
+			"icon": "bitter"
+		},
+		{
+			"id": "worcestershire-sauce",
+			"name": "Worcestershire Sauce",
+			"category": "bitter",
+			"color": "#3C2415",
+			"icon": "bitter"
+		},
+		{
+			"id": "tabasco",
+			"name": "Tabasco",
+			"category": "bitter",
+			"color": "#C92D21",
+			"icon": "bitter"
+		},
+		{
+			"id": "heavy-cream",
+			"name": "Heavy Cream",
+			"category": "mixer",
+			"color": "#FAF6EB",
+			"icon": "mixer"
+		},
+		{
+			"id": "egg-white",
+			"name": "Egg White",
+			"category": "mixer",
+			"color": "#F5EFE0",
+			"icon": "mixer"
+		},
+		{
+			"id": "salt",
+			"name": "Salt Rim",
+			"category": "garnish",
+			"color": "#F4F6F8",
+			"icon": "garnish"
+		}
+	]
+}
