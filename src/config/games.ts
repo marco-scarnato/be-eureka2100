@@ -372,14 +372,6 @@ export const GAME_REGISTRY: readonly GameConfig[] = [
 				sortDirection: 'desc',
 				minScore: 0,
 				maxScore: 100_000
-			},
-			{
-				mode: 'unlimited',
-				label: 'Illimitata',
-				metricUnit: 'points',
-				sortDirection: 'desc',
-				minScore: 0,
-				maxScore: 100_000
 			}
 		]
 	},

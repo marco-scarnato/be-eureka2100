@@ -60,7 +60,7 @@ describe('game registry', () => {
 		expect(getGameModeConfig('survey', 'daily')).toBeDefined();
 		expect(getGameModeConfig('survey', 'unlimited')).toBeDefined();
 		expect(getGameModeConfig('trend-predictor', 'daily')).toBeDefined();
-		expect(getGameModeConfig('trend-predictor', 'unlimited')).toBeDefined();
+		expect(getGameModeConfig('trend-predictor', 'unlimited')).toBeUndefined();
 		expect(getGameModeConfig('daily-quiz', 'daily')).toBeDefined();
 		expect(getGameModeConfig('daily-quiz', 'unlimited')).toBeUndefined();
 
