@@ -18,6 +18,8 @@
 		"db:migrate": "tsx src/db/migrate.ts",
 		"db:push": "drizzle-kit push",
 		"db:seed-content": "tsx src/scripts/seedGameContent.ts",
+		"db:seed-gamification": "tsx src/scripts/seedGamification.ts",
+		"db:backfill-gamification": "tsx src/scripts/backfillGamification.ts",
 		"admin:bootstrap": "tsx src/scripts/bootstrapAdmin.ts"
 	},
 	"dependencies": {

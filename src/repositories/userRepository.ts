@@ -12,6 +12,9 @@ export interface UserProfile {
 	role: UserRole;
 	emailVerified: boolean;
 	image: string | null;
+	avatarId: string | null;
+	profilePublic: boolean;
+	pinnedAchievementIds: string[];
 	privacyAccepted: boolean;
 	privacyAcceptedAt: string | null;
 	privacyVersion: string | null;
@@ -33,6 +36,9 @@ export interface UpdateUserPreferencesInput {
 	marketingOptIn?: boolean;
 	privacyAccepted?: true;
 	privacyVersion?: string;
+	avatarId?: string | null;
+	profilePublic?: boolean;
+	pinnedAchievementIds?: string[];
 }
 
 export interface UserRepository {
@@ -62,6 +68,9 @@ export function toUserProfile(row: typeof users.$inferSelect): UserProfile {
 		role: normalizeUserRole(row.role),
 		emailVerified: row.emailVerified,
 		image: row.image ?? null,
+		avatarId: row.avatarId ?? null,
+		profilePublic: row.profilePublic ?? true,
+		pinnedAchievementIds: Array.isArray(row.pinnedAchievementIds) ? row.pinnedAchievementIds : [],
 		privacyAccepted: row.privacyAccepted,
 		privacyAcceptedAt: row.privacyAcceptedAt ? row.privacyAcceptedAt.toISOString() : null,
 		privacyVersion: row.privacyVersion ?? null,
@@ -135,6 +144,15 @@ export function createUserRepository(dbProvider: () => AppDatabase = getDb): Use
 				setPatch.privacyAccepted = true;
 				setPatch.privacyAcceptedAt = now;
 				setPatch.privacyVersion = input.privacyVersion ?? CURRENT_PRIVACY_POLICY_VERSION;
+			}
+			if (input.avatarId !== undefined) {
+				setPatch.avatarId = input.avatarId;
+			}
+			if (input.profilePublic !== undefined) {
+				setPatch.profilePublic = input.profilePublic;
+			}
+			if (input.pinnedAchievementIds !== undefined) {
+				setPatch.pinnedAchievementIds = input.pinnedAchievementIds;
 			}
 
 			const [updated] = await db

@@ -57,6 +57,13 @@
       "when": 1798449478441,
       "tag": "0007_add_cocktails_it_en",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1798454847540,
+      "tag": "0008_conscious_red_hulk",
+      "breakpoints": true
     }
   ]
 }

@@ -23,12 +23,18 @@ import {
 	gameStatsRepository,
 	type GameStatsRepository
 } from './repositories/gameStatsRepository.js';
+import {
+	gamificationRepository,
+	type GamificationRepository
+} from './repositories/gamificationRepository.js';
+import { leaderboardRepository } from './repositories/leaderboardRepository.js';
 import { surveyRepository, type SurveyRepository } from './repositories/surveyRepository.js';
 import { userRepository, type UserRepository } from './repositories/userRepository.js';
 import { createAdminRouter } from './routes/admin.js';
 import { createDailyRouter } from './routes/daily.js';
 import { createGameDataRouter } from './routes/gameData.js';
 import { createGamesRouter } from './routes/games.js';
+import { createGamificationRouter, createProfilesRouter } from './routes/gamification.js';
 import { createHealthRouter } from './routes/health.js';
 import { createInternalRouter } from './routes/internal.js';
 import { createLeaderboardsRouter, createScoresRouter } from './routes/leaderboards.js';
@@ -40,7 +46,14 @@ import {
 	gameContentService as defaultGameContentService,
 	type GameContentService
 } from './services/gameContentService.js';
-import { leaderboardService, type LeaderboardService } from './services/leaderboardService.js';
+import {
+	createGamificationService,
+	type GamificationService
+} from './services/gamificationService.js';
+import {
+	createLeaderboardService,
+	type LeaderboardService
+} from './services/leaderboardService.js';
 import { userService, type UserService } from './services/userService.js';
 
 export interface AppDependencies {
@@ -58,10 +71,12 @@ export interface AppDependencies {
 	gameStatsRepository?: GameStatsRepository;
 	dailyChallengeRepository?: DailyChallengeRepository;
 	surveyRepository?: SurveyRepository;
+	gamificationRepository?: GamificationRepository;
 	userService?: UserService;
 	adminService?: AdminService;
 	leaderboardService?: LeaderboardService;
 	gameContentService?: GameContentService;
+	gamificationService?: GamificationService;
 }
 
 export function createApp(deps: AppDependencies = {}): Hono {
@@ -91,8 +106,11 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	const resolvedGameStatsRepo = deps.gameStatsRepository ?? gameStatsRepository;
 	const resolvedDailyChallengeRepo = deps.dailyChallengeRepository ?? dailyChallengeRepository;
 	const resolvedSurveyRepo = deps.surveyRepository ?? surveyRepository;
+	const resolvedGamificationRepo = deps.gamificationRepository ?? gamificationRepository;
 	const resolvedUserService = deps.userService ?? userService;
 	const resolvedGameContentService = deps.gameContentService ?? defaultGameContentService;
+	const resolvedGamificationService =
+		deps.gamificationService ?? createGamificationService({ repo: resolvedGamificationRepo });
 	const resolvedUnsubscribeSecret =
 		deps.unsubscribeSecret ?? env?.BETTER_AUTH_SECRET ?? 'dev-unsubscribe-secret-fallback';
 	const resolvedAdminService =
@@ -172,6 +190,25 @@ export function createApp(deps: AppDependencies = {}): Hono {
 		'/api/v1/users',
 		createUsersRouter({
 			userService: resolvedUserService,
+			gamificationService: resolvedGamificationService,
+			optionalAuth,
+			requireAuth
+		})
+	);
+
+	app.route(
+		'/api/v1/gamification',
+		createGamificationRouter({
+			gamificationService: resolvedGamificationService,
+			optionalAuth,
+			requireAuth
+		})
+	);
+
+	app.route(
+		'/api/v1/profiles',
+		createProfilesRouter({
+			gamificationService: resolvedGamificationService,
 			optionalAuth,
 			requireAuth
 		})
@@ -183,6 +220,7 @@ export function createApp(deps: AppDependencies = {}): Hono {
 			userService: resolvedUserService,
 			adminService: resolvedAdminService,
 			gameContentService: resolvedGameContentService,
+			gamificationService: resolvedGamificationService,
 			requireAdmin,
 			requireSuperAdmin
 		})
@@ -205,7 +243,9 @@ export function createApp(deps: AppDependencies = {}): Hono {
 	);
 
 	const leaderboardDeps = {
-		leaderboardService: deps.leaderboardService ?? leaderboardService,
+		leaderboardService:
+			deps.leaderboardService ??
+			createLeaderboardService(leaderboardRepository, resolvedGamificationService),
 		optionalAuth,
 		requireAuth
 	};

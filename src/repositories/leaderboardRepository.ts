@@ -18,6 +18,7 @@ export interface StoredLeaderboardEntry {
 export interface RankedLeaderboardRow {
 	userId: string;
 	nickname: string;
+	avatarId?: string | null;
 	score: number;
 	achievedAt: Date;
 }
@@ -25,6 +26,7 @@ export interface RankedLeaderboardRow {
 export interface UserRankEntry {
 	entry: StoredLeaderboardEntry;
 	nickname: string;
+	avatarId?: string | null;
 	rank: number;
 }
 
@@ -125,6 +127,7 @@ export function createLeaderboardRepository(
 				.select({
 					userId: leaderboardEntries.userId,
 					nickname: users.nickname,
+					avatarId: users.avatarId,
 					score: leaderboardEntries.score,
 					achievedAt: leaderboardEntries.achievedAt
 				})
@@ -154,7 +157,8 @@ export function createLeaderboardRepository(
 			const [mine] = await db
 				.select({
 					entry: leaderboardEntries,
-					nickname: users.nickname
+					nickname: users.nickname,
+					avatarId: users.avatarId
 				})
 				.from(leaderboardEntries)
 				.innerJoin(users, eq(leaderboardEntries.userId, users.id))
@@ -195,6 +199,7 @@ export function createLeaderboardRepository(
 			return {
 				entry: mine.entry,
 				nickname: mine.nickname,
+				avatarId: mine.avatarId ?? null,
 				rank: (ahead?.count ?? 0) + 1
 			};
 		}

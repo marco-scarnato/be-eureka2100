@@ -345,3 +345,52 @@ Errori:
 ### `GET /api/v1/survey/stats/:questionId` (Pubblica) & `GET /api/v1/survey/export` (Solo Admin)
 
 - Restituiscono i bucket aggregati e le percentuali calcolate dai voti reali raccolti.
+
+---
+
+## 7. Gamification, Profilo Ricco & Avatar (`/api/v1/gamification/*`, `/api/v1/profiles/*`)
+
+### `PATCH /api/v1/users/me` (estensione gamification)
+
+Accetta anche:
+
+- `avatarId`: `string | null` — slug avatar selezionato (validato su DB: deve essere attivo e sbloccato; **403 `AVATAR_LOCKED`** se raro non sbloccato).
+- `profilePublic`: `boolean` — abilita/disabilita la visibilità del profilo pubblico `/api/v1/profiles/:nickname`.
+- `pinnedAchievementIds`: `string[]` (max 3 UUID) — trofei sbloccati fissati in bacheca.
+
+### `POST /api/v1/scores` (estensione additiva)
+
+La risposta include opzionalmente `gamification: { streaks, todayDaily, unlockedAchievements, unlockedAvatars }` aggiornata lato server (`Europe/Rome`).
+
+### `GET /api/v1/leaderboards/:gameId/:mode` (estensione additiva)
+
+Ogni entry in `top[]` e la riga `me` includono `avatarId: string | null`.
+
+### `GET /api/v1/gamification/catalog` (Pubblica)
+
+Restituisce il catalogo degli avatar attivi (`avatars[]`) e degli obiettivi/trofei attivi (`achievements[]`, con titolo/descrizione mascherati se `isSecret = true`).
+
+### `GET /api/v1/gamification/me` (Autenticata, `no-store`)
+
+Restituisce il profilo gamification completo dell'utente corrente (con backfill retroattivo automatico al primo accesso se `retroactive_synced_at` è nullo): `user`, `rank`, `stats`, `streaks`, `todayDaily`, `pinnedAchievementIds`, `achievements` (con progresso `progressCurrent/progressTarget/progressPct`), `avatars` (con flag `unlocked`), `records`.
+
+### `POST /api/v1/gamification/matches` (Autenticata)
+
+Registra il completamento di una partita anche senza punteggio valido in classifica (es. Wordle persa, 0 pt; esclude gli abbandoni):
+`{ "gameId": "wordle", "mode": "daily", "outcome": "lost", "score": 0, "isDaily": true }` -> restituisce `GamificationDelta`.
+
+### `GET /api/v1/profiles/:nickname` (Opzionalmente Autenticata, `no-store`)
+
+Restituisce il profilo pubblico condivisibile per nickname (case-insensitive, **senza** email o campi GDPR). Restituisce `404 PROFILE_NOT_FOUND` se l'utente non esiste o ha `profilePublic = false` (tranne al proprietario autenticato).
+
+### Endpoints Admin Gamification (`/api/v1/admin/*`)
+
+- `GET /api/v1/admin/gamification/overview` — KPI streak, sblocchi totali/7gg/30gg, unlock rate per trofeo, adozione avatar.
+- `GET /api/v1/admin/gamification/achievements` — Lista completa trofei con conteggio e % di sblocco.
+- `POST /api/v1/admin/gamification/achievements` — Crea nuovo trofeo.
+- `PATCH /api/v1/admin/gamification/achievements/:id` — Aggiorna soglia, punti, tier, testi IT/EN, `isActive`, `isSecret`, `rewardAvatarId`.
+- `DELETE /api/v1/admin/gamification/achievements/:id` — Elimina trofeo.
+- `GET /api/v1/admin/gamification/avatars` & `PATCH /api/v1/admin/gamification/avatars/:slug` — Gestione metadati avatar, `unlockAchievementSlug`, `isActive`, `sortOrder`.
+- `POST /api/v1/admin/gamification/backfill` — Backfill retroattivo su tutti gli utenti.
+- `POST /api/v1/admin/users/:id/achievements` (`{ achievementId }`), `DELETE /api/v1/admin/users/:id/achievements/:achievementId`, `POST /api/v1/admin/users/:id/streaks/reset` — Moderazione e assegnazione manuale (audit logged).
+- `GET /api/v1/admin/users/:id` — Arricchito opzionalmente con `gamification: { streaks, unlockedAchievements }`.

@@ -4,12 +4,14 @@ import {
 	type MetricUnit,
 	type SortDirection
 } from '../config/games.js';
+import { isDailyGameId } from '../lib/dailyClock.js';
 import { AppError } from '../lib/errors.js';
 import { computeTopPercent, formatTopPercentLabel } from '../lib/ranking.js';
 import {
 	leaderboardRepository as defaultLeaderboardRepository,
 	type LeaderboardRepository
 } from '../repositories/leaderboardRepository.js';
+import type { GamificationDelta, GamificationService } from './gamificationService.js';
 
 export interface SubmitScoreInput {
 	gameId: string;
@@ -31,11 +33,13 @@ export interface SubmitScoreResult {
 	topPercentLabel: string;
 	inTopTen: boolean;
 	achievedAt: string;
+	gamification?: GamificationDelta;
 }
 
 export interface LeaderboardTopEntry {
 	rank: number;
 	nickname: string;
+	avatarId: string | null;
 	score: number;
 	achievedAt: string;
 	isCurrentUser: boolean;
@@ -44,6 +48,7 @@ export interface LeaderboardTopEntry {
 export interface LeaderboardMeRow {
 	rank: number;
 	nickname: string;
+	avatarId: string | null;
 	score: number;
 	topPercent: number;
 	topPercentLabel: string;
@@ -85,7 +90,8 @@ function requireValidGameMode(gameId: string, mode: string) {
 }
 
 export function createLeaderboardService(
-	repo: LeaderboardRepository = defaultLeaderboardRepository
+	repo: LeaderboardRepository = defaultLeaderboardRepository,
+	gamificationSvc?: GamificationService
 ): LeaderboardService {
 	return {
 		async submitScore(userId: string, input: SubmitScoreInput): Promise<SubmitScoreResult> {
@@ -116,6 +122,21 @@ export function createLeaderboardService(
 			const resolvedTotal = Math.max(totalPlayers, 1);
 			const topPercent = computeTopPercent(rank, resolvedTotal);
 
+			let gamification: GamificationDelta | undefined;
+			if (gamificationSvc) {
+				try {
+					gamification = await gamificationSvc.recordMatchCompletion(userId, {
+						gameId: input.gameId,
+						mode: input.mode,
+						outcome: 'completed',
+						score: input.score,
+						isDaily: input.mode === 'daily' && isDailyGameId(input.gameId)
+					});
+				} catch (err) {
+					console.error('[be-eureka2100] Gamification evaluation failed after submitScore:', err);
+				}
+			}
+
 			return {
 				gameId: input.gameId,
 				mode: input.mode,
@@ -128,7 +149,8 @@ export function createLeaderboardService(
 				topPercent,
 				topPercentLabel: formatTopPercentLabel(topPercent),
 				inTopTen: rank <= 10,
-				achievedAt: entry.achievedAt.toISOString()
+				achievedAt: entry.achievedAt.toISOString(),
+				...(gamification ? { gamification } : {})
 			};
 		},
 
@@ -150,6 +172,7 @@ export function createLeaderboardService(
 			const top: LeaderboardTopEntry[] = topRows.map((row, index) => ({
 				rank: index + 1,
 				nickname: row.nickname,
+				avatarId: row.avatarId ?? null,
 				score: row.score,
 				achievedAt: row.achievedAt.toISOString(),
 				isCurrentUser: currentUserId ? row.userId === currentUserId : false
@@ -161,6 +184,7 @@ export function createLeaderboardService(
 				me = {
 					rank: userRank.rank,
 					nickname: userRank.nickname,
+					avatarId: userRank.avatarId ?? null,
 					score: userRank.entry.score,
 					topPercent,
 					topPercentLabel: formatTopPercentLabel(topPercent),

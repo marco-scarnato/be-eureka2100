@@ -12,6 +12,9 @@ export interface UpdateProfileInput {
 	nickname?: string;
 	marketingOptIn?: boolean;
 	privacyAccepted?: true;
+	avatarId?: string | null;
+	profilePublic?: boolean;
+	pinnedAchievementIds?: string[];
 }
 
 export interface NicknameAvailability {
@@ -62,11 +65,22 @@ export function createUserService(repo: UserRepository = defaultUserRepository):
 				latest = await this.updateNickname(userId, input.nickname);
 			}
 
-			if (input.marketingOptIn !== undefined || input.privacyAccepted === true) {
+			if (
+				input.marketingOptIn !== undefined ||
+				input.privacyAccepted === true ||
+				input.avatarId !== undefined ||
+				input.profilePublic !== undefined ||
+				input.pinnedAchievementIds !== undefined
+			) {
 				const prefInput = {
 					...(input.marketingOptIn !== undefined ? { marketingOptIn: input.marketingOptIn } : {}),
 					...(input.privacyAccepted === true
 						? { privacyAccepted: true as const, privacyVersion: CURRENT_PRIVACY_POLICY_VERSION }
+						: {}),
+					...(input.avatarId !== undefined ? { avatarId: input.avatarId } : {}),
+					...(input.profilePublic !== undefined ? { profilePublic: input.profilePublic } : {}),
+					...(input.pinnedAchievementIds !== undefined
+						? { pinnedAchievementIds: input.pinnedAchievementIds }
 						: {})
 				};
 				latest = await repo.updatePreferences(userId, prefInput);

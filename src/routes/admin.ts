@@ -3,6 +3,11 @@ import { z } from 'zod';
 import { USER_ROLES, type UserRole } from '../db/schema.js';
 import { formatMarketingContactsCsv } from '../lib/csv.js';
 import { AppError } from '../lib/errors.js';
+import {
+	ACHIEVEMENT_CATEGORIES,
+	ACHIEVEMENT_RULE_TYPES,
+	ACHIEVEMENT_TIERS
+} from '../lib/gamificationRules.js';
 import { nicknameSchema, parseJsonBody } from '../lib/validation.js';
 import { getRequiredAdminActor, type AuthMiddlewareEnv } from '../middleware/auth.js';
 import type { AdminService } from '../services/adminService.js';
@@ -10,12 +15,17 @@ import {
 	gameContentService as defaultGameContentService,
 	type GameContentService
 } from '../services/gameContentService.js';
+import {
+	gamificationService as defaultGamificationService,
+	type GamificationService
+} from '../services/gamificationService.js';
 import type { UserService } from '../services/userService.js';
 
 export interface AdminRouteDeps {
 	userService: UserService;
 	adminService: AdminService;
 	gameContentService?: GameContentService;
+	gamificationService?: GamificationService;
 	requireAdmin: MiddlewareHandler<AuthMiddlewareEnv>;
 	requireSuperAdmin: MiddlewareHandler<AuthMiddlewareEnv>;
 }
@@ -88,6 +98,69 @@ const toggleContentActiveSchema = z.object({
 	gameId: z.string().trim().min(1).optional()
 });
 
+const createAchievementSchema = z.object({
+	slug: z
+		.string()
+		.trim()
+		.min(2)
+		.max(80)
+		.regex(/^[a-z0-9-]+$/, 'Lo slug può contenere solo lettere minuscole, numeri e trattini'),
+	category: z.enum(ACHIEVEMENT_CATEGORIES),
+	tier: z.enum(ACHIEVEMENT_TIERS).default('bronze'),
+	points: z.number().int().min(0).max(5000).default(10),
+	gameId: z.string().trim().min(1).nullable().default(null),
+	mode: z.string().trim().min(1).nullable().default(null),
+	ruleType: z.enum(ACHIEVEMENT_RULE_TYPES),
+	threshold: z.number().finite().min(1).default(1),
+	titleIt: z.string().trim().min(2).max(120),
+	titleEn: z.string().trim().min(2).max(120),
+	descriptionIt: z.string().trim().min(2).max(400),
+	descriptionEn: z.string().trim().min(2).max(400),
+	iconKey: z.string().trim().min(1).max(40).default('trophy'),
+	rewardAvatarId: z.string().trim().min(1).max(64).nullable().default(null),
+	isSecret: z.boolean().default(false),
+	isActive: z.boolean().default(true),
+	sortOrder: z.number().int().min(0).max(100_000).default(100)
+});
+
+const updateAchievementSchema = z.object({
+	category: z.enum(ACHIEVEMENT_CATEGORIES).optional(),
+	tier: z.enum(ACHIEVEMENT_TIERS).optional(),
+	points: z.number().int().min(0).max(5000).optional(),
+	gameId: z.string().trim().min(1).nullable().optional(),
+	mode: z.string().trim().min(1).nullable().optional(),
+	ruleType: z.enum(ACHIEVEMENT_RULE_TYPES).optional(),
+	threshold: z.number().finite().min(1).optional(),
+	titleIt: z.string().trim().min(2).max(120).optional(),
+	titleEn: z.string().trim().min(2).max(120).optional(),
+	descriptionIt: z.string().trim().min(2).max(400).optional(),
+	descriptionEn: z.string().trim().min(2).max(400).optional(),
+	iconKey: z.string().trim().min(1).max(40).optional(),
+	rewardAvatarId: z.string().trim().min(1).max(64).nullable().optional(),
+	isSecret: z.boolean().optional(),
+	isActive: z.boolean().optional(),
+	sortOrder: z.number().int().min(0).max(100_000).optional()
+});
+
+const updateAvatarSchema = z.object({
+	nameIt: z.string().trim().min(2).max(80).optional(),
+	nameEn: z.string().trim().min(2).max(80).optional(),
+	stereotypeIt: z.string().trim().min(2).max(200).optional(),
+	stereotypeEn: z.string().trim().min(2).max(200).optional(),
+	accentColor: z
+		.string()
+		.trim()
+		.regex(/^#[0-9a-fA-F]{6}$/, 'Colore esadecimale non valido')
+		.optional(),
+	unlockAchievementSlug: z.string().trim().min(1).max(80).nullable().optional(),
+	isActive: z.boolean().optional(),
+	sortOrder: z.number().int().min(0).max(100_000).optional()
+});
+
+const grantAchievementSchema = z.object({
+	achievementId: z.string().trim().uuid('ID trofeo non valido')
+});
+
 function resolvePublicBaseUrl(requestUrl: string): string {
 	try {
 		return new URL(requestUrl).origin;
@@ -148,10 +221,106 @@ export function createAdminRouter(deps: AdminRouteDeps): Hono<AuthMiddlewareEnv>
 		});
 	});
 
+	const gamificationSvc = deps.gamificationService ?? defaultGamificationService;
+
 	router.get('/users/:id', deps.requireAdmin, async (c) => {
-		const detail = await deps.adminService.getUserDetail(c.req.param('id'));
+		const userId = c.req.param('id');
+		const detail = await deps.adminService.getUserDetail(userId);
+		let gamification: {
+			streaks: unknown;
+			unlockedAchievements: unknown[];
+		} | null;
+		try {
+			gamification = await gamificationSvc.getAdminUserGamification(userId);
+		} catch {
+			gamification = null;
+		}
 		c.header('Cache-Control', 'no-store');
-		return c.json(detail);
+		return c.json({
+			...detail,
+			...(gamification ? { gamification } : {})
+		});
+	});
+
+	router.post('/users/:id/achievements', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const payload = await parseJsonBody(c, grantAchievementSchema);
+		await gamificationSvc.grantAchievementToUser(actor, c.req.param('id'), payload.achievementId);
+		return c.json({ granted: true }, 201);
+	});
+
+	router.delete('/users/:id/achievements/:achievementId', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		await gamificationSvc.revokeAchievementFromUser(
+			actor,
+			c.req.param('id'),
+			c.req.param('achievementId')
+		);
+		return c.json({ revoked: true });
+	});
+
+	router.post('/users/:id/streaks/reset', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const streaks = await gamificationSvc.resetUserStreaks(actor, c.req.param('id'));
+		return c.json({ streaks });
+	});
+
+	// --- Gamification Management ---
+	router.get('/gamification/overview', deps.requireAdmin, async (c) => {
+		const overview = await gamificationSvc.getAdminOverview();
+		c.header('Cache-Control', 'no-store');
+		return c.json(overview);
+	});
+
+	router.get('/gamification/achievements', deps.requireAdmin, async (c) => {
+		const achievements = await gamificationSvc.listAdminAchievements();
+		c.header('Cache-Control', 'no-store');
+		return c.json({ achievements });
+	});
+
+	router.post('/gamification/achievements', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const payload = await parseJsonBody(c, createAchievementSchema);
+		const achievement = await gamificationSvc.createAchievement(actor, payload);
+		return c.json({ achievement }, 201);
+	});
+
+	router.patch('/gamification/achievements/:id', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const payload = await parseJsonBody(c, updateAchievementSchema);
+		const patch = Object.fromEntries(
+			Object.entries(payload).filter(([, value]) => value !== undefined)
+		);
+		const achievement = await gamificationSvc.updateAchievement(actor, c.req.param('id'), patch);
+		return c.json({ achievement });
+	});
+
+	router.delete('/gamification/achievements/:id', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		await gamificationSvc.deleteAchievement(actor, c.req.param('id'));
+		return c.json({ deleted: true });
+	});
+
+	router.get('/gamification/avatars', deps.requireAdmin, async (c) => {
+		const avatars = await gamificationSvc.listAdminAvatars();
+		c.header('Cache-Control', 'no-store');
+		return c.json({ avatars });
+	});
+
+	router.patch('/gamification/avatars/:slug', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const payload = await parseJsonBody(c, updateAvatarSchema);
+		const patch = Object.fromEntries(
+			Object.entries(payload).filter(([, value]) => value !== undefined)
+		);
+		const avatar = await gamificationSvc.updateAvatar(actor, c.req.param('slug'), patch);
+		return c.json({ avatar });
+	});
+
+	router.post('/gamification/backfill', deps.requireAdmin, async (c) => {
+		const actor = getRequiredAdminActor(c);
+		const result = await gamificationSvc.backfillAllUsers();
+		return c.json({ ...result, triggeredBy: actor.email });
 	});
 
 	router.delete('/users/:id', deps.requireAdmin, async (c) => {
