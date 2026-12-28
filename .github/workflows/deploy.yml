@@ -4,9 +4,11 @@ on:
   push:
     branches:
       - main
+      - pre-prod
   pull_request:
     branches:
       - main
+      - pre-prod
 
 concurrency:
   group: vercel-deploy-${{ github.ref }}
@@ -39,6 +41,55 @@ jobs:
 
       - name: Build application
         run: npm run build
+
+  deploy-preprod:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/pre-prod'
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Vercel CLI
+        run: npm install --global vercel@latest
+
+      - name: Pull Vercel preview environment
+        run: vercel pull --yes --environment=preview --git-branch=pre-prod --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Run Drizzle database migrations (pre-prod)
+        run: |
+          if [ -f .vercel/.env.preview.local ]; then
+            set -a
+            . ./.vercel/.env.preview.local
+            set +a
+          fi
+          if [ -n "${DATABASE_URL:-}" ] || [ -n "${DATABASE_URL_POOLED:-}" ]; then
+            npm run db:migrate
+            npm run db:seed-gamification
+          else
+            echo "DATABASE_URL not found in pulled Vercel preview env, skipping migrations."
+          fi
+
+      - name: Build Vercel preview project
+        run: vercel build --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Deploy preview artifact and alias preprod domain
+        run: |
+          DEPLOY_URL=$(vercel deploy --prebuilt --token=${{ secrets.VERCEL_TOKEN }} | grep -Eo 'https://[^[:space:]]+\.vercel\.app' | tail -n 1)
+          echo "Preview URL: $DEPLOY_URL"
+          vercel alias set "$DEPLOY_URL" api-preprod.console-eureka-2100.com --token=${{ secrets.VERCEL_TOKEN }}
 
   deploy:
     needs: verify

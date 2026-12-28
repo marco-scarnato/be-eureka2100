@@ -55,4 +55,20 @@ Comandi Drizzle:
    - `VERCEL_TOKEN`
    - `VERCEL_ORG_ID`
    - `VERCEL_PROJECT_ID`
-     Ogni push su `main` eseguirà `lint`, `typecheck`, `test`, `build`, `vercel pull`, migrazioni Drizzle verso Neon e `vercel deploy --prebuilt --prod`.
+   - Ogni push su `main` eseguirà `lint`, `typecheck`, `test`, `build`, `vercel pull --environment=production`, migrazioni Drizzle + `db:seed-gamification` verso Neon `eureka2100-db` e `vercel deploy --prebuilt --prod`.
+
+## Ambiente di Pre-Prod (`pre-prod`)
+
+Il backend replica il flusso di pre-prod del frontend usando il branch `pre-prod` e risorse Vercel/Neon completamente isolate dalla produzione:
+
+- **Dominio custom**: `https://api-preprod.console-eureka-2100.com` (collegato al branch `pre-prod` su Vercel per evitare il blocco SSO Protection dei domini `*.vercel.app` nelle chiamate browser dal frontend `https://preprod.console-eureka-2100.com`).
+- **Database Neon separato**: `eureka2100-db-preprod` (regione `fra1`), collegato esclusivamente all'environment Vercel **Preview** (`eureka2100-db` è ristretto a **Production**).
+- **Environment Variables Preview su Vercel**:
+  - `APP_ENV=production` (necessario per cookie Better Auth `SameSite=None; Secure` cross-origin su HTTPS)
+  - `BETTER_AUTH_URL=https://api-preprod.console-eureka-2100.com`
+  - `BETTER_AUTH_SECRET=<segreto dedicato preview, distinto da produzione>`
+  - `FRONTEND_URL=https://preprod.console-eureka-2100.com`
+  - `CORS_ORIGINS=["https://preprod.console-eureka-2100.com","http://localhost:5173","http://localhost:5174"]`
+  - `EMAIL_FROM`, `RESEND_API_KEY`, `CRON_SECRET` (condivisi tra Production e Preview)
+- **Pipeline CI/CD (`deploy-preprod` in `.github/workflows/deploy.yml`)**: ogni push su `pre-prod` esegue `verify` (`lint`, `typecheck`, `test`, `build`), `vercel pull --environment=preview --git-branch=pre-prod`, `npm run db:migrate` e `npm run db:seed-gamification` sul DB di pre-prod, `vercel build`, `vercel deploy --prebuilt` e infine `vercel alias set <url> api-preprod.console-eureka-2100.com`.
+- **Seeding iniziale contenuti / admin su pre-prod**: `npm run db:seed-content` è eseguito manualmente in fase di bootstrap del DB preview (ed è idempotente); per creare un account admin di test su pre-prod usare `npm run admin:bootstrap` puntato a `eureka2100-db-preprod`.
