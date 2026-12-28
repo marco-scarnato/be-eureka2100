@@ -454,13 +454,10 @@ export function createGamificationService(
 			throw new AppError(404, 'USER_NOT_FOUND', 'Profilo utente non trovato');
 		}
 
-		let streakRow = await repo.getUserStreak(userId);
-		if (!streakRow?.retroactiveSyncedAt) {
-			await service.syncRetroactiveAchievements(userId);
-			streakRow = await repo.getUserStreak(userId);
-		}
+		const now = nowFn();
+		const todayDateKey = getRomeDateKey(now);
+		const streakRow = await repo.getUserStreak(userId);
 
-		const todayDateKey = getRomeDateKey(nowFn());
 		const [allAchievements, allAvatars, unlockedRows, todayActivity, ctx] = await Promise.all([
 			repo.listAchievements({ onlyActive: true }),
 			repo.listAvatars({ onlyActive: true }),
@@ -470,12 +467,9 @@ export function createGamificationService(
 		]);
 
 		const unlockedMap = new Map(unlockedRows.map((r) => [r.achievementId, r]));
-		const unlockedSlugs = new Set<string>();
-		let totalPoints = 0;
-
-		const achItems: ProfileAchievementItem[] = allAchievements.map((ach) => {
-			const unlockedRow = unlockedMap.get(ach.id);
-			const evalResult = evaluateAchievementRule(
+		const evaluated = allAchievements.map((ach) => ({
+			ach,
+			evalResult: evaluateAchievementRule(
 				{
 					ruleType: ach.ruleType,
 					gameId: ach.gameId,
@@ -483,7 +477,57 @@ export function createGamificationService(
 					threshold: ach.threshold
 				},
 				ctx
+			)
+		}));
+
+		// Self-heal any eligible non-manual achievements (e.g., if retroactiveSyncedAt was stamped
+		// when the catalog was empty or before new achievements were seeded/created in CRM).
+		let hadConcurrentConflict = false;
+		for (const { ach, evalResult } of evaluated) {
+			if (unlockedMap.has(ach.id) || ach.ruleType === 'manual' || !evalResult.unlocked) {
+				continue;
+			}
+			const unlockedAt = findRetroactiveUnlockDate(
+				{
+					ruleType: ach.ruleType,
+					gameId: ach.gameId,
+					mode: ach.mode,
+					threshold: ach.threshold
+				},
+				ctx,
+				now
 			);
+			const inserted = await repo.insertUserAchievement({
+				userId,
+				achievementId: ach.id,
+				unlockedAt,
+				progressSnapshot: evalResult.currentValue
+			});
+			if (inserted) {
+				unlockedMap.set(ach.id, inserted);
+			} else {
+				hadConcurrentConflict = true;
+			}
+		}
+
+		if (hadConcurrentConflict) {
+			const refreshedRows = await repo.getUserAchievements(userId);
+			for (const row of refreshedRows) {
+				if (!unlockedMap.has(row.achievementId)) {
+					unlockedMap.set(row.achievementId, row);
+				}
+			}
+		}
+
+		if (!streakRow?.retroactiveSyncedAt && allAchievements.length > 0) {
+			await repo.markRetroactiveSynced(userId, now);
+		}
+
+		const unlockedSlugs = new Set<string>();
+		let totalPoints = 0;
+
+		const achItems: ProfileAchievementItem[] = evaluated.map(({ ach, evalResult }) => {
+			const unlockedRow = unlockedMap.get(ach.id);
 			const isUnlocked = Boolean(unlockedRow);
 			if (isUnlocked) {
 				unlockedSlugs.add(ach.slug);
@@ -696,6 +740,10 @@ export function createGamificationService(
 		},
 
 		async syncRetroactiveAchievements(userId: string): Promise<number> {
+			const allAchievements = await repo.listAchievements({ onlyActive: true });
+			if (allAchievements.length === 0) {
+				return 0;
+			}
 			const now = nowFn();
 			const todayDateKey = getRomeDateKey(now);
 			const streakRow = await repo.getUserStreak(userId);

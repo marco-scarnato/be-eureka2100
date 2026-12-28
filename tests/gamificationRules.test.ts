@@ -156,6 +156,44 @@ describe('gamificationRules pure functions', () => {
 		).toBe(false);
 	});
 
+	it('caps progressPct at 99 until threshold is actually reached', () => {
+		const nearCtx = baseCtx({
+			leaderboardEntries: [
+				{
+					gameId: 'tetromix',
+					mode: 'marathon',
+					score: 9960,
+					attemptsCount: 1,
+					achievedAt: new Date('2026-12-20T10:00:00Z')
+				}
+			]
+		});
+		expect(
+			evaluateAchievementRule(
+				{ ruleType: 'mode_score_gte', gameId: 'tetromix', mode: 'marathon', threshold: 10000 },
+				nearCtx
+			)
+		).toEqual({ unlocked: false, currentValue: 9960, targetValue: 10000, progressPct: 99 });
+
+		const exactCtx = baseCtx({
+			leaderboardEntries: [
+				{
+					gameId: 'tetromix',
+					mode: 'marathon',
+					score: 10000,
+					attemptsCount: 1,
+					achievedAt: new Date('2026-12-20T10:00:00Z')
+				}
+			]
+		});
+		expect(
+			evaluateAchievementRule(
+				{ ruleType: 'mode_score_gte', gameId: 'tetromix', mode: 'marathon', threshold: 10000 },
+				exactCtx
+			)
+		).toEqual({ unlocked: true, currentValue: 10000, targetValue: 10000, progressPct: 100 });
+	});
+
 	it('computes player ranks and progress percentages', () => {
 		expect(computePlayerRank(0).id).toBe('novice');
 		expect(computePlayerRank(100).id).toBe('apprentice');

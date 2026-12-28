@@ -77,7 +77,7 @@ jobs:
           fi
           if [ -n "${DATABASE_URL:-}" ] || [ -n "${DATABASE_URL_POOLED:-}" ]; then
             npm run db:migrate
-            npm run db:seed-gamification
+            npm run db:seed-gamification -- --backfill
           else
             echo "DATABASE_URL not found in pulled Vercel preview env, skipping migrations."
           fi
@@ -126,7 +126,7 @@ jobs:
           fi
           if [ -n "${DATABASE_URL:-}" ] || [ -n "${DATABASE_URL_POOLED:-}" ]; then
             npm run db:migrate
-            npm run db:seed-gamification
+            npm run db:seed-gamification -- --backfill
           else
             echo "DATABASE_URL not found in pulled Vercel env, skipping migrations."
           fi

@@ -395,7 +395,7 @@ function createMemoryGamificationEnv() {
 		gamificationService
 	});
 
-	return { app, lbEntries, gamificationService };
+	return { app, lbEntries, gamificationService, streaksMap, achsMap, userAchs };
 }
 
 describe('gamification REST routes', () => {
@@ -527,5 +527,101 @@ describe('gamification REST routes', () => {
 		const body = (await auth.json()) as { avatarsCount: number; achievementsCount: number };
 		expect(body.avatarsCount).toBe(20);
 		expect(body.achievementsCount).toBeGreaterThanOrEqual(50);
+	});
+
+	it('auto-reconciles eligible achievements on GET /api/v1/gamification/me even when retroactiveSyncedAt is already set', async () => {
+		const { app, lbEntries, streaksMap, userAchs } = createMemoryGamificationEnv();
+
+		// Simulate a user previously synced against an empty catalog before achievements were seeded
+		streaksMap.set('u-1', {
+			userId: 'u-1',
+			anyGameCurrentStreak: 1,
+			anyGameBestStreak: 1,
+			anyGameLastDateKey: '2026-12-28',
+			allDailiesCurrentStreak: 0,
+			allDailiesBestStreak: 0,
+			allDailiesLastDateKey: null,
+			totalActiveDays: 1,
+			totalDailySweeps: 0,
+			totalMatchesCompleted: 10,
+			retroactiveSyncedAt: new Date('2026-12-27T12:00:00Z'),
+			updatedAt: new Date('2026-12-28T09:00:00Z')
+		});
+
+		lbEntries.set('u-1', [
+			{
+				gameId: 'wordle',
+				mode: 'daily',
+				score: 850,
+				attemptsCount: 4,
+				achievedAt: new Date('2026-12-20T10:00:00Z')
+			},
+			{
+				gameId: 'wordle',
+				mode: '5',
+				score: 750,
+				attemptsCount: 3,
+				achievedAt: new Date('2026-12-21T10:00:00Z')
+			},
+			{
+				gameId: 'vita-da-imperatore',
+				mode: 'story',
+				score: 700,
+				attemptsCount: 2,
+				achievedAt: new Date('2026-12-22T10:00:00Z')
+			},
+			{
+				gameId: 'sudoku',
+				mode: 'easy',
+				score: 200,
+				attemptsCount: 1,
+				achievedAt: new Date('2026-12-23T10:00:00Z')
+			}
+		]);
+
+		const meRes = await app.request('/api/v1/gamification/me', {
+			headers: { Authorization: 'Bearer u1' }
+		});
+		expect(meRes.status).toBe(200);
+		const me = (await meRes.json()) as {
+			stats: { unlockedCount: number; totalPoints: number };
+			achievements: Array<{ slug: string; unlocked: boolean; progressPct: number; points: number }>;
+			avatars: Array<{ slug: string; unlocked: boolean }>;
+		};
+
+		const expectedUnlocked = [
+			'streak-any-1',
+			'explorer-games-3',
+			'milestone-matches-10',
+			'score-wordle-daily-600',
+			'score-wordle-daily-800',
+			'score-wordle-5-700',
+			'score-vita-da-imperatore-story-600'
+		];
+		for (const slug of expectedUnlocked) {
+			const ach = me.achievements.find((a) => a.slug === slug);
+			expect(ach?.unlocked).toBe(true);
+			expect(ach?.progressPct).toBe(100);
+		}
+
+		// Manual trophy must stay locked
+		expect(me.achievements.find((a) => a.slug === 'special-pioneer')?.unlocked).toBe(false);
+
+		// Persisted in user_achievements and reflected in stats & rare avatar unlocks
+		expect(userAchs.length).toBe(me.stats.unlockedCount);
+		const expectedPoints = me.achievements
+			.filter((a) => a.unlocked)
+			.reduce((sum, a) => sum + a.points, 0);
+		expect(me.stats.totalPoints).toBe(expectedPoints);
+		expect(me.avatars.find((a) => a.slug === 'chameleon-wordsmith')?.unlocked).toBe(true);
+	});
+
+	it('does not mark retroactiveSyncedAt when the achievements catalog is empty', async () => {
+		const { gamificationService, achsMap, streaksMap } = createMemoryGamificationEnv();
+		achsMap.clear();
+
+		const unlocked = await gamificationService.syncRetroactiveAchievements('u-1');
+		expect(unlocked).toBe(0);
+		expect(streaksMap.get('u-1')?.retroactiveSyncedAt ?? null).toBeNull();
 	});
 });

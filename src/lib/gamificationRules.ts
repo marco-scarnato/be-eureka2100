@@ -211,9 +211,12 @@ export interface AchievementEvaluationResult {
 function finalizeResult(currentValue: number, targetValue: number): AchievementEvaluationResult {
 	const safeTarget = Math.max(1, targetValue);
 	const safeCurrent = Math.max(0, currentValue);
-	const progressPct = Math.min(100, Math.round((safeCurrent / safeTarget) * 100));
+	const unlocked = safeCurrent >= safeTarget;
+	const progressPct = unlocked
+		? 100
+		: Math.min(99, Math.max(0, Math.round((safeCurrent / safeTarget) * 100)));
 	return {
-		unlocked: safeCurrent >= safeTarget,
+		unlocked,
 		currentValue: Math.min(safeCurrent, safeTarget),
 		targetValue: safeTarget,
 		progressPct
