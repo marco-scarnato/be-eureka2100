@@ -271,7 +271,7 @@ function scoreAchievement(
 	descriptionIt: string,
 	descriptionEn: string,
 	sortOrder: number,
-	opts?: { iconKey?: string; rewardAvatarId?: string | null; slug?: string }
+	opts?: { iconKey?: string; rewardAvatarId?: string | null; slug?: string; isSecret?: boolean }
 ): SeedAchievementDefinition {
 	return {
 		slug: opts?.slug ?? `score-${gameId}-${mode}-${threshold}`,
@@ -288,7 +288,7 @@ function scoreAchievement(
 		descriptionEn,
 		iconKey: opts?.iconKey ?? 'trophy',
 		rewardAvatarId: opts?.rewardAvatarId ?? null,
-		isSecret: false,
+		isSecret: Boolean(opts?.isSecret),
 		sortOrder
 	};
 }
@@ -400,7 +400,7 @@ export const SEED_ACHIEVEMENTS: readonly SeedAchievementDefinition[] = [
 		descriptionEn: '100 consecutive days played without missing a beat.',
 		iconKey: 'crown',
 		rewardAvatarId: null,
-		isSecret: false,
+		isSecret: true,
 		sortOrder: 60
 	},
 
@@ -603,7 +603,7 @@ export const SEED_ACHIEVEMENTS: readonly SeedAchievementDefinition[] = [
 		descriptionEn: 'Complete a massive 250 matches on Eureka 2100!.',
 		iconKey: 'shield',
 		rewardAvatarId: null,
-		isSecret: false,
+		isSecret: true,
 		sortOrder: 270
 	},
 	{
@@ -813,7 +813,7 @@ export const SEED_ACHIEVEMENTS: readonly SeedAchievementDefinition[] = [
 		'Raggiungi 4.000 pt in Wordle Sedecordle (16×).',
 		'Score 4,000 pts in Sedecordle (16×).',
 		1108,
-		{ iconKey: 'crown' }
+		{ iconKey: 'crown', isSecret: true }
 	),
 
 	// 3. Sudoku

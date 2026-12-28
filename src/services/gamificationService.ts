@@ -306,6 +306,40 @@ function toStreakDTO(row: UserStreakRecord | null, todayDateKey: string): Streak
 	};
 }
 
+function buildSecretHint(ach: Pick<AchievementRecord, 'category' | 'ruleType'>): {
+	it: string;
+	en: string;
+} {
+	if (ach.category === 'daily_streak' || ach.ruleType === 'streak_any_game') {
+		return {
+			it: 'Sfida segreta di costanza: mantieni attiva la serie giornaliera per svelarlo.',
+			en: 'Secret consistency challenge: keep your daily streak going to reveal it.'
+		};
+	}
+	if (ach.category === 'all_dailies_streak' || ach.ruleType === 'streak_all_dailies') {
+		return {
+			it: 'Sfida segreta En-Plein: completa tutte le sfide giornaliere e osserva la barra avanzare.',
+			en: 'Secret full-sweep challenge: finish every daily challenge to track your progress.'
+		};
+	}
+	if (ach.category === 'game_score' || ach.ruleType === 'mode_score_gte') {
+		return {
+			it: 'Sfida segreta di punteggio: migliora i tuoi record per scoprire quale gioco nasconde.',
+			en: 'Secret high-score challenge: push your personal bests to uncover it.'
+		};
+	}
+	if (ach.category === 'game_mastery') {
+		return {
+			it: 'Sfida segreta di maestria: esplora modalità diverse per avvicinarti allo sblocco.',
+			en: 'Secret mastery challenge: explore different modes to get closer.'
+		};
+	}
+	return {
+		it: 'Traguardo segreto piattaforma: continua a giocare e osserva la barra avanzare.',
+		en: 'Secret platform milestone: keep playing and watch your progress bar fill up.'
+	};
+}
+
 function toUnlockedSummary(ach: AchievementRecord, unlockedAt: Date): UnlockedTrophySummary {
 	return {
 		id: ach.id,
@@ -456,6 +490,7 @@ export function createGamificationService(
 				totalPoints += ach.points;
 			}
 			const hideSecretDetails = ach.isSecret && !isUnlocked;
+			const secretHint = hideSecretDetails ? buildSecretHint(ach) : null;
 
 			return {
 				id: ach.id,
@@ -463,18 +498,14 @@ export function createGamificationService(
 				category: ach.category,
 				tier: ach.tier,
 				points: ach.points,
-				gameId: ach.gameId,
-				mode: ach.mode,
+				gameId: hideSecretDetails ? null : ach.gameId,
+				mode: hideSecretDetails ? null : ach.mode,
 				ruleType: ach.ruleType,
 				threshold: ach.threshold,
 				titleIt: hideSecretDetails ? 'Trofeo Segreto' : ach.titleIt,
 				titleEn: hideSecretDetails ? 'Secret Trophy' : ach.titleEn,
-				descriptionIt: hideSecretDetails
-					? 'Continua a giocare per scoprire come sbloccarlo.'
-					: ach.descriptionIt,
-				descriptionEn: hideSecretDetails
-					? 'Keep playing to discover how to unlock this trophy.'
-					: ach.descriptionEn,
+				descriptionIt: secretHint ? secretHint.it : ach.descriptionIt,
+				descriptionEn: secretHint ? secretHint.en : ach.descriptionEn,
 				iconKey: hideSecretDetails ? 'lock' : ach.iconKey,
 				rewardAvatarId: ach.rewardAvatarId,
 				isSecret: ach.isSecret,
@@ -576,29 +607,28 @@ export function createGamificationService(
 					unlockAchievementSlug: av.unlockAchievementSlug,
 					sortOrder: av.sortOrder
 				})),
-				achievements: allAchievements.map((ach) => ({
-					id: ach.id,
-					slug: ach.slug,
-					category: ach.category,
-					tier: ach.tier,
-					points: ach.points,
-					gameId: ach.gameId,
-					mode: ach.mode,
-					ruleType: ach.ruleType,
-					threshold: ach.threshold,
-					titleIt: ach.isSecret ? 'Trofeo Segreto' : ach.titleIt,
-					titleEn: ach.isSecret ? 'Secret Trophy' : ach.titleEn,
-					descriptionIt: ach.isSecret
-						? 'Continua a giocare per scoprire come sbloccarlo.'
-						: ach.descriptionIt,
-					descriptionEn: ach.isSecret
-						? 'Keep playing to discover how to unlock this trophy.'
-						: ach.descriptionEn,
-					iconKey: ach.isSecret ? 'lock' : ach.iconKey,
-					rewardAvatarId: ach.rewardAvatarId,
-					isSecret: ach.isSecret,
-					sortOrder: ach.sortOrder
-				}))
+				achievements: allAchievements.map((ach) => {
+					const secretHint = ach.isSecret ? buildSecretHint(ach) : null;
+					return {
+						id: ach.id,
+						slug: ach.slug,
+						category: ach.category,
+						tier: ach.tier,
+						points: ach.points,
+						gameId: ach.isSecret ? null : ach.gameId,
+						mode: ach.isSecret ? null : ach.mode,
+						ruleType: ach.ruleType,
+						threshold: ach.threshold,
+						titleIt: ach.isSecret ? 'Trofeo Segreto' : ach.titleIt,
+						titleEn: ach.isSecret ? 'Secret Trophy' : ach.titleEn,
+						descriptionIt: secretHint ? secretHint.it : ach.descriptionIt,
+						descriptionEn: secretHint ? secretHint.en : ach.descriptionEn,
+						iconKey: ach.isSecret ? 'lock' : ach.iconKey,
+						rewardAvatarId: ach.rewardAvatarId,
+						isSecret: ach.isSecret,
+						sortOrder: ach.sortOrder
+					};
+				})
 			};
 		},
 

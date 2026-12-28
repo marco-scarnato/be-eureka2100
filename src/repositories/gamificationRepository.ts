@@ -1,4 +1,5 @@
 import { and, asc, desc, eq, gte, inArray, sql } from 'drizzle-orm';
+import { SEED_ACHIEVEMENTS, SEED_AVATARS } from '../config/gamificationSeed.js';
 import { getDb, type AppDatabase } from '../db/index.js';
 import {
 	achievements,
@@ -241,8 +242,84 @@ function emptyStreak(userId: string): UserStreakRecord {
 export function createGamificationRepository(
 	dbProvider: () => AppDatabase = getDb
 ): GamificationRepository {
+	let seedEnsured = false;
+	let seedPromise: Promise<void> | null = null;
+
+	async function ensureSeedCatalog(): Promise<void> {
+		if (seedEnsured) {
+			return;
+		}
+		if (seedPromise) {
+			return seedPromise;
+		}
+
+		seedPromise = (async () => {
+			const db = dbProvider();
+			const [avatarCountRows, achievementCountRows] = await Promise.all([
+				db.select({ count: sql<number>`count(*)::int` }).from(avatars),
+				db.select({ count: sql<number>`count(*)::int` }).from(achievements)
+			]);
+			const avatarCount = avatarCountRows[0]?.count ?? 0;
+			const achievementCount = achievementCountRows[0]?.count ?? 0;
+
+			if (avatarCount === 0) {
+				await db
+					.insert(avatars)
+					.values(
+						SEED_AVATARS.map((avatar) => ({
+							slug: avatar.slug,
+							nameIt: avatar.nameIt,
+							nameEn: avatar.nameEn,
+							stereotypeIt: avatar.stereotypeIt,
+							stereotypeEn: avatar.stereotypeEn,
+							assetPath: avatar.assetPath,
+							accentColor: avatar.accentColor,
+							unlockAchievementSlug: avatar.unlockAchievementSlug,
+							isActive: true,
+							sortOrder: avatar.sortOrder
+						}))
+					)
+					.onConflictDoNothing({ target: avatars.slug });
+			}
+
+			if (achievementCount === 0) {
+				await db
+					.insert(achievements)
+					.values(
+						SEED_ACHIEVEMENTS.map((ach) => ({
+							slug: ach.slug,
+							category: ach.category,
+							tier: ach.tier,
+							points: ach.points,
+							gameId: ach.gameId,
+							mode: ach.mode,
+							ruleType: ach.ruleType,
+							threshold: ach.threshold,
+							titleIt: ach.titleIt,
+							titleEn: ach.titleEn,
+							descriptionIt: ach.descriptionIt,
+							descriptionEn: ach.descriptionEn,
+							iconKey: ach.iconKey,
+							rewardAvatarId: ach.rewardAvatarId,
+							isSecret: ach.isSecret,
+							isActive: true,
+							sortOrder: ach.sortOrder
+						}))
+					)
+					.onConflictDoNothing({ target: achievements.slug });
+			}
+
+			seedEnsured = true;
+		})().finally(() => {
+			seedPromise = null;
+		});
+
+		return seedPromise;
+	}
+
 	return {
 		async listAvatars(options): Promise<AvatarRecord[]> {
+			await ensureSeedCatalog();
 			const db = dbProvider();
 			const query = db.select().from(avatars);
 			const rows = options?.onlyActive
@@ -254,6 +331,7 @@ export function createGamificationRepository(
 		},
 
 		async findAvatarBySlug(slug: string): Promise<AvatarRecord | null> {
+			await ensureSeedCatalog();
 			const db = dbProvider();
 			const [row] = await db.select().from(avatars).where(eq(avatars.slug, slug)).limit(1);
 			return row ?? null;
@@ -282,6 +360,7 @@ export function createGamificationRepository(
 		},
 
 		async listAchievements(options): Promise<AchievementRecord[]> {
+			await ensureSeedCatalog();
 			const db = dbProvider();
 			const query = db.select().from(achievements);
 			const rows = options?.onlyActive
@@ -299,6 +378,7 @@ export function createGamificationRepository(
 		},
 
 		async findAchievementBySlug(slug: string): Promise<AchievementRecord | null> {
+			await ensureSeedCatalog();
 			const db = dbProvider();
 			const [row] = await db
 				.select()
@@ -727,6 +807,7 @@ export function createGamificationRepository(
 		},
 
 		async getAdminStatsSnapshot(): Promise<AdminGamificationStatsSnapshot> {
+			await ensureSeedCatalog();
 			const db = dbProvider();
 			const now = Date.now();
 			const cutoff7d = new Date(now - 7 * 86_400_000);
