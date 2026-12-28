@@ -50,6 +50,13 @@
       "when": 1797466370230,
       "tag": "0006_round_metal_master",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1798449478441,
+      "tag": "0007_add_cocktails_it_en",
+      "breakpoints": true
     }
   ]
 }

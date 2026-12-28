@@ -1,7 +1,19 @@
 {
 	"ingredients": [
-		{ "id": "gin", "name": "Gin", "category": "spirit", "color": "#8FD3E8", "icon": "spirit" },
-		{ "id": "vodka", "name": "Vodka", "category": "spirit", "color": "#DDE7ED", "icon": "spirit" },
+		{
+			"id": "gin",
+			"name": "Gin",
+			"category": "spirit",
+			"color": "#8FD3E8",
+			"icon": "spirit"
+		},
+		{
+			"id": "vodka",
+			"name": "Vodka",
+			"category": "spirit",
+			"color": "#DDE7ED",
+			"icon": "spirit"
+		},
 		{
 			"id": "white-rum",
 			"name": "Rum Bianco",
@@ -79,7 +91,6 @@
 			"color": "#F5D98B",
 			"icon": "spirit"
 		},
-
 		{
 			"id": "aperol",
 			"name": "Aperol",
@@ -199,7 +210,6 @@
 			"color": "#F5E050",
 			"icon": "liqueur"
 		},
-
 		{
 			"id": "soda-water",
 			"name": "Soda",
@@ -221,7 +231,13 @@
 			"color": "#D49B3D",
 			"icon": "mixer"
 		},
-		{ "id": "cola", "name": "Cola", "category": "mixer", "color": "#3B2014", "icon": "mixer" },
+		{
+			"id": "cola",
+			"name": "Cola",
+			"category": "mixer",
+			"color": "#3B2014",
+			"icon": "mixer"
+		},
 		{
 			"id": "simple-syrup",
 			"name": "Sciroppo di Zucchero",
@@ -285,7 +301,6 @@
 			"color": "#C42E56",
 			"icon": "mixer"
 		},
-
 		{
 			"id": "lime-juice",
 			"name": "Succo di Lime",
@@ -356,7 +371,6 @@
 			"color": "#F0A222",
 			"icon": "juice"
 		},
-
 		{
 			"id": "mint",
 			"name": "Menta Fresca",
@@ -371,7 +385,6 @@
 			"color": "#7BC242",
 			"icon": "fruit"
 		},
-
 		{
 			"id": "olive",
 			"name": "Oliva Verde",
@@ -386,7 +399,6 @@
 			"color": "#74A14B",
 			"icon": "garnish"
 		},
-
 		{
 			"id": "angostura-bitters",
 			"name": "Angostura Bitters",
@@ -429,6 +441,243 @@
 			"color": "#EFEAD8",
 			"icon": "other"
 		},
-		{ "id": "salt", "name": "Sale", "category": "other", "color": "#EAECEF", "icon": "other" }
+		{
+			"id": "salt",
+			"name": "Sale",
+			"category": "other",
+			"color": "#EAECEF",
+			"icon": "other"
+		},
+		{
+			"id": "brandy",
+			"name": "Brandy",
+			"category": "spirit",
+			"color": "#A65E24",
+			"icon": "spirit"
+		},
+		{
+			"id": "rum",
+			"name": "Rum",
+			"category": "spirit",
+			"color": "#C98A3C",
+			"icon": "spirit"
+		},
+		{
+			"id": "whisky",
+			"name": "Whisky",
+			"category": "spirit",
+			"color": "#C47B2B",
+			"icon": "spirit"
+		},
+		{
+			"id": "brut",
+			"name": "Spumante Brut",
+			"category": "spirit",
+			"color": "#F2E29B",
+			"icon": "spirit"
+		},
+		{
+			"id": "port",
+			"name": "Vino Porto",
+			"category": "liqueur",
+			"color": "#6E182B",
+			"icon": "liqueur"
+		},
+		{
+			"id": "southern-comfort",
+			"name": "Southern Comfort",
+			"category": "liqueur",
+			"color": "#C96D24",
+			"icon": "liqueur"
+		},
+		{
+			"id": "creme-de-cacao",
+			"name": "Crema di Cacao",
+			"category": "liqueur",
+			"color": "#4F2B1D",
+			"icon": "liqueur"
+		},
+		{
+			"id": "irish-cream",
+			"name": "Crema al Whisky (Irish Cream)",
+			"category": "liqueur",
+			"color": "#D6B792",
+			"icon": "liqueur"
+		},
+		{
+			"id": "cointreau",
+			"name": "Cointreau",
+			"category": "liqueur",
+			"color": "#EFA44A",
+			"icon": "liqueur"
+		},
+		{
+			"id": "benedictine",
+			"name": "Bénédictine",
+			"category": "liqueur",
+			"color": "#A86424",
+			"icon": "liqueur"
+		},
+		{
+			"id": "blue-curacao",
+			"name": "Blue Curaçao",
+			"category": "liqueur",
+			"color": "#1B8FD6",
+			"icon": "liqueur"
+		},
+		{
+			"id": "green-mint-liqueur",
+			"name": "Liquore alla Menta Verde",
+			"category": "liqueur",
+			"color": "#3FA85B",
+			"icon": "liqueur"
+		},
+		{
+			"id": "green-mint-cream",
+			"name": "Crema di Menta Verde",
+			"category": "liqueur",
+			"color": "#58C072",
+			"icon": "liqueur"
+		},
+		{
+			"id": "white-mint-cream",
+			"name": "Crema di Menta Bianca",
+			"category": "liqueur",
+			"color": "#E4F0E6",
+			"icon": "liqueur"
+		},
+		{
+			"id": "grand-marnier",
+			"name": "Grand Marnier",
+			"category": "liqueur",
+			"color": "#C96E24",
+			"icon": "liqueur"
+		},
+		{
+			"id": "banana-cream",
+			"name": "Crema di Banana",
+			"category": "liqueur",
+			"color": "#F2D66D",
+			"icon": "liqueur"
+		},
+		{
+			"id": "batida",
+			"name": "Batida de Côco",
+			"category": "liqueur",
+			"color": "#F4EFE0",
+			"icon": "liqueur"
+		},
+		{
+			"id": "apricot-brandy",
+			"name": "Apricot Brandy",
+			"category": "liqueur",
+			"color": "#E58E35",
+			"icon": "liqueur"
+		},
+		{
+			"id": "drambuie",
+			"name": "Drambuie",
+			"category": "liqueur",
+			"color": "#C98A2E",
+			"icon": "liqueur"
+		},
+		{
+			"id": "ginger-ale",
+			"name": "Ginger Ale",
+			"category": "mixer",
+			"color": "#DFB459",
+			"icon": "mixer"
+		},
+		{
+			"id": "cane-sugar",
+			"name": "Zucchero di Canna",
+			"category": "mixer",
+			"color": "#C99D62",
+			"icon": "mixer"
+		},
+		{
+			"id": "coffee",
+			"name": "Caffè",
+			"category": "mixer",
+			"color": "#331D12",
+			"icon": "mixer"
+		},
+		{
+			"id": "milk",
+			"name": "Latte",
+			"category": "mixer",
+			"color": "#F7F6F0",
+			"icon": "mixer"
+		},
+		{
+			"id": "milk-foam",
+			"name": "Schiuma di Latte",
+			"category": "mixer",
+			"color": "#FBF9F2",
+			"icon": "mixer"
+		},
+		{
+			"id": "strawberry-syrup",
+			"name": "Sciroppo di Fragola",
+			"category": "mixer",
+			"color": "#D9384D",
+			"icon": "mixer"
+		},
+		{
+			"id": "peach-syrup",
+			"name": "Sciroppo alla Pesca",
+			"category": "mixer",
+			"color": "#F4A46A",
+			"icon": "mixer"
+		},
+		{
+			"id": "lemon-soda",
+			"name": "Lemon Soda",
+			"category": "mixer",
+			"color": "#F0EA86",
+			"icon": "mixer"
+		},
+		{
+			"id": "sprite",
+			"name": "Sprite",
+			"category": "mixer",
+			"color": "#DCF2E8",
+			"icon": "mixer"
+		},
+		{
+			"id": "tropical-juice",
+			"name": "Succo Tropicale",
+			"category": "juice",
+			"color": "#F49C36",
+			"icon": "juice"
+		},
+		{
+			"id": "orange-slice",
+			"name": "Fetta d'Arancia",
+			"category": "garnish",
+			"color": "#F5881F",
+			"icon": "garnish"
+		},
+		{
+			"id": "crushed-ice",
+			"name": "Ghiaccio Tritato",
+			"category": "other",
+			"color": "#D6EEF8",
+			"icon": "other"
+		},
+		{
+			"id": "bitter",
+			"name": "Bitter",
+			"category": "other",
+			"color": "#8E2420",
+			"icon": "other"
+		},
+		{
+			"id": "cocoa",
+			"name": "Cacao in Polvere",
+			"category": "other",
+			"color": "#5C3422",
+			"icon": "other"
+		}
 	]
 }

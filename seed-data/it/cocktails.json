@@ -11,9 +11,18 @@
 			"year": "Anni '50",
 			"description": "L'iconico aperitivo padovano dal colore tramonto, nato nel Veneto del dopoguerra come rito luminoso e dolce-amaro prima di cena.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "90 ml" },
-				{ "id": "aperol", "amount": "60 ml" },
-				{ "id": "soda-water", "amount": "30 ml" }
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "aperol",
+					"amount": "60 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -27,9 +36,18 @@
 			"year": "Anni '50",
 			"description": "Una variante più decisa e rosso rubino dell'aperitivo del Nord Italia, scelta da chi preferisce una nota amara più secca e netta.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "90 ml" },
-				{ "id": "campari", "amount": "60 ml" },
-				{ "id": "soda-water", "amount": "30 ml" }
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "60 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -43,10 +61,22 @@
 			"year": "2005",
 			"description": "Creato dal bartender Roland Gruber in Alto Adige come interpretazione floreale e alpina dell'aperitivo veneto.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "90 ml" },
-				{ "id": "elderflower-liqueur", "amount": "30 ml" },
-				{ "id": "soda-water", "amount": "30 ml" },
-				{ "id": "mint", "amount": "6 foglie" }
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "elderflower-liqueur",
+					"amount": "30 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				},
+				{
+					"id": "mint",
+					"amount": "6 foglie"
+				}
 			]
 		},
 		{
@@ -60,9 +90,18 @@
 			"year": "1919",
 			"description": "Nato a Firenze quando il conte Camillo Negroni chiese al barman Fosco Scarselli una versione più robusta del suo drink abituale.",
 			"ingredients": [
-				{ "id": "gin", "amount": "30 ml" },
-				{ "id": "campari", "amount": "30 ml" },
-				{ "id": "sweet-vermouth", "amount": "30 ml" }
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -76,9 +115,18 @@
 			"year": "1972",
 			"description": "Inventato per un felice errore al Bar Basso di Milano, quando Mirko Stocchetto afferrò la bottiglia sbagliata durante un servizio frenetico.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "30 ml" },
-				{ "id": "campari", "amount": "30 ml" },
-				{ "id": "sweet-vermouth", "amount": "30 ml" }
+				{
+					"id": "prosecco",
+					"amount": "30 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -92,9 +140,18 @@
 			"year": "Anni 1860",
 			"description": "Servito in origine come Milano-Torino, prese il nome attuale nella Milano di inizio Novecento in omaggio agli appassionati americani.",
 			"ingredients": [
-				{ "id": "campari", "amount": "30 ml" },
-				{ "id": "sweet-vermouth", "amount": "30 ml" },
-				{ "id": "soda-water", "amount": "a colmare" }
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "a colmare"
+				}
 			]
 		},
 		{
@@ -108,11 +165,26 @@
 			"year": "Anni '20",
 			"description": "Il celebre long drink estivo dell'Avana, famoso nei bar sul lungomare per l'equilibrio tra freschezza aromatica e vivace acidità.",
 			"ingredients": [
-				{ "id": "white-rum", "amount": "45 ml" },
-				{ "id": "lime-juice", "amount": "20 ml" },
-				{ "id": "sugar", "amount": "2 cucchiaini" },
-				{ "id": "mint", "amount": "8 foglie" },
-				{ "id": "soda-water", "amount": "a colmare" }
+				{
+					"id": "white-rum",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "2 cucchiaini"
+				},
+				{
+					"id": "mint",
+					"amount": "8 foglie"
+				},
+				{
+					"id": "soda-water",
+					"amount": "a colmare"
+				}
 			]
 		},
 		{
@@ -126,9 +198,18 @@
 			"year": "Anni 1850",
 			"description": "Nato tra gli ufficiali britannici nell'India coloniale, che univano distillati botanici e chinino amaro per rendere gradevole la razione quotidiana.",
 			"ingredients": [
-				{ "id": "gin", "amount": "50 ml" },
-				{ "id": "tonic-water", "amount": "120 ml" },
-				{ "id": "fresh-lime", "amount": "1 spicchio" }
+				{
+					"id": "gin",
+					"amount": "50 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "120 ml"
+				},
+				{
+					"id": "fresh-lime",
+					"amount": "1 spicchio"
+				}
 			]
 		},
 		{
@@ -142,9 +223,18 @@
 			"year": "1941",
 			"description": "Nato alla taverna Cock 'n' Bull di Hollywood da una collaborazione nata per diffondere negli Stati Uniti la vodka e la ginger beer.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "45 ml" },
-				{ "id": "ginger-beer", "amount": "120 ml" },
-				{ "id": "lime-juice", "amount": "15 ml" }
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "ginger-beer",
+					"amount": "120 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -158,9 +248,18 @@
 			"year": "1900",
 			"description": "Miscelato all'Avana all'inizio del Novecento per brindare all'indipendenza appena raggiunta con un highball immediato e scuro.",
 			"ingredients": [
-				{ "id": "white-rum", "amount": "50 ml" },
-				{ "id": "cola", "amount": "120 ml" },
-				{ "id": "lime-juice", "amount": "10 ml" }
+				{
+					"id": "white-rum",
+					"amount": "50 ml"
+				},
+				{
+					"id": "cola",
+					"amount": "120 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "10 ml"
+				}
 			]
 		},
 		{
@@ -174,10 +273,22 @@
 			"year": "Anni '30",
 			"description": "Un grande classico messicano celebrato per la sua spinta agrumata e per l'inconfondibile bordo salato della coppa.",
 			"ingredients": [
-				{ "id": "tequila", "amount": "50 ml" },
-				{ "id": "triple-sec", "amount": "20 ml" },
-				{ "id": "lime-juice", "amount": "15 ml" },
-				{ "id": "salt", "amount": "sul bordo" }
+				{
+					"id": "tequila",
+					"amount": "50 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "20 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "salt",
+					"amount": "sul bordo"
+				}
 			]
 		},
 		{
@@ -191,10 +302,22 @@
 			"year": "1987",
 			"description": "Creato in Florida durante un concorso di bartending primaverile, diventato subito un classico dei locali sulla spiaggia.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "40 ml" },
-				{ "id": "peach-schnapps", "amount": "20 ml" },
-				{ "id": "orange-juice", "amount": "40 ml" },
-				{ "id": "cranberry-juice", "amount": "40 ml" }
+				{
+					"id": "vodka",
+					"amount": "40 ml"
+				},
+				{
+					"id": "peach-schnapps",
+					"amount": "20 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "40 ml"
+				}
 			]
 		},
 		{
@@ -208,9 +331,18 @@
 			"year": "1954",
 			"description": "Il drink nazionale tropicale di San Juan, ideato al Caribe Hilton per racchiudere il sole dell'isola in un bicchiere cremoso.",
 			"ingredients": [
-				{ "id": "white-rum", "amount": "50 ml" },
-				{ "id": "coconut-cream", "amount": "30 ml" },
-				{ "id": "pineapple-juice", "amount": "50 ml" }
+				{
+					"id": "white-rum",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coconut-cream",
+					"amount": "30 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "50 ml"
+				}
 			]
 		},
 		{
@@ -224,8 +356,14 @@
 			"year": "1948",
 			"description": "Inventato da Giuseppe Cipriani all'Harry's Bar di Venezia e dedicato al pittore rinascimentale per il suo tenue colore rosato.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "100 ml" },
-				{ "id": "peach-puree", "amount": "50 ml" }
+				{
+					"id": "prosecco",
+					"amount": "100 ml"
+				},
+				{
+					"id": "peach-puree",
+					"amount": "50 ml"
+				}
 			]
 		},
 		{
@@ -239,8 +377,14 @@
 			"year": "1925",
 			"description": "Reso celebre all'Hotel Ritz di Parigi, questo classico dorato del mattino rimane l'emblema intramontabile del brunch.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "75 ml" },
-				{ "id": "orange-juice", "amount": "75 ml" }
+				{
+					"id": "prosecco",
+					"amount": "75 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "75 ml"
+				}
 			]
 		},
 		{
@@ -254,12 +398,30 @@
 			"year": "1921",
 			"description": "Ideato a Parigi da Fernand Petiot come drink deciso, sapido e speziato dall'inconfondibile carattere gastronomico.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "45 ml" },
-				{ "id": "tomato-juice", "amount": "90 ml" },
-				{ "id": "lemon-juice", "amount": "15 ml" },
-				{ "id": "worcestershire-sauce", "amount": "2 gocce" },
-				{ "id": "tabasco", "amount": "2 gocce" },
-				{ "id": "celery", "amount": "1 gambo" }
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "tomato-juice",
+					"amount": "90 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "worcestershire-sauce",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "tabasco",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "celery",
+					"amount": "1 gambo"
+				}
 			]
 		},
 		{
@@ -273,9 +435,18 @@
 			"year": "Anni 2010",
 			"description": "Un solare classico della Costiera Amalfitana che trasforma l'ospitalità del Sud Italia in un aperitivo fresco e agrumato.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "90 ml" },
-				{ "id": "limoncello", "amount": "60 ml" },
-				{ "id": "soda-water", "amount": "30 ml" }
+				{
+					"id": "prosecco",
+					"amount": "90 ml"
+				},
+				{
+					"id": "limoncello",
+					"amount": "60 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -289,8 +460,14 @@
 			"year": "Anni '40",
 			"description": "Un vellutato omaggio veneziano al compositore Gioachino Rossini, amato nei brindisi italiani per il suo intenso rosso cremisi.",
 			"ingredients": [
-				{ "id": "prosecco", "amount": "100 ml" },
-				{ "id": "strawberry-puree", "amount": "50 ml" }
+				{
+					"id": "prosecco",
+					"amount": "100 ml"
+				},
+				{
+					"id": "strawberry-puree",
+					"amount": "50 ml"
+				}
 			]
 		},
 		{
@@ -304,8 +481,14 @@
 			"year": "Anni '60",
 			"description": "Dedicato all'eroe dei due mondi, simboleggia l'unione tra la tradizione milanese del Nord e gli agrumeti della Sicilia.",
 			"ingredients": [
-				{ "id": "campari", "amount": "45 ml" },
-				{ "id": "orange-juice", "amount": "120 ml" }
+				{
+					"id": "campari",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "120 ml"
+				}
 			]
 		},
 		{
@@ -319,14 +502,38 @@
 			"year": "1972",
 			"description": "Nato a Oak Beach, New York: un mix ambrato ingannevolmente morbido famoso per riunire cinque basi alcoliche in un unico bicchiere alto.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "15 ml" },
-				{ "id": "gin", "amount": "15 ml" },
-				{ "id": "white-rum", "amount": "15 ml" },
-				{ "id": "tequila", "amount": "15 ml" },
-				{ "id": "triple-sec", "amount": "15 ml" },
-				{ "id": "lemon-juice", "amount": "25 ml" },
-				{ "id": "simple-syrup", "amount": "15 ml" },
-				{ "id": "cola", "amount": "a colmare" }
+				{
+					"id": "vodka",
+					"amount": "15 ml"
+				},
+				{
+					"id": "gin",
+					"amount": "15 ml"
+				},
+				{
+					"id": "white-rum",
+					"amount": "15 ml"
+				},
+				{
+					"id": "tequila",
+					"amount": "15 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "cola",
+					"amount": "a colmare"
+				}
 			]
 		},
 		{
@@ -340,9 +547,18 @@
 			"year": "Anni '70",
 			"description": "Reinventato a Sausalito e reso leggendario dalle tournée rock degli anni Settanta, celebre per la sua sfumatura color alba.",
 			"ingredients": [
-				{ "id": "tequila", "amount": "45 ml" },
-				{ "id": "orange-juice", "amount": "90 ml" },
-				{ "id": "grenadine", "amount": "15 ml" }
+				{
+					"id": "tequila",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "90 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -356,10 +572,22 @@
 			"year": "1983",
 			"description": "Shakerato a Londra da Dick Bradsell per una cliente che desiderava un cocktail capace di darle energia per tutta la serata.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "50 ml" },
-				{ "id": "coffee-liqueur", "amount": "30 ml" },
-				{ "id": "espresso", "amount": "30 ml" },
-				{ "id": "simple-syrup", "amount": "10 ml" }
+				{
+					"id": "vodka",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "30 ml"
+				},
+				{
+					"id": "espresso",
+					"amount": "30 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "10 ml"
+				}
 			]
 		},
 		{
@@ -373,10 +601,22 @@
 			"year": "1987",
 			"description": "Perfezionato nella vita notturna di Manhattan alla fine degli anni Ottanta e consacrato dal suo vivace colore rosa.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "40 ml" },
-				{ "id": "triple-sec", "amount": "15 ml" },
-				{ "id": "lime-juice", "amount": "15 ml" },
-				{ "id": "cranberry-juice", "amount": "30 ml" }
+				{
+					"id": "vodka",
+					"amount": "40 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -390,9 +630,18 @@
 			"year": "1898",
 			"description": "Prende il nome da una località mineraria vicino Santiago ed è considerato dai bartender la prova essenziale di equilibrio in tre ingredienti.",
 			"ingredients": [
-				{ "id": "white-rum", "amount": "60 ml" },
-				{ "id": "lime-juice", "amount": "20 ml" },
-				{ "id": "simple-syrup", "amount": "15 ml" }
+				{
+					"id": "white-rum",
+					"amount": "60 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -406,9 +655,18 @@
 			"year": "1918",
 			"description": "Il cocktail nazionale del Brasile, nato nello Stato di San Paolo da un antico rimedio rurale fino a diventare un classico estivo pestato.",
 			"ingredients": [
-				{ "id": "cachaca", "amount": "60 ml" },
-				{ "id": "fresh-lime", "amount": "1 intero" },
-				{ "id": "sugar", "amount": "2 cucchiaini" }
+				{
+					"id": "cachaca",
+					"amount": "60 ml"
+				},
+				{
+					"id": "fresh-lime",
+					"amount": "1 intero"
+				},
+				{
+					"id": "sugar",
+					"amount": "2 cucchiaini"
+				}
 			]
 		},
 		{
@@ -422,9 +680,18 @@
 			"year": "Anni 1880",
 			"description": "Il capostipite della miscelazione americana dell'Ottocento, costruito lentamente su un grande cubo di ghiaccio per una degustazione calma.",
 			"ingredients": [
-				{ "id": "bourbon", "amount": "45 ml" },
-				{ "id": "sugar", "amount": "1 zolletta" },
-				{ "id": "angostura-bitters", "amount": "2 gocce" }
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 zolletta"
+				},
+				{
+					"id": "angostura-bitters",
+					"amount": "2 gocce"
+				}
 			]
 		},
 		{
@@ -438,10 +705,22 @@
 			"year": "1862",
 			"description": "Pubblicato per la prima volta nello storico manuale di Jerry Thomas, unisce vivacità agrumata e una schiuma setosa e vellutata.",
 			"ingredients": [
-				{ "id": "bourbon", "amount": "45 ml" },
-				{ "id": "lemon-juice", "amount": "25 ml" },
-				{ "id": "simple-syrup", "amount": "20 ml" },
-				{ "id": "egg-white", "amount": "15 ml" }
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "20 ml"
+				},
+				{
+					"id": "egg-white",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -455,10 +734,22 @@
 			"year": "1974",
 			"description": "Nato negli anni Settanta attorno a una celebre specialità di Saronno, molto amato in Italia per il suo gusto caldo di mandorla e la consistenza soffice.",
 			"ingredients": [
-				{ "id": "amaretto", "amount": "45 ml" },
-				{ "id": "lemon-juice", "amount": "25 ml" },
-				{ "id": "simple-syrup", "amount": "10 ml" },
-				{ "id": "egg-white", "amount": "15 ml" }
+				{
+					"id": "amaretto",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "10 ml"
+				},
+				{
+					"id": "egg-white",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -472,9 +763,18 @@
 			"year": "Fine XIX secolo",
 			"description": "L'icona cristallina dei grandi bar d'albergo, celebre per la sua secchezza netta e il fascino senza tempo sul grande schermo.",
 			"ingredients": [
-				{ "id": "gin", "amount": "60 ml" },
-				{ "id": "dry-vermouth", "amount": "10 ml" },
-				{ "id": "olive", "amount": "1 oliva" }
+				{
+					"id": "gin",
+					"amount": "60 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "10 ml"
+				},
+				{
+					"id": "olive",
+					"amount": "1 oliva"
+				}
 			]
 		},
 		{
@@ -488,11 +788,26 @@
 			"year": "Anni '50",
 			"description": "Chiamato come una nota canzone popolare, questo drink rosato di Jalisco disseta con la sua freschezza minerale e agrumata.",
 			"ingredients": [
-				{ "id": "tequila", "amount": "50 ml" },
-				{ "id": "grapefruit-juice", "amount": "100 ml" },
-				{ "id": "lime-juice", "amount": "15 ml" },
-				{ "id": "soda-water", "amount": "a colmare" },
-				{ "id": "salt", "amount": "1 pizzico" }
+				{
+					"id": "tequila",
+					"amount": "50 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "100 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "a colmare"
+				},
+				{
+					"id": "salt",
+					"amount": "1 pizzico"
+				}
 			]
 		},
 		{
@@ -506,9 +821,18 @@
 			"year": "1965",
 			"description": "Un classico avvolgente e cremoso nato in California, diventato un mito cinematografico di culto decenni più tardi.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "50 ml" },
-				{ "id": "coffee-liqueur", "amount": "20 ml" },
-				{ "id": "heavy-cream", "amount": "30 ml" }
+				{
+					"id": "vodka",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -522,8 +846,14 @@
 			"year": "1949",
 			"description": "Creato da Gustave Tops all'Hotel Metropole di Bruxelles in onore dell'ambasciatrice americana nei primi anni della Guerra Fredda.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "50 ml" },
-				{ "id": "coffee-liqueur", "amount": "20 ml" }
+				{
+					"id": "vodka",
+					"amount": "50 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				}
 			]
 		},
 		{
@@ -537,9 +867,18 @@
 			"year": "Anni 1870",
 			"description": "Nato nei circoli esclusivi di New York, questo classico rubino mescolato nel mixing glass ha segnato la storia della mixology moderna.",
 			"ingredients": [
-				{ "id": "rye-whiskey", "amount": "50 ml" },
-				{ "id": "sweet-vermouth", "amount": "20 ml" },
-				{ "id": "angostura-bitters", "amount": "2 gocce" }
+				{
+					"id": "rye-whiskey",
+					"amount": "50 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "20 ml"
+				},
+				{
+					"id": "angostura-bitters",
+					"amount": "2 gocce"
+				}
 			]
 		},
 		{
@@ -553,9 +892,18 @@
 			"year": "1927",
 			"description": "Creato nella Parigi degli anni Venti per lo scrittore espatriato Erskine Gwynne, fondendo il carattere americano con lo stile bitter italiano.",
 			"ingredients": [
-				{ "id": "bourbon", "amount": "45 ml" },
-				{ "id": "campari", "amount": "30 ml" },
-				{ "id": "sweet-vermouth", "amount": "30 ml" }
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -569,9 +917,18 @@
 			"year": "Anni '20",
 			"description": "Celebre drink marinaro delle Bermuda, chiamato così da un vecchio lupo di mare che ne paragonò i riflessi scuri alle nubi di tempesta.",
 			"ingredients": [
-				{ "id": "dark-rum", "amount": "60 ml" },
-				{ "id": "ginger-beer", "amount": "100 ml" },
-				{ "id": "lime-juice", "amount": "15 ml" }
+				{
+					"id": "dark-rum",
+					"amount": "60 ml"
+				},
+				{
+					"id": "ginger-beer",
+					"amount": "100 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -585,11 +942,26 @@
 			"year": "2002",
 			"description": "Ideato a Londra da Douglas Ankrah, famoso per il suo intenso colore dorato esotico e il servizio teatrale con bollicine a parte.",
 			"ingredients": [
-				{ "id": "vodka", "amount": "45 ml" },
-				{ "id": "passion-fruit-puree", "amount": "30 ml" },
-				{ "id": "vanilla-syrup", "amount": "15 ml" },
-				{ "id": "lime-juice", "amount": "15 ml" },
-				{ "id": "prosecco", "amount": "45 ml" }
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "passion-fruit-puree",
+					"amount": "30 ml"
+				},
+				{
+					"id": "vanilla-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "prosecco",
+					"amount": "45 ml"
+				}
 			]
 		},
 		{
@@ -603,10 +975,22 @@
 			"year": "1915",
 			"description": "Battezzato nella Parigi della Grande Guerra come il rapido pezzo d'artiglieria da 75 mm, per la sua spinta sorprendentemente vivace.",
 			"ingredients": [
-				{ "id": "gin", "amount": "30 ml" },
-				{ "id": "lemon-juice", "amount": "15 ml" },
-				{ "id": "simple-syrup", "amount": "15 ml" },
-				{ "id": "champagne", "amount": "60 ml" }
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "champagne",
+					"amount": "60 ml"
+				}
 			]
 		},
 		{
@@ -620,11 +1004,26 @@
 			"year": "1944",
 			"description": "Creato da Trader Vic a Oakland e chiamato con un'esclamazione tahitiana che significa 'fuori dal mondo' al primo sorso.",
 			"ingredients": [
-				{ "id": "white-rum", "amount": "30 ml" },
-				{ "id": "dark-rum", "amount": "30 ml" },
-				{ "id": "triple-sec", "amount": "15 ml" },
-				{ "id": "orgeat-syrup", "amount": "15 ml" },
-				{ "id": "lime-juice", "amount": "30 ml" }
+				{
+					"id": "white-rum",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dark-rum",
+					"amount": "30 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "orgeat-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "30 ml"
+				}
 			]
 		},
 		{
@@ -638,9 +1037,18 @@
 			"year": "Anni '20",
 			"description": "Un classico parigino dei ruggenti anni Venti, legato alla leggenda di un capitano che raggiungeva il bar in moto con sidecar.",
 			"ingredients": [
-				{ "id": "cognac", "amount": "50 ml" },
-				{ "id": "triple-sec", "amount": "20 ml" },
-				{ "id": "lemon-juice", "amount": "20 ml" }
+				{
+					"id": "cognac",
+					"amount": "50 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "20 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
 			]
 		},
 		{
@@ -654,10 +1062,22 @@
 			"year": "Anni 1850",
 			"description": "Il cocktail ufficiale di New Orleans, apprezzato nel Quartiere Francese per il bicchiere profumato e la profondità aromatica.",
 			"ingredients": [
-				{ "id": "rye-whiskey", "amount": "50 ml" },
-				{ "id": "sugar", "amount": "1 zolletta" },
-				{ "id": "peychauds-bitters", "amount": "2 gocce" },
-				{ "id": "absinthe", "amount": "vaporizzazione" }
+				{
+					"id": "rye-whiskey",
+					"amount": "50 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 zolletta"
+				},
+				{
+					"id": "peychauds-bitters",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "absinthe",
+					"amount": "vaporizzazione"
+				}
 			]
 		},
 		{
@@ -671,10 +1091,22 @@
 			"year": "1916",
 			"description": "Pubblicato da Hugo Ensslin a New York, celebre per la sua delicata tonalità cielo crepuscolare ispirata all'alba del volo.",
 			"ingredients": [
-				{ "id": "gin", "amount": "45 ml" },
-				{ "id": "maraschino", "amount": "15 ml" },
-				{ "id": "creme-de-violette", "amount": "7.5 ml" },
-				{ "id": "lemon-juice", "amount": "15 ml" }
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "15 ml"
+				},
+				{
+					"id": "creme-de-violette",
+					"amount": "7.5 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -688,10 +1120,22 @@
 			"year": "1915",
 			"description": "Nato al Detroit Athletic Club prima del Proibizionismo e riscoperto un secolo dopo per la sua armonia netta in parti uguali.",
 			"ingredients": [
-				{ "id": "gin", "amount": "22.5 ml" },
-				{ "id": "green-chartreuse", "amount": "22.5 ml" },
-				{ "id": "maraschino", "amount": "22.5 ml" },
-				{ "id": "lime-juice", "amount": "22.5 ml" }
+				{
+					"id": "gin",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "green-chartreuse",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "lime-juice",
+					"amount": "22.5 ml"
+				}
 			]
 		},
 		{
@@ -705,10 +1149,22 @@
 			"year": "2007",
 			"description": "Classico moderno firmato da Sam Ross a Chicago, ispirato all'omonima hit musicale e costruito su quattro dosi perfettamente uguali.",
 			"ingredients": [
-				{ "id": "bourbon", "amount": "22.5 ml" },
-				{ "id": "aperol", "amount": "22.5 ml" },
-				{ "id": "amaro-nonino", "amount": "22.5 ml" },
-				{ "id": "lemon-juice", "amount": "22.5 ml" }
+				{
+					"id": "bourbon",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "aperol",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "amaro-nonino",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "22.5 ml"
+				}
 			]
 		},
 		{
@@ -722,10 +1178,22 @@
 			"year": "2005",
 			"description": "Inventato al Milk & Honey di New York, celebrato come classico contemporaneo caldo, dolce e affumicato dal fascino balsamico.",
 			"ingredients": [
-				{ "id": "scotch-whisky", "amount": "60 ml" },
-				{ "id": "lemon-juice", "amount": "22.5 ml" },
-				{ "id": "honey-ginger-syrup", "amount": "22.5 ml" },
-				{ "id": "peated-scotch", "amount": "7.5 ml" }
+				{
+					"id": "scotch-whisky",
+					"amount": "60 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "honey-ginger-syrup",
+					"amount": "22.5 ml"
+				},
+				{
+					"id": "peated-scotch",
+					"amount": "7.5 ml"
+				}
 			]
 		},
 		{
@@ -739,10 +1207,22 @@
 			"year": "Anni 1890",
 			"description": "Intitolato a un circolo letterario e forense di Filadelfia, noto per la sua eleganza color rubino e la schiuma soffice in superficie.",
 			"ingredients": [
-				{ "id": "gin", "amount": "45 ml" },
-				{ "id": "raspberry-syrup", "amount": "15 ml" },
-				{ "id": "lemon-juice", "amount": "15 ml" },
-				{ "id": "egg-white", "amount": "15 ml" }
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "raspberry-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				},
+				{
+					"id": "egg-white",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -756,9 +1236,18 @@
 			"year": "Inizio XIX secolo",
 			"description": "Il drink ufficiale del Kentucky Derby, servito tradizionalmente con abbondante ghiaccio tritato in un calice d'argento brinato.",
 			"ingredients": [
-				{ "id": "bourbon", "amount": "60 ml" },
-				{ "id": "mint", "amount": "8 foglie" },
-				{ "id": "simple-syrup", "amount": "15 ml" }
+				{
+					"id": "bourbon",
+					"amount": "60 ml"
+				},
+				{
+					"id": "mint",
+					"amount": "8 foglie"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -772,10 +1261,22 @@
 			"year": "1984",
 			"description": "Creato da Dick Bradsell al Fred's Club di Soho, ispirato ai ricordi d'infanzia tra le siepi di more della campagna inglese.",
 			"ingredients": [
-				{ "id": "gin", "amount": "50 ml" },
-				{ "id": "lemon-juice", "amount": "25 ml" },
-				{ "id": "simple-syrup", "amount": "12.5 ml" },
-				{ "id": "blackberry-liqueur", "amount": "15 ml" }
+				{
+					"id": "gin",
+					"amount": "50 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "25 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "12.5 ml"
+				},
+				{
+					"id": "blackberry-liqueur",
+					"amount": "15 ml"
+				}
 			]
 		},
 		{
@@ -789,8 +1290,1430 @@
 			"year": "Anni '50",
 			"description": "Un brindisi francese raffinato dedicato al canonico Félix Kir, che eleva il classico aperitivo della Borgogna in chiave spumeggiante.",
 			"ingredients": [
-				{ "id": "champagne", "amount": "90 ml" },
-				{ "id": "creme-de-cassis", "amount": "10 ml" }
+				{
+					"id": "champagne",
+					"amount": "90 ml"
+				},
+				{
+					"id": "creme-de-cassis",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "alabama-slammer",
+			"name": "Alabama Slammer",
+			"aliases": ["Slammer"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#D9622B",
+			"originCountry": "Stati Uniti",
+			"year": "anni '70",
+			"description": "Dolce e fruttato, popolare nei college americani.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "southern-comfort",
+					"amount": "30 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "alexander",
+			"name": "Alexander",
+			"aliases": ["Brandy Alexander"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#C8A27A",
+			"originCountry": "Stati Uniti",
+			"year": "inizio '900",
+			"description": "Vellutato e cioccolatoso, da dopocena.",
+			"ingredients": [
+				{
+					"id": "cognac",
+					"amount": "30 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "b52",
+			"name": "B52",
+			"aliases": ["B-52", "B 52"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#7A4A24",
+			"originCountry": "Sconosciuto",
+			"year": "anni '70",
+			"description": "Shot a tre strati ben separati.",
+			"ingredients": [
+				{
+					"id": "irish-cream",
+					"amount": "20 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "bacardi",
+			"name": "Bacardi",
+			"aliases": ["Bacardi Cocktail"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#E0685A",
+			"originCountry": "Stati Uniti",
+			"year": "inizio '900",
+			"description": "Sour rosato a base di rum.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "b-and-b",
+			"name": "B & B",
+			"aliases": ["B and B", "B&B"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#A65E1F",
+			"originCountry": "Stati Uniti",
+			"year": "anni '30",
+			"description": "Due soli liquori ambrati, da meditazione.",
+			"ingredients": [
+				{
+					"id": "brandy",
+					"amount": "30 ml"
+				},
+				{
+					"id": "benedictine",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "between-the-sheets",
+			"name": "Between the Sheets",
+			"aliases": ["Between Sheets"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E5C36A",
+			"originCountry": "Francia",
+			"year": "anni '20",
+			"description": "Secco e agrumato, forte e malizioso.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "25 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "25 ml"
+				},
+				{
+					"id": "brandy",
+					"amount": "25 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "blue-lagoon",
+			"name": "Blue Lagoon",
+			"aliases": ["Laguna Blu"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#1E9FD6",
+			"originCountry": "Francia",
+			"year": "anni '70",
+			"description": "Azzurro, fresco e agrumato.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "40 ml"
+				},
+				{
+					"id": "blue-curacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "boomerang",
+			"name": "Boomerang",
+			"aliases": ["Boomerang Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#C4533A",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Secco, con una punta amara e di ciliegia.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "30 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "20 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "bomba-blu",
+			"name": "Bomba Blu",
+			"aliases": ["Bomba Blue", "Blue Bomb"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#2A8FD0",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Long drink azzurro e frizzante.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "blue-curacao",
+					"amount": "20 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "90 ml"
+				}
+			]
+		},
+		{
+			"id": "bronx",
+			"name": "Bronx",
+			"aliases": ["Bronx Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E39B3A",
+			"originCountry": "Stati Uniti",
+			"year": "inizio '900",
+			"description": "Gin, due vermouth e arancia.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "15 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "15 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "caipiroska",
+			"name": "Caipiroska",
+			"aliases": ["Caipirosca", "Caipivodka"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#D6E3A1",
+			"originCountry": "Brasile",
+			"year": "Sconosciuto",
+			"description": "Variante con vodka del classico brasiliano.",
+			"ingredients": [
+				{
+					"id": "fresh-lime",
+					"amount": "1/2"
+				},
+				{
+					"id": "cane-sugar",
+					"amount": "2 cucchiaini"
+				},
+				{
+					"id": "crushed-ice",
+					"amount": "q.b."
+				},
+				{
+					"id": "vodka",
+					"amount": "60 ml"
+				}
+			]
+		},
+		{
+			"id": "caipirissima",
+			"name": "Caipirissima",
+			"aliases": ["Caipiríssima"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#D2DC93",
+			"originCountry": "Brasile",
+			"year": "Sconosciuto",
+			"description": "Lime e ghiaccio tritato, con rum.",
+			"ingredients": [
+				{
+					"id": "fresh-lime",
+					"amount": "1/2"
+				},
+				{
+					"id": "cane-sugar",
+					"amount": "2 cucchiaini"
+				},
+				{
+					"id": "crushed-ice",
+					"amount": "q.b."
+				},
+				{
+					"id": "white-rum",
+					"amount": "60 ml"
+				}
+			]
+		},
+		{
+			"id": "caruso",
+			"name": "Caruso",
+			"aliases": ["Caruso Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#7FBF7A",
+			"originCountry": "Stati Uniti",
+			"year": "inizio '900",
+			"description": "Verde e mentolato, dedicato a un tenore.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "30 ml"
+				},
+				{
+					"id": "green-mint-liqueur",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "cocktail-champagne",
+			"name": "Cocktail Champagne",
+			"aliases": ["Champagne Cocktail"],
+			"difficulty": "medium",
+			"glass": "flute",
+			"color": "#E8C25A",
+			"originCountry": "Stati Uniti",
+			"year": "'800",
+			"description": "Elegante, con bollicine e liquore all'arancia.",
+			"ingredients": [
+				{
+					"id": "brandy",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grand-marnier",
+					"amount": "10 ml"
+				},
+				{
+					"id": "brut",
+					"amount": "90 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 zolletta"
+				},
+				{
+					"id": "angostura-bitters",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "orange-slice",
+					"amount": "1"
+				}
+			]
+		},
+		{
+			"id": "cocomacoque",
+			"name": "Cocomacoque",
+			"aliases": ["Coco Macaque"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#D98A3D",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Tropicale, con rum e vino liquoroso.",
+			"ingredients": [
+				{
+					"id": "rum",
+					"amount": "45 ml"
+				},
+				{
+					"id": "port",
+					"amount": "20 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "cuban-special",
+			"name": "Cuban Special",
+			"aliases": ["Cuban Special Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E6B84C",
+			"originCountry": "Cuba",
+			"year": "Sconosciuto",
+			"description": "Rum chiaro con ananas e agrumi.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "40 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "10 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "cucaracha",
+			"name": "Cucaracha",
+			"aliases": ["Cucaracia"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#4B2A16",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Shot di tequila al caffè.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "25 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "25 ml"
+				}
+			]
+		},
+		{
+			"id": "dreamy-monkey",
+			"name": "Dreamy Monkey",
+			"aliases": ["Dreamy Monkey Cocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#EBD58C",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Dolce e cremoso, sa di banana.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "30 ml"
+				},
+				{
+					"id": "banana-cream",
+					"amount": "20 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "15 ml"
+				},
+				{
+					"id": "vanilla-syrup",
+					"amount": "10 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "gin-fizz",
+			"name": "Gin Fizz",
+			"aliases": ["Ginfizz"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#EFF0C8",
+			"originCountry": "Stati Uniti",
+			"year": "fine '800",
+			"description": "Frizzante, aspro e dissetante.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "80 ml"
+				}
+			]
+		},
+		{
+			"id": "godfather",
+			"name": "Godfather",
+			"aliases": ["Il Padrino"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#B26A1F",
+			"originCountry": "Stati Uniti",
+			"year": "anni '70",
+			"description": "Scotch con una dolce nota di mandorla.",
+			"ingredients": [
+				{
+					"id": "scotch-whisky",
+					"amount": "45 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "godmother",
+			"name": "Godmother",
+			"aliases": ["La Madrina"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#E3D3B0",
+			"originCountry": "Stati Uniti",
+			"year": "anni '70",
+			"description": "Vodka addolcita alla mandorla.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "grasshopper",
+			"name": "Grasshopper",
+			"aliases": ["Cavalletta"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#9FD8A4",
+			"originCountry": "Stati Uniti",
+			"year": "inizio '900",
+			"description": "Verde, cremoso, menta e cioccolato.",
+			"ingredients": [
+				{
+					"id": "green-mint-cream",
+					"amount": "30 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "grey-hound",
+			"name": "Grey Hound",
+			"aliases": ["Greyhound"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F3C5B0",
+			"originCountry": "Stati Uniti",
+			"year": "anni '40",
+			"description": "Semplice e amarognolo, porta il nome di un levriero.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "120 ml"
+				}
+			]
+		},
+		{
+			"id": "highball-bourbon",
+			"name": "Highball Bourbon",
+			"aliases": ["Bourbon Highball"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#D29A45",
+			"originCountry": "Stati Uniti",
+			"year": "fine '800",
+			"description": "Whiskey americano allungato e speziato.",
+			"ingredients": [
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "ginger-ale",
+					"amount": "120 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "irish-coffee",
+			"name": "Irish Coffee",
+			"aliases": ["Hirish Cafe", "Irish Cafe"],
+			"difficulty": "easy",
+			"glass": "mug",
+			"color": "#3B2214",
+			"originCountry": "Irlanda",
+			"year": "anni '40",
+			"description": "Caldo, con panna in superficie.",
+			"ingredients": [
+				{
+					"id": "whisky",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cane-sugar",
+					"amount": "7 cucchiaini"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				},
+				{
+					"id": "coffee",
+					"amount": "90 ml"
+				}
+			]
+		},
+		{
+			"id": "jungle-juice",
+			"name": "Jungle Juice",
+			"aliases": ["Jungle Punch"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#D4542F",
+			"originCountry": "Stati Uniti",
+			"year": "Sconosciuto",
+			"description": "Miscela da festa, fruttata e forte.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "20 ml"
+				},
+				{
+					"id": "rum",
+					"amount": "20 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 cucchiaino"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "lampada-di-aladino",
+			"name": "Lampada di Aladino",
+			"aliases": ["Aladdin's Lamp"],
+			"difficulty": "hard",
+			"glass": "mug",
+			"color": "#5A3018",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Caldo al caffè e cognac.",
+			"ingredients": [
+				{
+					"id": "coffee",
+					"amount": "60 ml"
+				},
+				{
+					"id": "cognac",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 cucchiaino"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "la-bomba",
+			"name": "La Bomba",
+			"aliases": ["Bomba"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#E8782F",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Tequila e agrumi, esplosivo.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "50 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "50 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "kamikaze",
+			"name": "Kamikaze",
+			"aliases": ["Kamikaze Shot"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#E8F0D0",
+			"originCountry": "Stati Uniti",
+			"year": "anni '70",
+			"description": "Secco e tagliente, spesso servito a shot.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "mary-pickford",
+			"name": "Mary Pickford",
+			"aliases": ["Pickford"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#EE9A7E",
+			"originCountry": "Cuba",
+			"year": "anni '20",
+			"description": "Dedicato a una diva del cinema muto.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "40 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "10 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "5 ml"
+				}
+			]
+		},
+		{
+			"id": "orgasmo",
+			"name": "Orgasmo",
+			"aliases": [],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#EE7B6C",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Fruttato e rosato, con pompelmo.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "100 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "orgasmo-cremoso",
+			"name": "Orgasmo (cremoso)",
+			"aliases": ["Creamy Orgasm"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#B99470",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Dolce, con caffè, whisky e mandorla.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "20 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				},
+				{
+					"id": "irish-cream",
+					"amount": "20 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "20 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "orgasmico",
+			"name": "Orgasmico",
+			"aliases": [],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#C4A68A",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Lattiginoso, con un distillato brasiliano.",
+			"ingredients": [
+				{
+					"id": "milk",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cachaca",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "pantera-rosa",
+			"name": "Pantera Rosa",
+			"aliases": ["Pink Panther"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#F28AA8",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Rosa e dolce, come un felino dei cartoni.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "batida",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "15 ml"
+				},
+				{
+					"id": "strawberry-syrup",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "paradise",
+			"name": "Paradise",
+			"aliases": ["Paradiso"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#EDA23C",
+			"originCountry": "Regno Unito",
+			"year": "anni '20",
+			"description": "Albicocca e arancia.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "35 ml"
+				},
+				{
+					"id": "apricot-brandy",
+					"amount": "20 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "rusty-nail",
+			"name": "Rusty Nail",
+			"aliases": ["Chiodo Arrugginito"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#A9651D",
+			"originCountry": "Regno Unito",
+			"year": "anni '30",
+			"description": "Scotch con liquore al miele ed erbe.",
+			"ingredients": [
+				{
+					"id": "scotch-whisky",
+					"amount": "45 ml"
+				},
+				{
+					"id": "drambuie",
+					"amount": "25 ml"
+				}
+			]
+		},
+		{
+			"id": "screwdriver",
+			"name": "Screw Driver",
+			"aliases": ["Screwdriver", "Cacciavite"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#F6A21E",
+			"originCountry": "Stati Uniti",
+			"year": "anni '40",
+			"description": "Vodka e arancia, semplicissimo.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "120 ml"
+				}
+			]
+		},
+		{
+			"id": "stinger",
+			"name": "Stinger",
+			"aliases": ["Stinger Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E2D2A8",
+			"originCountry": "Stati Uniti",
+			"year": "inizio '900",
+			"description": "Brandy con un pizzico di menta.",
+			"ingredients": [
+				{
+					"id": "brandy",
+					"amount": "50 ml"
+				},
+				{
+					"id": "white-mint-cream",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "tequila-bum-bum",
+			"name": "Tequila Bum-Bum",
+			"aliases": ["Tequila Boom Boom"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#E7E4B8",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Si sbatte il bicchiere e si beve d'un fiato.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "30 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "tom-collins",
+			"name": "Tom Collins",
+			"aliases": ["Collins"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F0EDC0",
+			"originCountry": "Regno Unito",
+			"year": "'800",
+			"description": "Long drink agrumato con una nota amara.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "bitter",
+					"amount": "2 gocce"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "60 ml"
+				}
+			]
+		},
+		{
+			"id": "torquoise-blue",
+			"name": "Torquoise Blue",
+			"aliases": ["Turquoise Blue"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#30C5C9",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Color turchese, a base di rum.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "blue-curacao",
+					"amount": "20 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 cucchiaino"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "velvet-hammer",
+			"name": "Velvet Hammer",
+			"aliases": ["Martello di Velluto"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#D8BC98",
+			"originCountry": "Stati Uniti",
+			"year": "Sconosciuto",
+			"description": "Morbido al cacao, ma colpisce.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "30 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "white-lady",
+			"name": "White Lady",
+			"aliases": ["Dama Bianca"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#F2F0DC",
+			"originCountry": "Regno Unito",
+			"year": "anni '20",
+			"description": "Pallido, elegante e agrumato.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "batman",
+			"name": "Batman",
+			"aliases": ["Batman Mocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#F0872E",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Analcolico frizzante all'arancia, da supereroe.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "90 ml"
+				},
+				{
+					"id": "lemon-soda",
+					"amount": "90 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "flamingo",
+			"name": "Flamingo",
+			"aliases": ["Fenicottero"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#F06C7E",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Analcolico rosa e frizzante.",
+			"ingredients": [
+				{
+					"id": "pineapple-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "50 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "50 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "florida",
+			"name": "Florida",
+			"aliases": ["Florida Cocktail"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F59B35",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Analcolico solare di agrumi e ananas.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "innocent-passion",
+			"name": "Innocent Passion",
+			"aliases": ["Innocent Passion Mocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#E45A4F",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Analcolico tropicale e innocente.",
+			"ingredients": [
+				{
+					"id": "tropical-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "50 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "san-francisco",
+			"name": "San Francisco",
+			"aliases": ["Cocktail San Francisco"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#F4763B",
+			"originCountry": "Stati Uniti",
+			"year": "Sconosciuto",
+			"description": "Analcolico fruttato con il nome di una città.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "peach-syrup",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "sky-wasser",
+			"name": "Sky Wasser",
+			"aliases": ["Skiwasser"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#EC5F86",
+			"originCountry": "Austria",
+			"year": "Sconosciuto",
+			"description": "Analcolico al lampone, da montagna.",
+			"ingredients": [
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "raspberry-syrup",
+					"amount": "30 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "120 ml"
+				}
+			]
+		},
+		{
+			"id": "virgin-sunrise",
+			"name": "Virgin Sunrise",
+			"aliases": ["Virgin Tequila Sunrise"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F79A2C",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "L'alba senza alcol.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "100 ml"
+				},
+				{
+					"id": "sprite",
+					"amount": "60 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "yellow-jacket",
+			"name": "Yellow Jacket",
+			"aliases": ["Yellow Jacket Mocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#F5C12E",
+			"originCountry": "Sconosciuto",
+			"year": "Sconosciuto",
+			"description": "Analcolico giallo, con un nome da vespa.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "70 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "70 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "marocchino",
+			"name": "Marocchino",
+			"aliases": ["Caffè Marocchino"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#6B4226",
+			"originCountry": "Italia",
+			"year": "inizio '900",
+			"description": "Caffè in vetro con cacao e schiuma, nato in Piemonte.",
+			"ingredients": [
+				{
+					"id": "coffee",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cocoa",
+					"amount": "2 spolverate (fondo e cima)"
+				},
+				{
+					"id": "milk-foam",
+					"amount": "20 ml"
+				}
 			]
 		}
 	]

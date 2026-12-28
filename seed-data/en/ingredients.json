@@ -1,7 +1,19 @@
 {
 	"ingredients": [
-		{ "id": "gin", "name": "Gin", "category": "spirit", "color": "#8FD3E8", "icon": "spirit" },
-		{ "id": "vodka", "name": "Vodka", "category": "spirit", "color": "#DDE7ED", "icon": "spirit" },
+		{
+			"id": "gin",
+			"name": "Gin",
+			"category": "spirit",
+			"color": "#8FD3E8",
+			"icon": "spirit"
+		},
+		{
+			"id": "vodka",
+			"name": "Vodka",
+			"category": "spirit",
+			"color": "#DDE7ED",
+			"icon": "spirit"
+		},
 		{
 			"id": "white-rum",
 			"name": "White Rum",
@@ -219,7 +231,13 @@
 			"color": "#E1BB79",
 			"icon": "mixer"
 		},
-		{ "id": "cola", "name": "Cola", "category": "mixer", "color": "#381D13", "icon": "mixer" },
+		{
+			"id": "cola",
+			"name": "Cola",
+			"category": "mixer",
+			"color": "#381D13",
+			"icon": "mixer"
+		},
 		{
 			"id": "simple-syrup",
 			"name": "Simple Syrup",
@@ -227,7 +245,13 @@
 			"color": "#F3F2E8",
 			"icon": "syrup"
 		},
-		{ "id": "sugar", "name": "Sugar", "category": "syrup", "color": "#F7F5EE", "icon": "syrup" },
+		{
+			"id": "sugar",
+			"name": "Sugar",
+			"category": "syrup",
+			"color": "#F7F5EE",
+			"icon": "syrup"
+		},
 		{
 			"id": "orgeat-syrup",
 			"name": "Orgeat Syrup",
@@ -423,6 +447,237 @@
 			"category": "garnish",
 			"color": "#F4F6F8",
 			"icon": "garnish"
+		},
+		{
+			"id": "brandy",
+			"name": "Brandy",
+			"category": "spirit",
+			"color": "#A65E24",
+			"icon": "spirit"
+		},
+		{
+			"id": "rum",
+			"name": "Rum",
+			"category": "spirit",
+			"color": "#C98A3C",
+			"icon": "spirit"
+		},
+		{
+			"id": "whisky",
+			"name": "Whisky",
+			"category": "spirit",
+			"color": "#C47B2B",
+			"icon": "spirit"
+		},
+		{
+			"id": "brut",
+			"name": "Brut Sparkling Wine",
+			"category": "spirit",
+			"color": "#F2E29B",
+			"icon": "spirit"
+		},
+		{
+			"id": "port",
+			"name": "Port Wine",
+			"category": "liqueur",
+			"color": "#6E182B",
+			"icon": "liqueur"
+		},
+		{
+			"id": "southern-comfort",
+			"name": "Southern Comfort",
+			"category": "liqueur",
+			"color": "#C96D24",
+			"icon": "liqueur"
+		},
+		{
+			"id": "creme-de-cacao",
+			"name": "Crème de Cacao",
+			"category": "liqueur",
+			"color": "#4F2B1D",
+			"icon": "liqueur"
+		},
+		{
+			"id": "irish-cream",
+			"name": "Irish Cream",
+			"category": "liqueur",
+			"color": "#D6B792",
+			"icon": "liqueur"
+		},
+		{
+			"id": "cointreau",
+			"name": "Cointreau",
+			"category": "liqueur",
+			"color": "#EFA44A",
+			"icon": "liqueur"
+		},
+		{
+			"id": "benedictine",
+			"name": "Bénédictine",
+			"category": "liqueur",
+			"color": "#A86424",
+			"icon": "liqueur"
+		},
+		{
+			"id": "blue-curacao",
+			"name": "Blue Curaçao",
+			"category": "liqueur",
+			"color": "#1B8FD6",
+			"icon": "liqueur"
+		},
+		{
+			"id": "green-mint-liqueur",
+			"name": "Green Mint Liqueur",
+			"category": "liqueur",
+			"color": "#3FA85B",
+			"icon": "liqueur"
+		},
+		{
+			"id": "green-mint-cream",
+			"name": "Green Crème de Menthe",
+			"category": "liqueur",
+			"color": "#58C072",
+			"icon": "liqueur"
+		},
+		{
+			"id": "white-mint-cream",
+			"name": "White Crème de Menthe",
+			"category": "liqueur",
+			"color": "#E4F0E6",
+			"icon": "liqueur"
+		},
+		{
+			"id": "grand-marnier",
+			"name": "Grand Marnier",
+			"category": "liqueur",
+			"color": "#C96E24",
+			"icon": "liqueur"
+		},
+		{
+			"id": "banana-cream",
+			"name": "Crème de Banane",
+			"category": "liqueur",
+			"color": "#F2D66D",
+			"icon": "liqueur"
+		},
+		{
+			"id": "batida",
+			"name": "Batida de Côco",
+			"category": "liqueur",
+			"color": "#F4EFE0",
+			"icon": "liqueur"
+		},
+		{
+			"id": "apricot-brandy",
+			"name": "Apricot Brandy",
+			"category": "liqueur",
+			"color": "#E58E35",
+			"icon": "liqueur"
+		},
+		{
+			"id": "drambuie",
+			"name": "Drambuie",
+			"category": "liqueur",
+			"color": "#C98A2E",
+			"icon": "liqueur"
+		},
+		{
+			"id": "ginger-ale",
+			"name": "Ginger Ale",
+			"category": "mixer",
+			"color": "#DFB459",
+			"icon": "mixer"
+		},
+		{
+			"id": "cane-sugar",
+			"name": "Cane Sugar",
+			"category": "mixer",
+			"color": "#C99D62",
+			"icon": "mixer"
+		},
+		{
+			"id": "coffee",
+			"name": "Coffee",
+			"category": "mixer",
+			"color": "#331D12",
+			"icon": "mixer"
+		},
+		{
+			"id": "milk",
+			"name": "Milk",
+			"category": "mixer",
+			"color": "#F7F6F0",
+			"icon": "mixer"
+		},
+		{
+			"id": "milk-foam",
+			"name": "Milk Foam",
+			"category": "mixer",
+			"color": "#FBF9F2",
+			"icon": "mixer"
+		},
+		{
+			"id": "strawberry-syrup",
+			"name": "Strawberry Syrup",
+			"category": "mixer",
+			"color": "#D9384D",
+			"icon": "mixer"
+		},
+		{
+			"id": "peach-syrup",
+			"name": "Peach Syrup",
+			"category": "mixer",
+			"color": "#F4A46A",
+			"icon": "mixer"
+		},
+		{
+			"id": "lemon-soda",
+			"name": "Lemon Soda",
+			"category": "mixer",
+			"color": "#F0EA86",
+			"icon": "mixer"
+		},
+		{
+			"id": "sprite",
+			"name": "Sprite",
+			"category": "mixer",
+			"color": "#DCF2E8",
+			"icon": "mixer"
+		},
+		{
+			"id": "tropical-juice",
+			"name": "Tropical Juice",
+			"category": "juice",
+			"color": "#F49C36",
+			"icon": "juice"
+		},
+		{
+			"id": "orange-slice",
+			"name": "Orange Slice",
+			"category": "garnish",
+			"color": "#F5881F",
+			"icon": "garnish"
+		},
+		{
+			"id": "crushed-ice",
+			"name": "Crushed Ice",
+			"category": "other",
+			"color": "#D6EEF8",
+			"icon": "other"
+		},
+		{
+			"id": "bitter",
+			"name": "Bitters",
+			"category": "other",
+			"color": "#8E2420",
+			"icon": "other"
+		},
+		{
+			"id": "cocoa",
+			"name": "Cocoa Powder",
+			"category": "other",
+			"color": "#5C3422",
+			"icon": "other"
 		}
 	]
 }

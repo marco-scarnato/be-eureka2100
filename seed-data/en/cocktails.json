@@ -1299,6 +1299,1422 @@
 					"amount": "10 ml"
 				}
 			]
+		},
+		{
+			"id": "alabama-slammer",
+			"name": "Alabama Slammer",
+			"aliases": ["Slammer"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#D9622B",
+			"originCountry": "United States",
+			"year": "1970s",
+			"description": "Sweet and fruity southern-style sipper made famous on American college campuses.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "southern-comfort",
+					"amount": "30 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "alexander",
+			"name": "Alexander",
+			"aliases": ["Brandy Alexander"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#C8A27A",
+			"originCountry": "United States",
+			"year": "Early 1900s",
+			"description": "Velvety, chocolate-kissed after-dinner classic shaken silky and rich.",
+			"ingredients": [
+				{
+					"id": "cognac",
+					"amount": "30 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "b52",
+			"name": "B52",
+			"aliases": ["B-52", "B 52"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#7A4A24",
+			"originCountry": "Unknown",
+			"year": "1970s",
+			"description": "Iconic three-layered pousse-café shot poured into crisp distinct bands.",
+			"ingredients": [
+				{
+					"id": "irish-cream",
+					"amount": "20 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "bacardi",
+			"name": "Bacardi",
+			"aliases": ["Bacardi Cocktail"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#E0685A",
+			"originCountry": "United States",
+			"year": "Early 1900s",
+			"description": "Bright ruby-tinted rum sour brightened with crisp citrus and a touch of sweet pomegranate.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "b-and-b",
+			"name": "B & B",
+			"aliases": ["B and B", "B&B"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#A65E1F",
+			"originCountry": "United States",
+			"year": "1930s",
+			"description": "Just two amber liqueurs stirred together for a warm, contemplative digestif.",
+			"ingredients": [
+				{
+					"id": "brandy",
+					"amount": "30 ml"
+				},
+				{
+					"id": "benedictine",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "between-the-sheets",
+			"name": "Between the Sheets",
+			"aliases": ["Between Sheets"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E5C36A",
+			"originCountry": "France",
+			"year": "1920s",
+			"description": "Dry, citrusy, bold, and playfully provocative Jazz Age sour.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "25 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "25 ml"
+				},
+				{
+					"id": "brandy",
+					"amount": "25 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "blue-lagoon",
+			"name": "Blue Lagoon",
+			"aliases": ["Laguna Blu"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#1E9FD6",
+			"originCountry": "France",
+			"year": "1970s",
+			"description": "Vibrant sky-tinted highball, refreshing and briskly citrus-forward.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "40 ml"
+				},
+				{
+					"id": "blue-curacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "boomerang",
+			"name": "Boomerang",
+			"aliases": ["Boomerang Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#C4533A",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Dry aperitif coupe balancing sharp herbal bitterness with a subtle cherry note.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "30 ml"
+				},
+				{
+					"id": "campari",
+					"amount": "20 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "bomba-blu",
+			"name": "Bomba Blu",
+			"aliases": ["Bomba Blue", "Blue Bomb"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#2A8FD0",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Sparkling azure long drink pairing botanical spirit with crisp orange-peel notes.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "blue-curacao",
+					"amount": "20 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "90 ml"
+				}
+			]
+		},
+		{
+			"id": "bronx",
+			"name": "Bronx",
+			"aliases": ["Bronx Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E39B3A",
+			"originCountry": "United States",
+			"year": "Early 1900s",
+			"description": "Early New York \"perfect\" duo of dry and sweet vermouth brightened with orange.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "15 ml"
+				},
+				{
+					"id": "sweet-vermouth",
+					"amount": "15 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "caipiroska",
+			"name": "Caipiroska",
+			"aliases": ["Caipirosca", "Caipivodka"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#D6E3A1",
+			"originCountry": "Brazil",
+			"year": "Unknown",
+			"description": "Crisp vodka twist on Brazil’s iconic muddled lime-and-sugar refresher.",
+			"ingredients": [
+				{
+					"id": "fresh-lime",
+					"amount": "1/2"
+				},
+				{
+					"id": "cane-sugar",
+					"amount": "2 tsp"
+				},
+				{
+					"id": "crushed-ice",
+					"amount": "as needed"
+				},
+				{
+					"id": "vodka",
+					"amount": "60 ml"
+				}
+			]
+		},
+		{
+			"id": "caipirissima",
+			"name": "Caipirissima",
+			"aliases": ["Caipiríssima"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#D2DC93",
+			"originCountry": "Brazil",
+			"year": "Unknown",
+			"description": "Muddled lime, cane sugar, and crushed ice elevated with crisp white rum.",
+			"ingredients": [
+				{
+					"id": "fresh-lime",
+					"amount": "1/2"
+				},
+				{
+					"id": "cane-sugar",
+					"amount": "2 tsp"
+				},
+				{
+					"id": "crushed-ice",
+					"amount": "as needed"
+				},
+				{
+					"id": "white-rum",
+					"amount": "60 ml"
+				}
+			]
+		},
+		{
+			"id": "caruso",
+			"name": "Caruso",
+			"aliases": ["Caruso Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#7FBF7A",
+			"originCountry": "United States",
+			"year": "Early 1900s",
+			"description": "Emerald-green, briskly minty stirred classic honoring a legendary Italian tenor.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "dry-vermouth",
+					"amount": "30 ml"
+				},
+				{
+					"id": "green-mint-liqueur",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "cocktail-champagne",
+			"name": "Champagne Cocktail",
+			"aliases": ["Cocktail Champagne"],
+			"difficulty": "medium",
+			"glass": "flute",
+			"color": "#E8C25A",
+			"originCountry": "United States",
+			"year": "19th century",
+			"description": "Timeless sparkling toast lifted with aged spirit, aromatic bitters, and orange liqueur.",
+			"ingredients": [
+				{
+					"id": "brandy",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grand-marnier",
+					"amount": "10 ml"
+				},
+				{
+					"id": "brut",
+					"amount": "90 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 sugar cube"
+				},
+				{
+					"id": "angostura-bitters",
+					"amount": "2 dashes"
+				},
+				{
+					"id": "orange-slice",
+					"amount": "1"
+				}
+			]
+		},
+		{
+			"id": "cocomacoque",
+			"name": "Cocomacoque",
+			"aliases": ["Coco Macaque"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#D98A3D",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Lush tropical blend uniting island spirit, fortified wine, and bright fruit juices.",
+			"ingredients": [
+				{
+					"id": "rum",
+					"amount": "45 ml"
+				},
+				{
+					"id": "port",
+					"amount": "20 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "cuban-special",
+			"name": "Cuban Special",
+			"aliases": ["Cuban Special Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E6B84C",
+			"originCountry": "Cuba",
+			"year": "Unknown",
+			"description": "Sunlit Caribbean sour pairing light rum with tangy pineapple and crisp citrus.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "40 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "10 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "cucaracha",
+			"name": "Cucaracha",
+			"aliases": ["Cucaracia"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#4B2A16",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Bold two-ingredient shooter marrying earthy agave spirit with roasted coffee liqueur.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "25 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "25 ml"
+				}
+			]
+		},
+		{
+			"id": "dreamy-monkey",
+			"name": "Dreamy Monkey",
+			"aliases": ["Dreamy Monkey Cocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#EBD58C",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Sweet, dessert-like creamy drink bursting with ripe banana, cocoa, and vanilla.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "30 ml"
+				},
+				{
+					"id": "banana-cream",
+					"amount": "20 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "15 ml"
+				},
+				{
+					"id": "vanilla-syrup",
+					"amount": "10 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "gin-fizz",
+			"name": "Gin Fizz",
+			"aliases": ["Ginfizz"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#EFF0C8",
+			"originCountry": "United States",
+			"year": "Late 19th century",
+			"description": "Effervescent, tart, and effortlessly thirst-quenching botanical classic.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "80 ml"
+				}
+			]
+		},
+		{
+			"id": "godfather",
+			"name": "Godfather",
+			"aliases": ["Il Padrino"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#B26A1F",
+			"originCountry": "United States",
+			"year": "1970s",
+			"description": "Warm, brooding duo softening smoky whisky with a sweet toasted-almond finish.",
+			"ingredients": [
+				{
+					"id": "scotch-whisky",
+					"amount": "45 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "godmother",
+			"name": "Godmother",
+			"aliases": ["La Madrina"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#E3D3B0",
+			"originCountry": "United States",
+			"year": "1970s",
+			"description": "Silky, minimalist pairing that rounds clean neutral spirit with rich almond liqueur.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "grasshopper",
+			"name": "Grasshopper",
+			"aliases": ["Cavalletta"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#9FD8A4",
+			"originCountry": "United States",
+			"year": "Early 1900s",
+			"description": "Pastel-green, velvety dessert coupe reminiscent of cool mint chocolate.",
+			"ingredients": [
+				{
+					"id": "green-mint-cream",
+					"amount": "30 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "grey-hound",
+			"name": "Greyhound",
+			"aliases": ["Grey Hound"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F3C5B0",
+			"originCountry": "United States",
+			"year": "1940s",
+			"description": "Simple, briskly bitter two-part highball named after a sleek racing hound.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "120 ml"
+				}
+			]
+		},
+		{
+			"id": "highball-bourbon",
+			"name": "Bourbon Highball",
+			"aliases": ["Highball Bourbon"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#D29A45",
+			"originCountry": "United States",
+			"year": "Late 19th century",
+			"description": "Tall, lightly spiced American whiskey serve lengthened with crisp ginger fizz.",
+			"ingredients": [
+				{
+					"id": "bourbon",
+					"amount": "45 ml"
+				},
+				{
+					"id": "ginger-ale",
+					"amount": "120 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "irish-coffee",
+			"name": "Irish Coffee",
+			"aliases": ["Hirish Cafe", "Irish Cafe"],
+			"difficulty": "easy",
+			"glass": "mug",
+			"color": "#3B2214",
+			"originCountry": "Ireland",
+			"year": "1940s",
+			"description": "Steaming hot after-dinner classic crowned with a cool layer of lightly whipped cream.",
+			"ingredients": [
+				{
+					"id": "whisky",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cane-sugar",
+					"amount": "7 tsp"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				},
+				{
+					"id": "coffee",
+					"amount": "90 ml"
+				}
+			]
+		},
+		{
+			"id": "jungle-juice",
+			"name": "Jungle Juice",
+			"aliases": ["Jungle Punch"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#D4542F",
+			"originCountry": "United States",
+			"year": "Unknown",
+			"description": "Punchy, fruit-packed party concoction with a hidden spirited kick.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "20 ml"
+				},
+				{
+					"id": "rum",
+					"amount": "20 ml"
+				},
+				{
+					"id": "triple-sec",
+					"amount": "15 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 tsp"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "lampada-di-aladino",
+			"name": "Aladdin's Lamp",
+			"aliases": ["Lampada di Aladino", "Aladdin Lamp"],
+			"difficulty": "hard",
+			"glass": "mug",
+			"color": "#5A3018",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Cozy hot coffee drink enriched with French brandy and a velvety cream cap.",
+			"ingredients": [
+				{
+					"id": "coffee",
+					"amount": "60 ml"
+				},
+				{
+					"id": "cognac",
+					"amount": "30 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 tsp"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "la-bomba",
+			"name": "La Bomba",
+			"aliases": ["Bomba"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#E8782F",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Explosive, vibrant blend of agave spirit, bold citrus juices, and sweet pomegranate.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "50 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "50 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "kamikaze",
+			"name": "Kamikaze",
+			"aliases": ["Kamikaze Shot"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#E8F0D0",
+			"originCountry": "United States",
+			"year": "1970s",
+			"description": "Sharp, equal-parts citrus classic frequently served straight up or as a crisp shot.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "mary-pickford",
+			"name": "Mary Pickford",
+			"aliases": ["Pickford"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#EE9A7E",
+			"originCountry": "Cuba",
+			"year": "1920s",
+			"description": "Prohibition-era Havana coupe named after a beloved silent-film star.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "40 ml"
+				},
+				{
+					"id": "maraschino",
+					"amount": "10 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "5 ml"
+				}
+			]
+		},
+		{
+			"id": "orgasmo",
+			"name": "Orgasmo",
+			"aliases": ["Orgasm"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#EE7B6C",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Fruity, rosy highball anchored by tart pink grapefruit and a hint of pomegranate.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "grapefruit-juice",
+					"amount": "100 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "orgasmo-cremoso",
+			"name": "Orgasm (Creamy)",
+			"aliases": ["Creamy Orgasm"],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#B99470",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Indulgent sweet nightcap layering coffee, whiskey cream, and roasted almond.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "20 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				},
+				{
+					"id": "irish-cream",
+					"amount": "20 ml"
+				},
+				{
+					"id": "amaretto",
+					"amount": "20 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "orgasmico",
+			"name": "Orgasmico",
+			"aliases": [],
+			"difficulty": "hard",
+			"glass": "rocks",
+			"color": "#C4A68A",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Milky, smooth cocktail built around Brazil’s sugarcane spirit and coffee liqueur.",
+			"ingredients": [
+				{
+					"id": "milk",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cachaca",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "coffee-liqueur",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "pantera-rosa",
+			"name": "Pink Panther",
+			"aliases": ["Pantera Rosa"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#F28AA8",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Sweet, rosy coupe evoking a famous mischievous cartoon feline.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "30 ml"
+				},
+				{
+					"id": "batida",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "15 ml"
+				},
+				{
+					"id": "strawberry-syrup",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "paradise",
+			"name": "Paradise",
+			"aliases": ["Paradiso"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#EDA23C",
+			"originCountry": "United Kingdom",
+			"year": "1920s",
+			"description": "Sunlit 1920s coupe uniting bright orchard apricot with fresh orange.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "35 ml"
+				},
+				{
+					"id": "apricot-brandy",
+					"amount": "20 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "rusty-nail",
+			"name": "Rusty Nail",
+			"aliases": ["Chiodo Arrugginito"],
+			"difficulty": "medium",
+			"glass": "rocks",
+			"color": "#A9651D",
+			"originCountry": "United Kingdom",
+			"year": "1930s",
+			"description": "Smoky Scottish malt softened with spiced honey-and-herb liqueur over ice.",
+			"ingredients": [
+				{
+					"id": "scotch-whisky",
+					"amount": "45 ml"
+				},
+				{
+					"id": "drambuie",
+					"amount": "25 ml"
+				}
+			]
+		},
+		{
+			"id": "screwdriver",
+			"name": "Screwdriver",
+			"aliases": ["Screw Driver"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#F6A21E",
+			"originCountry": "United States",
+			"year": "1940s",
+			"description": "Effortless two-ingredient highball blending clean neutral spirit with sunny orange juice.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "45 ml"
+				},
+				{
+					"id": "orange-juice",
+					"amount": "120 ml"
+				}
+			]
+		},
+		{
+			"id": "stinger",
+			"name": "Stinger",
+			"aliases": ["Stinger Cocktail"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#E2D2A8",
+			"originCountry": "United States",
+			"year": "Early 1900s",
+			"description": "Rich amber grape spirit finished with a cool, bracing whisper of mint.",
+			"ingredients": [
+				{
+					"id": "brandy",
+					"amount": "50 ml"
+				},
+				{
+					"id": "white-mint-cream",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "tequila-bum-bum",
+			"name": "Tequila Bum-Bum",
+			"aliases": ["Tequila Boom Boom"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#E7E4B8",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Playful fizzy slammer tapped on the table and knocked back in one brisk gulp.",
+			"ingredients": [
+				{
+					"id": "tequila",
+					"amount": "30 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "tom-collins",
+			"name": "Tom Collins",
+			"aliases": ["Collins"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F0EDC0",
+			"originCountry": "United Kingdom",
+			"year": "19th century",
+			"description": "Tall, sparkling citrus long drink accented with a delicate bitter dash.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "45 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "simple-syrup",
+					"amount": "15 ml"
+				},
+				{
+					"id": "bitter",
+					"amount": "2 dashes"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "60 ml"
+				}
+			]
+		},
+		{
+			"id": "torquoise-blue",
+			"name": "Turquoise Blue",
+			"aliases": ["Torquoise Blue"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#30C5C9",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Vivid sea-green coupe shaken bright with light rum, orange liqueur, and lemon.",
+			"ingredients": [
+				{
+					"id": "white-rum",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "20 ml"
+				},
+				{
+					"id": "blue-curacao",
+					"amount": "20 ml"
+				},
+				{
+					"id": "sugar",
+					"amount": "1 tsp"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "velvet-hammer",
+			"name": "Velvet Hammer",
+			"aliases": ["Martello di Velluto"],
+			"difficulty": "hard",
+			"glass": "coupe",
+			"color": "#D8BC98",
+			"originCountry": "United States",
+			"year": "Unknown",
+			"description": "Deceptively soft, cocoa-rich cream cocktail that packs a surprisingly firm punch.",
+			"ingredients": [
+				{
+					"id": "vodka",
+					"amount": "30 ml"
+				},
+				{
+					"id": "creme-de-cacao",
+					"amount": "30 ml"
+				},
+				{
+					"id": "heavy-cream",
+					"amount": "30 ml"
+				}
+			]
+		},
+		{
+			"id": "white-lady",
+			"name": "White Lady",
+			"aliases": ["Dama Bianca"],
+			"difficulty": "medium",
+			"glass": "coupe",
+			"color": "#F2F0DC",
+			"originCountry": "United Kingdom",
+			"year": "1920s",
+			"description": "Pale, poised, and sharply citrusy Art Deco sour.",
+			"ingredients": [
+				{
+					"id": "gin",
+					"amount": "40 ml"
+				},
+				{
+					"id": "cointreau",
+					"amount": "30 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "batman",
+			"name": "Batman",
+			"aliases": ["Batman Mocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#F0872E",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Sparkling orange zero-proof mocktail worthy of a caped crusader.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "90 ml"
+				},
+				{
+					"id": "lemon-soda",
+					"amount": "90 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "flamingo",
+			"name": "Flamingo",
+			"aliases": ["Fenicottero"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#F06C7E",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Vibrant pink, bubbly alcohol-free sipper with crisp berry and tropical notes.",
+			"ingredients": [
+				{
+					"id": "pineapple-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "50 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "50 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "florida",
+			"name": "Florida",
+			"aliases": ["Florida Cocktail"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F59B35",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Sun-drenched zero-proof blend of bright citrus and sweet golden pineapple.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "innocent-passion",
+			"name": "Innocent Passion",
+			"aliases": ["Innocent Passion Mocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#E45A4F",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Bright, juicy alcohol-free cooler brimming with exotic fruit and tart sparkle.",
+			"ingredients": [
+				{
+					"id": "tropical-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "soda-water",
+					"amount": "50 ml"
+				},
+				{
+					"id": "cranberry-juice",
+					"amount": "40 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "san-francisco",
+			"name": "San Francisco",
+			"aliases": ["Cocktail San Francisco"],
+			"difficulty": "easy",
+			"glass": "highball",
+			"color": "#F4763B",
+			"originCountry": "United States",
+			"year": "Unknown",
+			"description": "Fruity zero-proof sunset highball named after an iconic California bay city.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "80 ml"
+				},
+				{
+					"id": "peach-syrup",
+					"amount": "20 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "10 ml"
+				}
+			]
+		},
+		{
+			"id": "sky-wasser",
+			"name": "Sky Wasser",
+			"aliases": ["Skiwasser"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#EC5F86",
+			"originCountry": "Austria",
+			"year": "Unknown",
+			"description": "Crisp alpine raspberry-and-lemon refresher loved across mountain lodges.",
+			"ingredients": [
+				{
+					"id": "lemon-juice",
+					"amount": "30 ml"
+				},
+				{
+					"id": "raspberry-syrup",
+					"amount": "30 ml"
+				},
+				{
+					"id": "tonic-water",
+					"amount": "120 ml"
+				}
+			]
+		},
+		{
+			"id": "virgin-sunrise",
+			"name": "Virgin Sunrise",
+			"aliases": ["Virgin Tequila Sunrise"],
+			"difficulty": "medium",
+			"glass": "highball",
+			"color": "#F79A2C",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Layered dawn-colored glow enjoyed completely alcohol-free.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "100 ml"
+				},
+				{
+					"id": "sprite",
+					"amount": "60 ml"
+				},
+				{
+					"id": "grenadine",
+					"amount": "15 ml"
+				}
+			]
+		},
+		{
+			"id": "yellow-jacket",
+			"name": "Yellow Jacket",
+			"aliases": ["Yellow Jacket Mocktail"],
+			"difficulty": "hard",
+			"glass": "highball",
+			"color": "#F5C12E",
+			"originCountry": "Unknown",
+			"year": "Unknown",
+			"description": "Bright golden zero-proof citrus blend named after a buzzing wasp.",
+			"ingredients": [
+				{
+					"id": "orange-juice",
+					"amount": "70 ml"
+				},
+				{
+					"id": "pineapple-juice",
+					"amount": "70 ml"
+				},
+				{
+					"id": "lemon-juice",
+					"amount": "20 ml"
+				}
+			]
+		},
+		{
+			"id": "marocchino",
+			"name": "Marocchino",
+			"aliases": ["Caffè Marocchino"],
+			"difficulty": "easy",
+			"glass": "rocks",
+			"color": "#6B4226",
+			"originCountry": "Italy",
+			"year": "Early 1900s",
+			"description": "Piedmontese layered espresso glass dusted with cocoa and topped with velvety milk foam.",
+			"ingredients": [
+				{
+					"id": "coffee",
+					"amount": "30 ml"
+				},
+				{
+					"id": "cocoa",
+					"amount": "2 dustings (bottom & top)"
+				},
+				{
+					"id": "milk-foam",
+					"amount": "20 ml"
+				}
+			]
 		}
 	]
 }

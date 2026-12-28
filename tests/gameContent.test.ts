@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { createApp } from '../src/createApp.js';
 import { GAME_REGISTRY } from '../src/config/games.js';
@@ -359,5 +361,147 @@ describe('gameContentSchemas & gameContentService', () => {
 			body: JSON.stringify({ lang: 'it', puzzles: [{ id: 'bad' }] })
 		});
 		expect(invalidImportRes.status).toBe(400);
+	});
+
+	it('validates Cocktail Guesser seed data (IT/EN) and migration 0007 integrity', () => {
+		const seedRoot = path.resolve(import.meta.dirname, '../seed-data');
+		const drizzleRoot = path.resolve(import.meta.dirname, '../drizzle');
+
+		const readSeed = <T>(lang: 'it' | 'en', file: string): T =>
+			JSON.parse(fs.readFileSync(path.join(seedRoot, lang, file), 'utf8')) as T;
+
+		type SeedCocktail = {
+			id: string;
+			ingredients: Array<{ id: string; amount: string }>;
+		};
+		type SeedIngredient = { id: string; category: string };
+
+		const itCocktails = readSeed<{ cocktails: SeedCocktail[] }>('it', 'cocktails.json');
+		const enCocktails = readSeed<{ cocktails: SeedCocktail[] }>('en', 'cocktails.json');
+		const itIngredients = readSeed<{ ingredients: SeedIngredient[] }>('it', 'ingredients.json');
+		const enIngredients = readSeed<{ ingredients: SeedIngredient[] }>('en', 'ingredients.json');
+
+		expect(itCocktails.cocktails).toHaveLength(100);
+		expect(enCocktails.cocktails).toHaveLength(100);
+		expect(itIngredients.ingredients).toHaveLength(97);
+		expect(enIngredients.ingredients).toHaveLength(97);
+
+		// Parse-validate with the backend import schema
+		expect(
+			parseGameContentImport('cocktail-guesser', {
+				lang: 'it',
+				cocktails: itCocktails.cocktails,
+				ingredients: itIngredients.ingredients
+			}).contentItems
+		).toHaveLength(197);
+		expect(
+			parseGameContentImport('cocktail-guesser', {
+				lang: 'en',
+				cocktails: enCocktails.cocktails,
+				ingredients: enIngredients.ingredients
+			}).contentItems
+		).toHaveLength(197);
+
+		// Zero duplicates & identical ID sets across IT and EN
+		const itCkIds = new Set(itCocktails.cocktails.map((c) => c.id));
+		const enCkIds = new Set(enCocktails.cocktails.map((c) => c.id));
+		const itIngIds = new Set(itIngredients.ingredients.map((i) => i.id));
+		const enIngIds = new Set(enIngredients.ingredients.map((i) => i.id));
+
+		expect(itCkIds.size).toBe(itCocktails.cocktails.length);
+		expect(enCkIds.size).toBe(enCocktails.cocktails.length);
+		expect(itIngIds.size).toBe(itIngredients.ingredients.length);
+		expect(enIngIds.size).toBe(enIngredients.ingredients.length);
+		expect([...itCkIds].sort()).toEqual([...enCkIds].sort());
+		expect([...itIngIds].sort()).toEqual([...enIngIds].sort());
+
+		// Every cocktail ingredient reference must exist
+		for (const c of itCocktails.cocktails) {
+			for (const ing of c.ingredients) {
+				expect(itIngIds.has(ing.id), `Missing IT ingredient ${ing.id} in ${c.id}`).toBe(true);
+			}
+		}
+		for (const c of enCocktails.cocktails) {
+			for (const ing of c.ingredients) {
+				expect(enIngIds.has(ing.id), `Missing EN ingredient ${ing.id} in ${c.id}`).toBe(true);
+			}
+		}
+
+		// Verify custom Drizzle migration registration & contents
+		const journal = JSON.parse(
+			fs.readFileSync(path.join(drizzleRoot, 'meta/_journal.json'), 'utf8')
+		) as { entries: Array<{ tag: string }> };
+		expect(journal.entries.some((e) => e.tag === '0007_add_cocktails_it_en')).toBe(true);
+
+		const migrationSql = fs.readFileSync(
+			path.join(drizzleRoot, '0007_add_cocktails_it_en.sql'),
+			'utf8'
+		);
+		expect(migrationSql).toContain(
+			'ON CONFLICT ("game_id", "item_type", "item_key", "lang") DO NOTHING;'
+		);
+
+		const newCocktailIds = [
+			'alabama-slammer',
+			'alexander',
+			'b52',
+			'bacardi',
+			'b-and-b',
+			'between-the-sheets',
+			'blue-lagoon',
+			'boomerang',
+			'bomba-blu',
+			'bronx',
+			'caipiroska',
+			'caipirissima',
+			'caruso',
+			'cocktail-champagne',
+			'cocomacoque',
+			'cuban-special',
+			'cucaracha',
+			'dreamy-monkey',
+			'gin-fizz',
+			'godfather',
+			'godmother',
+			'grasshopper',
+			'grey-hound',
+			'highball-bourbon',
+			'irish-coffee',
+			'jungle-juice',
+			'lampada-di-aladino',
+			'la-bomba',
+			'kamikaze',
+			'mary-pickford',
+			'orgasmo',
+			'orgasmo-cremoso',
+			'orgasmico',
+			'pantera-rosa',
+			'paradise',
+			'rusty-nail',
+			'screwdriver',
+			'stinger',
+			'tequila-bum-bum',
+			'tom-collins',
+			'torquoise-blue',
+			'velvet-hammer',
+			'white-lady',
+			'batman',
+			'flamingo',
+			'florida',
+			'innocent-passion',
+			'san-francisco',
+			'sky-wasser',
+			'virgin-sunrise',
+			'yellow-jacket',
+			'marocchino'
+		];
+		for (const id of newCocktailIds) {
+			expect(migrationSql, `Migration missing cocktail ${id}`).toContain(
+				`('cocktail-guesser', 'cocktail', '${id}', 'it'`
+			);
+			expect(migrationSql, `Migration missing cocktail ${id} (en)`).toContain(
+				`('cocktail-guesser', 'cocktail', '${id}', 'en'`
+			);
+		}
 	});
 });
